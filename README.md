@@ -3,7 +3,7 @@
 **Socrate** est une encyclopédie ethnologique libre, en français, écrite collectivement.
 Chaque peuple a sa fiche en Markdown, sourcée et relue.
 
-🌍 Site : https://marmotte-png.github.io/socrate/
+🌍 Site : https://marmotte-png.github.io/Socrate/
 
 ## Fonctionnalités
 
@@ -20,7 +20,7 @@ Prérequis : Node.js ≥ 22.
 
 ```bash
 npm install
-npm run dev            # http://localhost:4321/socrate/
+npm run dev            # http://localhost:4321/Socrate/
 npm run build          # vérification + build + index de recherche + liens morts
 npm run preview        # sert le dossier dist/
 ```
@@ -48,7 +48,7 @@ scripts/                  nouvelle-fiche, vérification des liens
 ```
 
 Tous les liens internes passent par `lien()` (`src/lib/url.ts`) pour respecter le
-`base: '/socrate'` de GitHub Pages.
+`base: '/Socrate'` de GitHub Pages.
 
 ## Licences
 

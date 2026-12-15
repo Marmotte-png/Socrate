@@ -1,4 +1,4 @@
-/** Préfixe un chemin interne avec le `base` du site (ex. /socrate/). */
+/** Préfixe un chemin interne avec le `base` du site (ex. /Socrate/). */
 export function lien(chemin = '/'): string {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const propre = chemin.startsWith('/') ? chemin : `/${chemin}`;

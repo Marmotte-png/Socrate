@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(racine, 'dist');
-const BASE = '/socrate';
+const BASE = '/Socrate';
 
 async function* fichiersHtml(dir) {
   for (const e of await readdir(dir, { withFileTypes: true })) {
