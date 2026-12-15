@@ -86,7 +86,7 @@ main { flex: 1; width: 100%; max-width: var(--largeur); margin: 0 auto; padding:
 /* Fiche */
 .fiche { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; gap: 2rem; align-items: start; }
 .fiche-corps { min-width: 0; }
-.fiche-cote { position: sticky; top: 1rem; display: flex; flex-direction: column; gap: 1rem; }
+.fiche-cote { display: flex; flex-direction: column; gap: 1rem; }
 .endonyme { color: var(--texte-2); font-size: 1.1rem; margin-top: 0; }
 .infobox { border: 1px solid var(--bordure); background: var(--fond-2); border-radius: 6px; padding: .8rem; font-size: .9rem; }
 .infobox h2 { font-size: 1rem; margin: 0 0 .5rem; border: 0; }
