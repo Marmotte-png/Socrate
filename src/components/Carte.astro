@@ -1,0 +1,68 @@
+---
+/**
+ * Carte Leaflet + OpenStreetMap.
+ * Les points sont passés en JSON via un attribut data-* et lus côté client.
+ */
+export interface PointCarte {
+  nom: string;
+  lat: number;
+  lon: number;
+  url?: string;
+}
+interface Props {
+  points: PointCarte[];
+  classe?: string;
+  label: string;
+  zoom?: number;
+}
+const { points, classe = 'carte-grande', label, zoom } = Astro.props;
+---
+<div
+  class:list={['carte-leaflet', classe]}
+  role="region"
+  aria-label={label}
+  data-points={JSON.stringify(points)}
+  data-zoom={zoom}
+>
+</div>
+<noscript><p>La carte nécessite JavaScript. Toutes les fiches restent accessibles depuis la liste des peuples.</p></noscript>
+
+<script>
+  import L from 'leaflet';
+  import 'leaflet/dist/leaflet.css';
+
+  type Point = { nom: string; lat: number; lon: number; url?: string };
+
+  const echapper = (s: string) =>
+    s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+
+  for (const el of document.querySelectorAll<HTMLElement>('.carte-leaflet')) {
+    const points: Point[] = JSON.parse(el.dataset.points ?? '[]');
+    const carte = L.map(el, { scrollWheelZoom: false, worldCopyJump: true });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(carte);
+
+    const marqueurs = points.map((p) => {
+      const m = L.circleMarker([p.lat, p.lon], {
+        radius: 8, color: '#ffffff', weight: 2, fillColor: '#8a3b12', fillOpacity: 0.9,
+      }).addTo(carte);
+      m.bindTooltip(p.nom);
+      if (p.url) {
+        m.bindPopup(`<a href="${echapper(p.url)}">${echapper(p.nom)}</a>`);
+        m.on('click', () => { window.location.href = p.url!; });
+      }
+      return m;
+    });
+
+    const zoom = el.dataset.zoom ? Number(el.dataset.zoom) : undefined;
+    if (points.length === 1 && zoom !== undefined) {
+      carte.setView([points[0].lat, points[0].lon], zoom);
+    } else if (points.length) {
+      carte.fitBounds(L.featureGroup(marqueurs).getBounds(), { padding: [30, 30], maxZoom: 5 });
+    } else {
+      carte.setView([20, 10], 2);
+    }
+  }
+</script>

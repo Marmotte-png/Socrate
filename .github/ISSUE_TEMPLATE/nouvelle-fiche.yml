@@ -1,0 +1,37 @@
+name: Proposer une nouvelle fiche
+description: Suggérer un peuple qui n'a pas encore de fiche
+title: "[Nouvelle fiche] "
+labels: ["nouvelle fiche"]
+body:
+  - type: input
+    id: nom
+    attributes:
+      label: Nom du peuple (et endonyme si connu)
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: Région / pays
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources disponibles
+      description: Ouvrages, articles, rapports (auteur, titre, année). Au moins une.
+    validations:
+      required: true
+  - type: dropdown
+    id: redaction
+    attributes:
+      label: Comptez-vous rédiger la fiche ?
+      options:
+        - Oui, je m'en occupe
+        - Peut-être, avec de l'aide
+        - Non, simple suggestion
+  - type: checkboxes
+    id: ethique
+    attributes:
+      label: Principes
+      options:
+        - label: J'ai lu CONTRIBUTING.md (sourçage et éthique)
+          required: true

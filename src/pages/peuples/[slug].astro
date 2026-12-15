@@ -1,0 +1,72 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Infobox from '../../components/Infobox.astro';
+import ListeTags from '../../components/ListeTags.astro';
+import { tousLesPeuples, type Peuple } from '../../lib/peuples';
+
+export async function getStaticPaths() {
+  const fiches = await tousLesPeuples();
+  return fiches.map((fiche) => ({
+    params: { slug: fiche.id },
+    props: {
+      fiche,
+      voisins: fiche.data.peuples_voisins.map((v) => fiches.find((f) => f.id === v)!),
+    },
+  }));
+}
+
+interface Props { fiche: Peuple; voisins: Peuple[] }
+const { fiche, voisins } = Astro.props;
+const d = fiche.data;
+const { Content, headings } = await render(fiche);
+const sommaire = headings.filter((h) => h.depth === 2);
+const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+<Base titre={d.nom} description={`${d.nom} (${d.endonyme}) — fiche ethnologique de Socrate.`}>
+  <div class="fiche">
+    <article class="fiche-corps" data-pagefind-body>
+      {d.a_verifier && (
+        <p class="a-verifier" role="note">
+          <strong>À VÉRIFIER</strong> — cette fiche est un exemple de démonstration. Son contenu
+          n’a pas encore été relu par un·e spécialiste ; ne la citez pas comme référence.
+        </p>
+      )}
+      <h1 data-pagefind-meta="title">{d.nom}</h1>
+      <p class="endonyme">Endonyme : <span lang="und">{d.endonyme}</span></p>
+      <ListeTags tags={d.tags} />
+      <div class="prose">
+        <Content />
+      </div>
+
+      <section aria-labelledby="sources-titre">
+        <h2 id="sources-titre">Sources</h2>
+        <ol>
+          {d.sources.map((s) => (
+            <li>
+              {s.auteur} ({s.annee}). <cite>{s.titre}</cite>{s.editeur && `. ${s.editeur}`}.
+              {s.isbn && <> ISBN {s.isbn}.</>}
+              {s.doi && <> DOI : <a href={`https://doi.org/${s.doi}`}>{s.doi}</a>.</>}
+              {s.url && <> <a href={s.url}>Lien</a>.</>}
+              {s.note && <> <em>{s.note}</em></>}
+            </li>
+          ))}
+        </ol>
+      </section>
+      <p class="revision">Dernière révision : <time datetime={d.derniere_revision.toISOString().slice(0, 10)}>{dateRevision}</time>.</p>
+    </article>
+
+    <div class="fiche-cote">
+      <Infobox fiche={fiche} voisins={voisins} />
+      {sommaire.length > 0 && (
+        <nav class="sommaire" aria-labelledby="sommaire-titre">
+          <h2 id="sommaire-titre">Sommaire</h2>
+          <ol>
+            {sommaire.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            <li><a href="#sources-titre">Sources</a></li>
+          </ol>
+        </nav>
+      )}
+    </div>
+  </div>
+</Base>

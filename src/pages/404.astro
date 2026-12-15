@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { lien } from '../lib/url';
+---
+<Base titre="Page introuvable">
+  <h1>Page introuvable</h1>
+  <p>Cette page n’existe pas (ou plus). Essayez la <a href={lien('/recherche/')}>recherche</a> ou la <a href={lien('/peuples/')}>liste des peuples</a>.</p>
+</Base>

@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { lien } from '../lib/url';
+---
+<Base titre="Recherche">
+  <h1>Recherche</h1>
+  <div id="recherche" data-bundle={lien('/pagefind/')}></div>
+  <noscript><p>La recherche nécessite JavaScript. Vous pouvez parcourir la <a href={lien('/peuples/')}>liste des peuples</a>.</p></noscript>
+  <p id="recherche-indispo" hidden>
+    L’index de recherche n’est pas disponible (il est généré par <code>npm run build</code>, pas en mode <code>dev</code>).
+  </p>
+</Base>
+
+<script>
+  const el = document.getElementById('recherche')!;
+  const bundle = el.dataset.bundle!;
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = `${bundle}pagefind-ui.css`;
+  document.head.append(css);
+  const s = document.createElement('script');
+  s.src = `${bundle}pagefind-ui.js`;
+  s.onload = () => {
+    // @ts-expect-error — PagefindUI est global, injecté par le script
+    new PagefindUI({ element: '#recherche', showSubResults: true, bundlePath: bundle, translations: { placeholder: 'Rechercher un peuple, une langue, un thème…' } });
+    const champ = el.querySelector('input');
+    const q = new URLSearchParams(location.search).get('q');
+    champ?.focus();
+    if (q && champ) { champ.value = q; champ.dispatchEvent(new Event('input')); }
+  };
+  s.onerror = () => { document.getElementById('recherche-indispo')!.hidden = false; };
+  document.body.append(s);
+</script>
+<style is:global>
+  :root { --pagefind-ui-primary: var(--accent); --pagefind-ui-text: var(--texte); --pagefind-ui-background: var(--fond); --pagefind-ui-border: var(--bordure); --pagefind-ui-tag: var(--fond-2); }
+</style>

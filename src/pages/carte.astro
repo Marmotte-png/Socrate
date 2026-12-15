@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import { tousLesPeuples } from '../lib/peuples';
+import { lien } from '../lib/url';
+const fiches = await tousLesPeuples();
+const points = fiches.map((f) => ({ nom: f.data.nom, lat: f.data.coordonnees.lat, lon: f.data.coordonnees.lon, url: lien(`/peuples/${f.id}/`) }));
+---
+<Base titre="Carte" description="Carte des peuples décrits dans Socrate.">
+  <h1>Carte</h1>
+  <p>Chaque point indique une localisation <em>indicative</em> (un peuple n’est jamais un point sur une carte). Cliquez dessus pour ouvrir la fiche.</p>
+  <Carte points={points} label="Carte de tous les peuples" />
+  <details>
+    <summary>Liste textuelle des points</summary>
+    <ul>{fiches.map((f) => <li><a href={lien(`/peuples/${f.id}/`)}>{f.data.nom}</a> — {f.data.region}</li>)}</ul>
+  </details>
+</Base>
