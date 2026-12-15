@@ -1,0 +1,80 @@
+---
+import Base from '../../layouts/Base.astro';
+import CarteFiche from '../../components/CarteFiche.astro';
+import { tousLesPeuples } from '../../lib/peuples';
+
+const fiches = await tousLesPeuples();
+const unique = (xs: string[]) => [...new Set(xs)].sort((a, b) => a.localeCompare(b, 'fr'));
+const regions = unique(fiches.map((f) => f.data.region));
+const familles = unique(fiches.map((f) => f.data.famille_linguistique));
+const tags = unique(fiches.flatMap((f) => f.data.tags));
+---
+<Base titre="Peuples" description="Liste filtrable des fiches de Socrate.">
+  <h1>Peuples</h1>
+  <p>{fiches.length} fiche{fiches.length > 1 ? 's' : ''} pour l’instant.</p>
+
+  <form class="filtres" id="filtres" aria-label="Filtrer les fiches">
+    <label>Région
+      <select name="region"><option value="">Toutes</option>{regions.map((r) => <option>{r}</option>)}</select>
+    </label>
+    <label>Famille linguistique
+      <select name="famille"><option value="">Toutes</option>{familles.map((r) => <option>{r}</option>)}</select>
+    </label>
+    <label>Thème
+      <select name="tag"><option value="">Tous</option>{tags.map((r) => <option>{r}</option>)}</select>
+    </label>
+    <button type="reset">Réinitialiser</button>
+  </form>
+  <p id="compteur" aria-live="polite" class="sr-only"></p>
+
+  <ul class="grille" id="liste">
+    {fiches.map((f) => (
+      <li data-region={f.data.region} data-famille={f.data.famille_linguistique} data-tags={f.data.tags.join(' ')}>
+        <CarteFiche fiche={f} niveau="h2" />
+      </li>
+    ))}
+  </ul>
+  <p id="aucun" hidden>Aucune fiche ne correspond à ces filtres.</p>
+</Base>
+
+<script>
+  const form = document.getElementById('filtres') as HTMLFormElement;
+  const items = [...document.querySelectorAll<HTMLLIElement>('#liste > li')];
+  const compteur = document.getElementById('compteur')!;
+  const aucun = document.getElementById('aucun')!;
+
+  const appliquer = () => {
+    const f = new FormData(form);
+    const region = String(f.get('region') ?? '');
+    const famille = String(f.get('famille') ?? '');
+    const tag = String(f.get('tag') ?? '');
+    let n = 0;
+    for (const li of items) {
+      const ok =
+        (!region || li.dataset.region === region) &&
+        (!famille || li.dataset.famille === famille) &&
+        (!tag || (li.dataset.tags ?? '').split(' ').includes(tag));
+      li.hidden = !ok;
+      if (ok) n++;
+    }
+    aucun.hidden = n > 0;
+    compteur.textContent = `${n} fiche${n > 1 ? 's' : ''} affichée${n > 1 ? 's' : ''}`;
+    const params = new URLSearchParams();
+    if (region) params.set('region', region);
+    if (famille) params.set('famille', famille);
+    if (tag) params.set('tag', tag);
+    history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+  };
+
+  // Pré-remplissage depuis l'URL (?region=…&tag=…)
+  const init = new URLSearchParams(location.search);
+  for (const nom of ['region', 'famille', 'tag']) {
+    const v = init.get(nom);
+    const sel = form.elements.namedItem(nom) as HTMLSelectElement | null;
+    if (v && sel) sel.value = v;
+  }
+  form.addEventListener('change', appliquer);
+  form.addEventListener('reset', () => setTimeout(appliquer));
+  form.addEventListener('submit', (e) => e.preventDefault());
+  appliquer();
+</script>

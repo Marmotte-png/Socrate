@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import { tousLesPeuples, tousLesTags } from '../../lib/peuples';
+import { lien } from '../../lib/url';
+const tags = tousLesTags(await tousLesPeuples());
+---
+<Base titre="Thèmes">
+  <h1>Thèmes</h1>
+  <ul class="tags">
+    {[...tags].map(([t, n]) => <li><a href={lien(`/tags/${t}/`)}>#{t} <span class="sr-only">:</span>({n})</a></li>)}
+  </ul>
+</Base>

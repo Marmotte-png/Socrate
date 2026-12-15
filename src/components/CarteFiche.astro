@@ -1,0 +1,15 @@
+---
+import type { Peuple } from '../lib/peuples';
+import { lien } from '../lib/url';
+interface Props { fiche: Peuple; niveau?: 'h2' | 'h3' }
+const { fiche, niveau = 'h3' } = Astro.props;
+const Titre = niveau;
+const d = fiche.data;
+---
+<article class="carte-fiche">
+  <Titre><a href={lien(`/peuples/${fiche.id}/`)}>{d.nom}</a></Titre>
+  <p lang="und">{d.endonyme}</p>
+  <p>{d.region} · {d.pays.join(', ')}</p>
+  <p>{d.famille_linguistique}</p>
+  {d.a_verifier && <p><strong>À vérifier</strong></p>}
+</article>

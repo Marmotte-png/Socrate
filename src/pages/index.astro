@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import Carte from '../components/Carte.astro';
+import CarteFiche from '../components/CarteFiche.astro';
+import { tousLesPeuples } from '../lib/peuples';
+import { lien } from '../lib/url';
+const fiches = await tousLesPeuples();
+const recentes = [...fiches].sort((a, b) => +b.data.derniere_revision - +a.data.derniere_revision).slice(0, 6);
+const points = fiches.map((f) => ({ nom: f.data.nom, lat: f.data.coordonnees.lat, lon: f.data.coordonnees.lon, url: lien(`/peuples/${f.id}/`) }));
+---
+<Base>
+  <h1>Socrate</h1>
+  <div class="prose">
+    <p>
+      <strong>Socrate</strong> est une encyclopédie ethnologique libre, en français, écrite collectivement.
+      Chaque fiche présente un peuple — son nom tel qu’il se désigne lui-même, son histoire, son organisation sociale,
+      ses langues — en s’appuyant sur des sources vérifiables.
+    </p>
+    <p><a href={lien('/a-propos/')}>Notre méthode et nos principes éthiques</a> · <a href={lien('/peuples/')}>Parcourir les fiches</a></p>
+  </div>
+
+  <h2>Fiches récemment révisées</h2>
+  <ul class="grille">{recentes.map((f) => <li><CarteFiche fiche={f} /></li>)}</ul>
+
+  <h2>Sur la carte</h2>
+  <Carte classe="carte-accueil" points={points} label="Carte miniature des peuples" />
+  <p><a href={lien('/carte/')}>Ouvrir la carte complète</a></p>
+</Base>

@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import CarteFiche from '../../components/CarteFiche.astro';
+import { tousLesPeuples, tousLesTags, type Peuple } from '../../lib/peuples';
+import { lien } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const fiches = await tousLesPeuples();
+  return [...tousLesTags(fiches).keys()].map((tag) => ({
+    params: { tag },
+    props: { fiches: fiches.filter((f) => f.data.tags.includes(tag)) },
+  }));
+}
+interface Props { fiches: Peuple[] }
+const { tag } = Astro.params;
+const { fiches } = Astro.props;
+---
+<Base titre={`Thème : ${tag}`}>
+  <p><a href={lien('/tags/')}>← Tous les thèmes</a></p>
+  <h1>Thème : #{tag}</h1>
+  <ul class="grille">
+    {fiches.map((f) => <li><CarteFiche fiche={f} niveau="h2" /></li>)}
+  </ul>
+</Base>

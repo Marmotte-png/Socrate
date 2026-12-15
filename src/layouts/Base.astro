@@ -1,0 +1,81 @@
+---
+import '../styles/global.css';
+import { lien } from '../lib/url';
+
+interface Props {
+  titre?: string;
+  description?: string;
+}
+const { titre, description = 'Socrate, encyclopédie ethnologique libre et collaborative, en français.' } = Astro.props;
+const titreComplet = titre ? `${titre} — Socrate` : 'Socrate — encyclopédie ethnologique';
+const chemin = Astro.url.pathname;
+const nav = [
+  { href: lien('/peuples/'), label: 'Peuples' },
+  { href: lien('/carte/'), label: 'Carte' },
+  { href: lien('/tags/'), label: 'Thèmes' },
+  { href: lien('/recherche/'), label: 'Recherche' },
+  { href: lien('/a-propos/'), label: 'À propos' },
+];
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titreComplet}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href={lien('/favicon.svg')} type="image/svg+xml" />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <script is:inline>
+      (() => {
+        const t = localStorage.getItem('socrate-theme')
+          ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'sombre' : 'clair');
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+    <header class="entete">
+      <div class="entete-interieur">
+        <a class="logo" href={lien('/')}>Socrate<span>.</span></a>
+        <nav class="nav-principale" aria-label="Navigation principale">
+          <ul>
+            {nav.map((n) => (
+              <li><a href={n.href} aria-current={chemin.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>
+            ))}
+          </ul>
+        </nav>
+        <button class="bouton-theme" type="button" id="bouton-theme" aria-pressed="false">
+          <span aria-hidden="true">◐</span> Thème sombre
+        </button>
+      </div>
+    </header>
+    <main id="contenu" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="pied">
+      <div>
+        <p>
+          <strong>Socrate</strong> — code sous licence MIT, contenu sous licence
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license">CC BY-SA 4.0</a>.
+          <a href="https://github.com/marmotte-png/socrate">Contribuer sur GitHub</a>.
+        </p>
+      </div>
+    </footer>
+    <script>
+      const bouton = document.getElementById('bouton-theme') as HTMLButtonElement;
+      const maj = () => {
+        const sombre = document.documentElement.dataset.theme === 'sombre';
+        bouton.setAttribute('aria-pressed', String(sombre));
+      };
+      maj();
+      bouton.addEventListener('click', () => {
+        const t = document.documentElement.dataset.theme === 'sombre' ? 'clair' : 'sombre';
+        document.documentElement.dataset.theme = t;
+        localStorage.setItem('socrate-theme', t);
+        maj();
+      });
+    </script>
+  </body>
+</html>

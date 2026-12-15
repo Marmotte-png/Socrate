@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base titre="À propos" description="Méthodologie, éthique et contribution à Socrate.">
+  <div class="prose">
+    <h1>À propos de Socrate</h1>
+    <p>
+      Socrate est une encyclopédie ethnologique libre, en français, rédigée par des contributeurs et contributrices
+      bénévoles. Le nom est un clin d’œil : « je sais que je ne sais rien » est une assez bonne devise pour qui
+      écrit sur la vie des autres.
+    </p>
+
+    <h2 id="methodologie">Méthodologie</h2>
+    <ul>
+      <li><strong>Tout s’appuie sur des sources.</strong> Chaque fiche cite au moins une source publiée et vérifiable (ouvrage, article à comité de lecture, rapport institutionnel). Sans source, le site refuse de se construire.</li>
+      <li><strong>Pas d’invention.</strong> En cas de doute, on écrit <code>TODO</code> plutôt qu’une approximation. Une fiche incomplète vaut mieux qu’une fiche fausse.</li>
+      <li><strong>Dater les informations.</strong> Les chiffres de population portent une année et une source ; une société change, une fiche doit le dire.</li>
+      <li><strong>Distinguer les époques.</strong> Les descriptions classiques (souvent coloniales) sont situées dans leur contexte : « selon Untel, dans les années 1930 » plutôt qu’un présent ethnographique intemporel.</li>
+      <li><strong>Relecture.</strong> Les fiches marquées « À VÉRIFIER » n’ont pas encore été relues.</li>
+    </ul>
+
+    <h2 id="ethique">Éthique</h2>
+    <ul>
+      <li><strong>Préférer les endonymes</strong>, c’est-à-dire le nom qu’un peuple se donne. Les exonymes sont mentionnés, et signalés lorsqu’ils sont péjoratifs.</li>
+      <li><strong>Éviter les clichés</strong> : pas de « peuple primitif », « hors du temps », « dernier survivant de… ». Pas d’exotisme ni de romantisation.</li>
+      <li><strong>Respecter les communautés</strong> : pas de savoirs dont la diffusion est restreinte par les intéressés eux-mêmes (rites secrets, noms des défunts lorsque l’usage l’interdit, etc.), pas de photographies sans consentement.</li>
+      <li><strong>Donner la parole</strong> : les travaux d’auteurs et d’autrices issus des peuples concernés sont activement recherchés et cités.</li>
+      <li><strong>Pluralité</strong> : un peuple n’est pas un bloc homogène. Les désaccords, internes ou entre chercheurs, sont exposés.</li>
+    </ul>
+
+    <h2 id="contribuer">Comment contribuer</h2>
+    <ol>
+      <li>Forkez le dépôt <a href="https://github.com/marmotte-png/socrate">marmotte-png/socrate</a>.</li>
+      <li>Créez une fiche avec <code>npm run nouvelle-fiche mon-slug</code>, puis complétez-la.</li>
+      <li>Vérifiez avec <code>npm run build</code> (schéma, liens morts).</li>
+      <li>Ouvrez une pull request. Une relecture est faite avant publication.</li>
+    </ol>
+    <p>Vous avez repéré une erreur sans vouloir toucher au code ? <a href="https://github.com/marmotte-png/socrate/issues/new/choose">Ouvrez un ticket de correction</a>.</p>
+    <p>Les règles détaillées sont dans le fichier <a href="https://github.com/marmotte-png/socrate/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+
+    <h2 id="licences">Licences</h2>
+    <p>Le code est sous licence MIT ; le contenu des fiches sous licence <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a>. Les cartes utilisent les données © contributeurs OpenStreetMap.</p>
+  </div>
+</Base>

@@ -1,0 +1,35 @@
+name: Signaler une erreur
+description: Une information inexacte, datée, non sourcée ou problématique dans une fiche
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: input
+    id: fiche
+    attributes:
+      label: Fiche concernée (URL ou slug)
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type de problème
+      options:
+        - Erreur factuelle
+        - Source manquante ou invalide
+        - Information datée
+        - Terme péjoratif ou cliché
+        - Contenu qui ne devrait pas être public
+        - Autre
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Citez le passage et expliquez le problème.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources à l'appui

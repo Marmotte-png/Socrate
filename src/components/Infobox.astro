@@ -1,0 +1,54 @@
+---
+import type { Peuple } from '../lib/peuples';
+import { formaterPopulation } from '../lib/peuples';
+import { lien } from '../lib/url';
+import Carte from './Carte.astro';
+
+interface Props { fiche: Peuple; voisins: Peuple[] }
+const { fiche, voisins } = Astro.props;
+const d = fiche.data;
+---
+<aside class="infobox" aria-labelledby="infobox-titre">
+  <h2 id="infobox-titre">En bref</h2>
+  <Carte
+    classe="mini-carte"
+    label={`Localisation approximative : ${d.nom}`}
+    points={[{ nom: d.nom, lat: d.coordonnees.lat, lon: d.coordonnees.lon }]}
+    zoom={4}
+  />
+  <dl>
+    <dt>Endonyme</dt><dd>{d.endonyme}</dd>
+    {d.exonymes.length > 0 && (
+      <>
+        <dt>Exonymes</dt>
+        <dd>
+          <ul>
+            {d.exonymes.map((e) => (
+              <li>
+                {e.nom}
+                {e.pejoratif && <span class="pejoratif"> (péjoratif)</span>}
+                {e.note && <span class="pejoratif"> — {e.note}</span>}
+              </li>
+            ))}
+          </ul>
+        </dd>
+      </>
+    )}
+    <dt>Région</dt><dd>{d.region}</dd>
+    <dt>Pays</dt><dd>{d.pays.join(', ')}</dd>
+    <dt>Langue{d.langues.length > 1 ? 's' : ''}</dt><dd>{d.langues.join(', ')}</dd>
+    <dt>Famille</dt><dd>{d.famille_linguistique}</dd>
+    <dt>Population</dt>
+    <dd>{formaterPopulation(d.population)}<br /><small>Source : {d.population.source}</small></dd>
+    {voisins.length > 0 && (
+      <>
+        <dt>Voisins</dt>
+        <dd>
+          <ul>
+            {voisins.map((v) => <li><a href={lien(`/peuples/${v.id}/`)}>{v.data.nom}</a></li>)}
+          </ul>
+        </dd>
+      </>
+    )}
+  </dl>
+</aside>
