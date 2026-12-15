@@ -1,0 +1,26 @@
+{
+  "name": "socrate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Socrate — encyclopédie ethnologique libre, en français",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build && pagefind --site dist && node scripts/verifier-liens.mjs",
+    "preview": "astro preview",
+    "check": "astro check",
+    "nouvelle-fiche": "node scripts/nouvelle-fiche.mjs",
+    "verifier-liens": "node scripts/verifier-liens.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.5.1",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/leaflet": "^1.9.23",
+    "pagefind": "^1.6.0",
+    "typescript": "^6.0.3"
+  }
+}
