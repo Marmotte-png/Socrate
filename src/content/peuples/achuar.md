@@ -12,7 +12,7 @@ langues: ["achuar"]
 famille_linguistique: "Chicham (jivaro)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["amazonie","horticulture","animisme","cosmologie","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -50,7 +50,7 @@ TODO
 
 ## Croyances et rites
 
-Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 — référence à ajouter aux sources après vérification).
+Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 ; référence à ajouter aux sources après vérification).
 
 ## Culture matérielle
 

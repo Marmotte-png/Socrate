@@ -12,7 +12,7 @@ langues: ["langues sames (same du Nord, de Lule, du Sud, skolt, d’Inari…)"]
 famille_linguistique: "Ouralienne (finno-ougrienne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme","minorite-linguistique","nomadisme","europe"]
 peuples_voisins: []
 sources:
@@ -62,7 +62,7 @@ Les langues sames forment une branche de la famille ouralienne ; plusieurs sont 
 
 ## Situation actuelle
 
-TODO — parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
+TODO : parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
 
 ## Bibliographie
 

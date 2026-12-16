@@ -9,7 +9,7 @@ langues: ["anglais","irlandais (Gaeilge)"]
 famille_linguistique: "Indo-européenne (germanique ; celtique gaélique)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["societes-paysannes","mariage-et-alliance","terrain-classique","controverse","europe"]
 peuples_voisins: []
 sources:

@@ -9,7 +9,7 @@ langues: ["espagnol (andalou)"]
 famille_linguistique: "Indo-européenne (romane)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["honneur","societes-paysannes","terrain-classique","europe"]
 peuples_voisins: []
 sources:

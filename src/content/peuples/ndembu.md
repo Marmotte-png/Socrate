@@ -9,7 +9,7 @@ langues: ["lunda (ndembu)"]
 famille_linguistique: "Niger-Congo (bantoue)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire","rites-de-passage","initiation","bantous","terrain-classique"]
 peuples_voisins: []
 sources:

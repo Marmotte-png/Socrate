@@ -12,7 +12,7 @@ langues: ["albanais (shqip) : guègue au nord, tosque au sud"]
 famille_linguistique: "Indo-européenne (albanaise)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","honneur","europe"]
 peuples_voisins: ["aroumains"]
 sources:

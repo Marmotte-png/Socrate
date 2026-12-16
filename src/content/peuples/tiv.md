@@ -9,7 +9,7 @@ langues: ["tiv"]
 famille_linguistique: "Niger-Congo (bénoué-congo)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["echange","lignages-segmentaires","patrilineaire","agriculture","terrain-classique"]
 peuples_voisins: []
 sources:

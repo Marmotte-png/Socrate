@@ -62,4 +62,4 @@ TODO
 
 ## Bibliographie
 
-TODO — lectures complémentaires (les sources citées vont dans le front-matter).
+TODO : lectures complémentaires (les sources citées vont dans le front-matter).

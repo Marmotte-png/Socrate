@@ -23,10 +23,10 @@ Merci ! Socrate vit de ses contributeurs et contributrices. Voici les règles du
 |---|---|---|
 | `nom` | oui | Nom usuel en français |
 | `endonyme` | oui | Le nom que le peuple se donne |
-| `exonymes` | non | `{nom, pejoratif, note}` — signalez les termes péjoratifs |
+| `exonymes` | non | `{nom, pejoratif, note}`, signalez les termes péjoratifs |
 | `region` | oui | Valeur de `src/lib/regions.ts` |
 | `pays` | oui | Au moins un |
-| `coordonnees` | oui | `{lat, lon}` — point **indicatif** |
+| `coordonnees` | oui | `{lat, lon}`, point **indicatif** |
 | `langues`, `famille_linguistique` | oui | |
 | `population` | oui | `nombre` **ou** `estimation` (ex. « 20 000–30 000 »), + `annee`, `source` |
 | `tags` | non | minuscules et tirets : `matrilineaire`, `nomade`… |

@@ -9,7 +9,7 @@ langues: ["breton (brezhoneg)","gallo","français"]
 famille_linguistique: "Indo-européenne (celtique brittonique ; romane pour le gallo)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["minorite-linguistique","societes-paysannes","auteurs-autochtones","europe"]
 peuples_voisins: []
 sources:

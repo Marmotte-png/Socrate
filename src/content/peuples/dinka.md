@@ -12,7 +12,7 @@ langues: ["dinka (thuɔŋjäŋ)"]
 famille_linguistique: "Nilotique occidentale"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme", "nilotiques", "cosmologie", "terrain-classique", "auteurs-autochtones"]
 peuples_voisins: ["nuer"]
 sources:

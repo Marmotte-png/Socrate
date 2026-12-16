@@ -9,7 +9,7 @@ langues: ["basque (euskara)"]
 famille_linguistique: "Isolat (basque)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["minorite-linguistique","societes-paysannes","europe"]
 peuples_voisins: ["bearnais"]
 sources:
@@ -30,7 +30,7 @@ Les Basques vivent de part et d’autre des Pyrénées occidentales, en Espagne 
 
 ## Histoire
 
-TODO — fueros, guerres carlistes, répression franquiste, autonomie ; sources à ajouter.
+TODO : fueros, guerres carlistes, répression franquiste, autonomie ; sources à ajouter.
 
 ## Organisation sociale
 

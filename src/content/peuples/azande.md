@@ -12,7 +12,7 @@ langues: ["zande (pazande)"]
 famille_linguistique: "Niger-Congo (oubanguienne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["sorcellerie","terrain-classique"]
 peuples_voisins: []
 sources:

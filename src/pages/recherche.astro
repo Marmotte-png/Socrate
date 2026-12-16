@@ -21,7 +21,7 @@ import { lien } from '../lib/url';
   const s = document.createElement('script');
   s.src = `${bundle}pagefind-ui.js`;
   s.onload = () => {
-    // @ts-expect-error — PagefindUI est global, injecté par le script
+    // @ts-expect-error PagefindUI est global, injecté par le script
     new PagefindUI({ element: '#recherche', showSubResults: true, bundlePath: bundle, translations: { placeholder: 'Rechercher un peuple, une langue, un thème…' } });
     const champ = el.querySelector('input');
     const q = new URLSearchParams(location.search).get('q');

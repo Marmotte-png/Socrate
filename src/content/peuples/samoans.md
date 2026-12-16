@@ -9,7 +9,7 @@ langues: ["samoan (gagana Sāmoa)"]
 famille_linguistique: "Austronésienne (polynésienne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chefferie","langues-austronesiennes","terrain-classique","controverse"]
 peuples_voisins: []
 sources:

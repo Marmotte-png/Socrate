@@ -9,7 +9,7 @@ langues: ["bororo"]
 famille_linguistique: "Macro-jê"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire","amazonie","cosmologie","terrain-classique"]
 peuples_voisins: []
 sources:
