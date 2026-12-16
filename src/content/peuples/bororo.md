@@ -1,0 +1,62 @@
+---
+nom: "Bororo"
+endonyme: "Boe"
+exonymes: []
+region: "Amérique du Sud"
+pays: ["Brésil"]
+coordonnees: { lat: -16, lon: -54.5 }
+langues: ["bororo"]
+famille_linguistique: "Macro-jê"
+population:
+  estimation: "TODO"
+  source: "TODO — trouver une estimation récente et sourcée"
+tags: ["matrilineaire","amazonie","cosmologie","terrain-classique"]
+peuples_voisins: []
+sources:
+  - auteur: "Lévi-Strauss, Claude"
+    titre: "Tristes Tropiques"
+    annee: 1955
+    editeur: "Paris, Plon (Terre humaine)"
+derniere_revision: 2026-12-16
+a_verifier: true
+---
+
+## Présentation
+
+Les Boe, appelés Bororo, vivent dans le Mato Grosso, au Brésil. Ils ont été visités par Claude Lévi-Strauss en 1935.
+
+## Histoire
+
+TODO
+
+## Organisation sociale
+
+Dans *Tristes Tropiques* (1955), Lévi-Strauss décrit le village circulaire divisé en deux moitiés et en clans matrilinéaires, et le rôle de cette disposition spatiale dans l’organisation sociale. Les missionnaires salésiens auraient selon lui cherché à défaire ce plan. TODO : sources ethnographiques plus complètes (Encyclopédie bororo des salésiens, etc., à vérifier).
+
+## Parenté
+
+TODO
+
+## Économie
+
+TODO
+
+## Croyances et rites
+
+TODO
+
+## Culture matérielle
+
+TODO
+
+## Langue
+
+TODO
+
+## Situation actuelle
+
+TODO
+
+## Bibliographie
+
+Voir la section Sources ci-dessous.

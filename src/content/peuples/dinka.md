@@ -13,7 +13,7 @@ famille_linguistique: "Nilotique occidentale"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["pastoralisme", "nilotiques"]
+tags: ["pastoralisme", "nilotiques", "cosmologie", "terrain-classique", "auteurs-autochtones"]
 peuples_voisins: ["nuer"]
 sources:
   - auteur: "Lienhardt, Godfrey"

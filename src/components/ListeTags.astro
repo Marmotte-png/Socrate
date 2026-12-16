@@ -1,10 +1,11 @@
 ---
 import { lien } from '../lib/url';
+import { TAGS } from '../lib/tags';
 interface Props { tags: string[]; label?: string }
 const { tags, label = 'Thèmes' } = Astro.props;
 ---
 {tags.length > 0 && (
   <ul class="tags" aria-label={label}>
-    {tags.map((t) => <li><a href={lien(`/tags/${t}/`)}>#{t}</a></li>)}
+    {tags.map((t) => <li><a href={lien(`/tags/${t}/`)} title={TAGS[t]?.description}>{TAGS[t]?.libelle ?? t}</a></li>)}
   </ul>
 )}

@@ -1,24 +1,27 @@
 ---
 import Base from '../../layouts/Base.astro';
 import CarteFiche from '../../components/CarteFiche.astro';
-import { tousLesPeuples, tousLesTags, type Peuple } from '../../lib/peuples';
+import { tousLesPeuples, type Peuple } from '../../lib/peuples';
+import { TAGS, type DefinitionTag } from '../../lib/tags';
 import { lien } from '../../lib/url';
 
 export async function getStaticPaths() {
   const fiches = await tousLesPeuples();
-  return [...tousLesTags(fiches).keys()].map((tag) => ({
+  return Object.entries(TAGS).map(([tag, def]) => ({
     params: { tag },
-    props: { fiches: fiches.filter((f) => f.data.tags.includes(tag)) },
+    props: { def, fiches: fiches.filter((f) => f.data.tags.includes(tag)) },
   }));
 }
-interface Props { fiches: Peuple[] }
-const { tag } = Astro.params;
-const { fiches } = Astro.props;
+interface Props { def: DefinitionTag; fiches: Peuple[] }
+const { def, fiches } = Astro.props;
 ---
-<Base titre={`Thème : ${tag}`}>
+<Base titre={`Thème : ${def.libelle}`} description={def.description}>
   <p><a href={lien('/tags/')}>← Tous les thèmes</a></p>
-  <h1>Thème : #{tag}</h1>
-  <ul class="grille">
-    {fiches.map((f) => <li><CarteFiche fiche={f} niveau="h2" /></li>)}
-  </ul>
+  <h1>{def.libelle}</h1>
+  <p class="revision">{def.categorie}</p>
+  <p class="prose">{def.description}</p>
+  <h2>Fiches ({fiches.length})</h2>
+  {fiches.length
+    ? <ul class="grille">{fiches.map((f) => <li><CarteFiche fiche={f} niveau="h3" /></li>)}</ul>
+    : <p>Aucune fiche pour l’instant. <a href="https://github.com/Marmotte-png/Socrate/issues/new/choose">Proposez-en une !</a></p>}
 </Base>
