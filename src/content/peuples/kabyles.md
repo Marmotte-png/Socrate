@@ -8,8 +8,8 @@ coordonnees: { lat: 36.6, lon: 4.3 }
 langues: ["kabyle (taqbaylit)"]
 famille_linguistique: "Afro-asiatique (berbère)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 6 millions (dont environ 1 million en France)"
+  source: "estimations linguistiques (Encyclopédie Wiley Blackwell ; rapport du Comité consultatif pour la promotion des langues régionales, 2013, pour la France) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; chiffres débattus, pas de recensement ethnique en Algérie"
 tags: ["agriculture","patrilineaire","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -27,7 +27,7 @@ Les Kabyles sont un peuple de langue berbère (amazighe) de Kabylie, dans le nor
 
 ## Histoire
 
-TODO : histoire longue (berbère, ottomane, coloniale), révoltes, « Printemps berbère » de 1980 ; sources à ajouter.
+TODO — histoire longue (berbère, ottomane, coloniale), révoltes, « Printemps berbère » de 1980 ; sources à ajouter.
 
 ## Organisation sociale
 

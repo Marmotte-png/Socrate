@@ -8,8 +8,8 @@ coordonnees: { lat: -13.8, lon: -172 }
 langues: ["samoan (gagana Sāmoa)"]
 famille_linguistique: "Austronésienne (polynésienne)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "700 000 à 800 000 (diaspora comprise)"
+  source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; total non sourcé, somme de chiffres nationaux"
 tags: ["chefferie","langues-austronesiennes","terrain-classique","controverse"]
 peuples_voisins: []
 sources:

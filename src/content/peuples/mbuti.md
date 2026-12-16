@@ -11,8 +11,8 @@ coordonnees: { lat: 1.5, lon: 28.5 }
 langues: ["langues de leurs voisins agriculteurs (TODO : préciser)"]
 famille_linguistique: "TODO"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "30 000 à 40 000"
+  source: "article de presse cité par Wikipédia ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; estimation peu fiable, à remplacer par une source scientifique"
 tags: ["chasse-cueillette","terrain-classique"]
 peuples_voisins: []
 sources:

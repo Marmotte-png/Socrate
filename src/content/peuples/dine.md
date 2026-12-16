@@ -11,8 +11,8 @@ coordonnees: { lat: 36.1, lon: -109.5 }
 langues: ["navajo (diné bizaad)"]
 famille_linguistique: "Na-dené (athapascane méridionale)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 427414
+  source: "Navajo Nation, citoyens inscrits (enrolled) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["matrilineaire","pastoralisme","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -30,7 +30,7 @@ Les Diné vivent principalement dans le sud-ouest des États-Unis (Arizona, Nouv
 
 ## Histoire
 
-TODO : la « Longue Marche » (1864) et la détention à Bosque Redondo, puis le traité de 1868 ; ajouter une source.
+TODO — la « Longue Marche » (1864) et la détention à Bosque Redondo, puis le traité de 1868 ; ajouter une source.
 
 ## Organisation sociale
 

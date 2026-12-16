@@ -8,8 +8,9 @@ coordonnees: { lat: 42.15, lon: 9.1 }
 langues: ["corse (corsu)","français"]
 famille_linguistique: "Indo-européenne (romane)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 322 000 habitants de l’île"
+  annee: 2013
+  source: "INSEE, estimation de population au 1er janvier 2013 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; nombre d’habitants, toutes origines confondues"
 tags: ["minorite-linguistique","honneur","europe"]
 peuples_voisins: []
 sources:

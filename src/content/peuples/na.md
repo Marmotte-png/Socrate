@@ -11,8 +11,8 @@ coordonnees: { lat: 27.7, lon: 100.8 }
 langues: ["na (narua)"]
 famille_linguistique: "Sino-tibétaine"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 50 000"
+  source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; source non indiquée par l’article"
 tags: ["matrilineaire","mariage-et-alliance","agriculture","controverse"]
 peuples_voisins: []
 sources:

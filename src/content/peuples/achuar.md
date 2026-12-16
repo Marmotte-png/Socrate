@@ -11,8 +11,8 @@ coordonnees: { lat: -2.5, lon: -77 }
 langues: ["achuar"]
 famille_linguistique: "Chicham (jivaro)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 19 000 (environ 7 000 en Équateur, 12 000 au Pérou)"
+  source: "site « Los Achuar de la Amazonía Peruana » (achuarperu.org, consulté 2011) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["amazonie","horticulture","animisme","cosmologie","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -50,7 +50,7 @@ TODO
 
 ## Croyances et rites
 
-Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 ; référence à ajouter aux sources après vérification).
+Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 — référence à ajouter aux sources après vérification).
 
 ## Culture matérielle
 

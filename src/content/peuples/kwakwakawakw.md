@@ -11,8 +11,9 @@ coordonnees: { lat: 50.6, lon: -127 }
 langues: ["kwak’wala"]
 famille_linguistique: "Wakashane"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 3665
+  annee: 2016
+  source: "Recensement du Canada 2016 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["potlatch","echange","cote-nord-ouest","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -50,7 +51,7 @@ TODO
 
 ## Culture matérielle
 
-TODO : mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
+TODO — mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
 
 ## Langue
 

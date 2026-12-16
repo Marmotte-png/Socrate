@@ -8,8 +8,9 @@ coordonnees: { lat: 2.5, lon: -63.5 }
 langues: ["langues yanomami (yanomam, yanomamö, sanumá, ninam…)"]
 famille_linguistique: "Yanomami"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 35 000 (Brésil et Venezuela)"
+  annee: 2011
+  source: "chiffres nationaux de 2009 et 2011 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["chamanisme","amazonie","cosmologie","auteurs-autochtones","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
@@ -55,7 +56,7 @@ TODO
 
 ## Situation actuelle
 
-TODO : orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
+TODO — orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
 
 ## Bibliographie
 

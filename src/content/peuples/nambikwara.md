@@ -8,8 +8,9 @@ coordonnees: { lat: -13.5, lon: -59.5 }
 langues: ["langues nambikwara"]
 famille_linguistique: "Nambikwara"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 1150
+  annee: 2000
+  source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; source exacte non identifiée"
 tags: ["amazonie","chasse-cueillette","horticulture","terrain-classique"]
 peuples_voisins: []
 sources:

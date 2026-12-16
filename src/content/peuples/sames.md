@@ -11,8 +11,8 @@ coordonnees: { lat: 68.5, lon: 23 }
 langues: ["langues sames (same du Nord, de Lule, du Sud, skolt, d’Inari…)"]
 famille_linguistique: "Ouralienne (finno-ougrienne)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 80 000 (fourchette 64 000 à 107 000)"
+  source: "Samiskt informationscentrum, « Sámi in Sweden » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; pas de définition statistique commune entre pays"
 tags: ["pastoralisme","minorite-linguistique","nomadisme","europe"]
 peuples_voisins: []
 sources:
@@ -62,7 +62,7 @@ Les langues sames forment une branche de la famille ouralienne ; plusieurs sont 
 
 ## Situation actuelle
 
-TODO : parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
+TODO — parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
 
 ## Bibliographie
 
