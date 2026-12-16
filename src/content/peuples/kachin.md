@@ -35,7 +35,7 @@ Edmund Leach (1954) montre que les communautés kachin oscillent entre deux mod�
 
 ## Parenté
 
-Leach décrit aussi un système de mariage asymétrique entre lignages « donneurs » et « preneurs » de femmes, que Lévi-Strauss a discuté dans *Les Structures élémentaires de la parenté* (1949). TODO : préciser.
+Leach décrit aussi un système de mariage asymétrique entre lignages « donneurs » et « preneurs » de femmes, Lévi-Strauss avait déjà analysé le mariage kachin, à partir de sources antérieures, dans *Les Structures élémentaires de la parenté* (1949) ; Leach a discuté et critiqué cette analyse, d’abord dans un article de 1951, puis dans son livre. TODO : préciser.
 
 ## Économie
 
