@@ -35,7 +35,7 @@ TODO
 
 ## Organisation sociale
 
-Il s’intéresse notamment à la chefferie, fondée sur le consentement et la générosité du chef plutôt que sur la contrainte. TODO : situer ces observations (brèves, en 1938) et ajouter des travaux récents.
+Lévi-Strauss s’intéresse notamment à la chefferie, fondée sur le consentement et la générosité du chef plutôt que sur la contrainte. TODO : situer ces observations (brèves, en 1938) et ajouter des travaux récents.
 
 ## Parenté
 

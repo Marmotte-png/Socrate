@@ -10,7 +10,7 @@ famille_linguistique: "Austronésienne (polynésienne)"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["chefferie","langues-austronesiennes","controverse"]
+tags: ["chefferie","langues-austronesiennes","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
   - auteur: "Mead, Margaret"
@@ -29,9 +29,11 @@ a_verifier: true
 
 Les Samoans vivent dans l’archipel des Samoa (État indépendant et territoire américain) et dans une large diaspora (Nouvelle-Zélande, Australie, États-Unis).
 
+Margaret Mead (1928) décrit une adolescence samoane peu conflictuelle, et en tire un argument en faveur du poids de la culture sur la biologie. Derek Freeman (1983) a vivement contesté ce portrait. La controverse Mead-Freeman a elle-même donné lieu à une abondante littérature ; TODO : présenter les réponses à Freeman et des points de vue samoans.
+
 ## Histoire
 
-Margaret Mead (1928) décrit une adolescence samoane peu conflictuelle, et en tire un argument en faveur du poids de la culture sur la biologie. Derek Freeman (1983) a vivement contesté ce portrait. La controverse Mead-Freeman a elle-même donné lieu à une abondante littérature ; TODO : présenter les réponses à Freeman et des points de vue samoans.
+TODO
 
 ## Organisation sociale
 

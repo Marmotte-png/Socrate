@@ -173,7 +173,7 @@ export const TAGS: Record<string, DefinitionTag> = {
     libelle: 'Côte nord-ouest',
     categorie: 'Langues et groupes',
     description:
-      'Peuples de la côte pacifique de l’Amérique du Nord, de l’Alaska à l’État de Washington : sociétés de pêcheurs (saumon notamment), à rangs, connues pour leurs mâts sculptés et le potlatch.',
+      'Peuples de la côte pacifique de l’Amérique du Nord, du sud-est de l’Alaska au nord de la Californie : sociétés de pêcheurs (saumon notamment), à rangs, connues pour leurs mâts sculptés et le potlatch.',
   },
 
   // Histoire de la discipline

@@ -13,7 +13,7 @@ famille_linguistique: "Wakashane"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["potlatch","echange","cote-nord-ouest","terrain-classique","auteurs-autochtones"]
+tags: ["potlatch","echange","cote-nord-ouest","terrain-classique"]
 peuples_voisins: []
 sources:
   - auteur: "Boas, Franz"
@@ -58,7 +58,7 @@ TODO
 
 ## Situation actuelle
 
-TODO. Note : une partie des données de Boas a été recueillie avec George Hunt, d’ascendance tlingit élevé chez les Kwakwaka’wakw ; à documenter avec source.
+TODO. Note : une partie des données de Boas a été recueillie avec George Hunt, né d’une mère tlingit et d’un père anglais, élevé à Fort Rupert parmi les Kwakwaka’wakw ; à documenter avec source.
 
 ## Bibliographie
 

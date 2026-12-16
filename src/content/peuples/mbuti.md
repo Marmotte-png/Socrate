@@ -13,7 +13,7 @@ famille_linguistique: "TODO"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["chasse-cueillette","terrain-classique","controverse"]
+tags: ["chasse-cueillette","terrain-classique"]
 peuples_voisins: []
 sources:
   - auteur: "Turnbull, Colin M."

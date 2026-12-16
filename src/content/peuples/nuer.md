@@ -13,7 +13,7 @@ famille_linguistique: "Nilotique occidentale"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["pastoralisme", "lignages-segmentaires", "nilotiques", "societe-sans-etat", "patrilineaire", "terrain-classique", "controverse"]
+tags: ["pastoralisme", "lignages-segmentaires", "nilotiques", "societe-sans-etat", "patrilineaire", "terrain-classique"]
 peuples_voisins: ["dinka"]
 sources:
   - auteur: "Evans-Pritchard, E. E."
@@ -24,7 +24,7 @@ sources:
     titre: "Nuer Dilemmas: Coping with Money, War, and the State"
     annee: 1996
     editeur: "Berkeley, University of California Press"
-derniere_revision: 2026-12-15
+derniere_revision: 2026-12-16
 a_verifier: true
 ---
 
