@@ -6,7 +6,7 @@ exonymes:
     pejoratif: true
     note: "jugé péjoratif au Canada et au Groenland ; reste employé en Alaska pour englober Inupiat et Yupiit"
 region: "Arctique"
-pays: ["Canada","Groenland (Danemark)","États-Unis (Alaska)","Russie (Tchoukotka)"]
+pays: ["Canada","Groenland (Danemark)","États-Unis (Alaska)"]
 coordonnees: { lat: 66, lon: -75 }
 langues: ["inuktitut et autres langues inuit"]
 famille_linguistique: "Eskimo-aléoute"

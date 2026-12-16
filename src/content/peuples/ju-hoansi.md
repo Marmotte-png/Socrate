@@ -49,7 +49,7 @@ TODO
 
 ## Économie
 
-Richard Lee (1979) a quantifié le temps de travail et l’alimentation d’un groupe de chasseurs-cueilleurs, données qui ont nourri l’idée d’une « société d’abondance » chez les chasseurs-cueilleurs. Cette lecture a été contestée dans le « débat du Kalahari » (révisionnistes soulignant l’histoire des contacts avec les éleveurs et le marché). TODO : référencer précisément les positions révisionnistes.
+Dès les années 1960, Richard Lee a quantifié le temps de travail et l’alimentation d’un groupe de chasseurs-cueilleurs ; Marshall Sahlins s’est appuyé sur ces premières données pour formuler l’idée d’une « société d’abondance originelle » (années 1960-1970). Lee en donne une présentation développée dans sa monographie de 1979. Cette lecture a été contestée dans le « débat du Kalahari » (révisionnistes soulignant l’histoire des contacts avec les éleveurs et le marché). TODO : référencer précisément les positions révisionnistes.
 
 ## Croyances et rites
 

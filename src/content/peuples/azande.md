@@ -13,7 +13,7 @@ famille_linguistique: "Niger-Congo (oubanguienne)"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["sorcellerie","chefferie","terrain-classique"]
+tags: ["sorcellerie","terrain-classique"]
 peuples_voisins: []
 sources:
   - auteur: "Evans-Pritchard, E. E."

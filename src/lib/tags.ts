@@ -173,7 +173,7 @@ export const TAGS: Record<string, DefinitionTag> = {
     libelle: 'Côte nord-ouest',
     categorie: 'Langues et groupes',
     description:
-      'Peuples de la côte pacifique de l’Amérique du Nord, de l’Alaska à l’État de Washington : sociétés de pêcheurs (saumon notamment), à rangs, connues pour leurs mâts sculptés et le potlatch.',
+      'Peuples de la côte pacifique de l’Amérique du Nord, du sud-est de l’Alaska au nord de la Californie : sociétés de pêcheurs (saumon notamment), à rangs, connues pour leurs mâts sculptés et le potlatch.',
   },
 
   // Histoire de la discipline
@@ -194,5 +194,35 @@ export const TAGS: Record<string, DefinitionTag> = {
     categorie: 'Histoire de la discipline',
     description:
       'Fiches dont les sources comprennent des travaux écrits ou co-écrits par des membres du peuple concerné.',
+  },
+  honneur: {
+    libelle: 'Honneur et honte',
+    categorie: 'Organisation politique',
+    description:
+      'Thème central de l’anthropologie méditerranéenne des années 1950-1970 (Pitt-Rivers, Campbell, Bourdieu) : la réputation d’une famille, liée notamment à la conduite de ses membres, règle une grande partie des relations sociales. Le modèle d’une « aire culturelle méditerranéenne » unifiée par l’honneur a ensuite été critiqué.',
+  },
+  'minorite-linguistique': {
+    libelle: 'Minorité linguistique',
+    categorie: 'Langues et groupes',
+    description:
+      'Peuples dont la langue n’est pas (ou pas seule) la langue officielle de l’État où ils vivent : breton, basque, langues sames, romani… Souvent liés à des politiques passées d’assimilation et à des mouvements actuels de revitalisation.',
+  },
+  'societes-paysannes': {
+    libelle: 'Sociétés paysannes',
+    categorie: 'Économie',
+    description:
+      'Communautés rurales intégrées à un État et à un marché, étudiées par les « études de communauté » et l’ethnologie de l’Europe : exploitation familiale, héritage de la terre, célibat, exode rural.',
+  },
+  nomadisme: {
+    libelle: 'Nomadisme et itinérance',
+    categorie: 'Économie',
+    description:
+      'Modes de vie où le groupe se déplace régulièrement : transhumance pastorale, itinérance commerciale ou artisanale. Les politiques de sédentarisation forcée ont touché la plupart des groupes concernés.',
+  },
+  europe: {
+    libelle: 'Ethnologie de l’Europe',
+    categorie: 'Histoire de la discipline',
+    description:
+      'Fiches issues de l’anthropologie de l’Europe, longtemps tenue pour moins « légitime » que l’étude de terrains lointains. Elle porte souvent sur des régions ou des minorités plutôt que sur des nations entières.',
   },
 };

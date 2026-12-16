@@ -10,7 +10,7 @@ famille_linguistique: "Yanomami"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["chamanisme","amazonie","cosmologie","auteurs-autochtones","controverse"]
+tags: ["chamanisme","amazonie","cosmologie","auteurs-autochtones","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
   - auteur: "Kopenawa, Davi et Albert, Bruce"
