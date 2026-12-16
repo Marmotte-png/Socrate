@@ -9,7 +9,7 @@ langues: ["langues nambikwara"]
 famille_linguistique: "Nambikwara"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["amazonie","chasse-cueillette","horticulture","terrain-classique"]
 peuples_voisins: []
 sources:

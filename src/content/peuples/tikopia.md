@@ -9,7 +9,7 @@ langues: ["tikopia"]
 famille_linguistique: "Austronésienne (polynésienne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chefferie","patrilineaire","langues-austronesiennes","terrain-classique"]
 peuples_voisins: []
 sources:

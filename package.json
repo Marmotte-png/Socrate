@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Socrate — encyclopédie ethnologique libre, en français",
+  "description": "Socrate, encyclopédie ethnologique libre, en français",
   "license": "MIT",
   "scripts": {
     "dev": "astro dev",

@@ -9,7 +9,7 @@ langues: ["grec"]
 famille_linguistique: "Indo-européenne (hellénique)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme","nomadisme","honneur","terrain-classique","europe"]
 peuples_voisins: ["aroumains"]
 sources:
@@ -55,7 +55,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — sédentarisation largement achevée.
+TODO : sédentarisation largement achevée.
 
 ## Bibliographie
 

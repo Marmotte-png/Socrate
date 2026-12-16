@@ -9,7 +9,7 @@ langues: ["baruya"]
 famille_linguistique: "Angan"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["initiation","grands-hommes","horticulture","patrilineaire","terrain-classique"]
 peuples_voisins: []
 sources:

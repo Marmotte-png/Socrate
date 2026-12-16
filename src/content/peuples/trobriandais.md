@@ -9,7 +9,7 @@ langues: ["kilivila"]
 famille_linguistique: "Austronésienne (océanienne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire", "kula", "horticulture", "echange", "chefferie", "langues-austronesiennes", "terrain-classique", "controverse"]
 peuples_voisins: []
 sources:

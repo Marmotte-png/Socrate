@@ -9,7 +9,7 @@ langues: ["talni"]
 famille_linguistique: "Niger-Congo (gur)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","societe-sans-etat","terrain-classique"]
 peuples_voisins: []
 sources:

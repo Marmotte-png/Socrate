@@ -12,7 +12,7 @@ langues: ["inuktitut et autres langues inuit"]
 famille_linguistique: "Eskimo-aléoute"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette","chamanisme","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -58,7 +58,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — Nunavut (1999), autonomie du Groenland, Conseil circumpolaire inuit ; sources à ajouter. Cette fiche devrait à terme être découpée en fiches régionales.
+TODO : Nunavut (1999), autonomie du Groenland, Conseil circumpolaire inuit ; sources à ajouter. Cette fiche devrait à terme être découpée en fiches régionales.
 
 ## Bibliographie
 

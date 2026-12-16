@@ -12,7 +12,7 @@ langues: ["kwak’wala"]
 famille_linguistique: "Wakashane"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["potlatch","echange","cote-nord-ouest","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -50,7 +50,7 @@ TODO
 
 ## Culture matérielle
 
-TODO — mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
+TODO : mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
 
 ## Langue
 

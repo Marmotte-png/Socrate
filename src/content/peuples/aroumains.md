@@ -12,7 +12,7 @@ langues: ["aroumain"]
 famille_linguistique: "Indo-européenne (romane orientale)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme","nomadisme","minorite-linguistique","europe"]
 peuples_voisins: ["sarakatsanes","albanais"]
 sources:
@@ -54,7 +54,7 @@ TODO
 
 ## Langue
 
-TODO — rapport avec le roumain (langue distincte ou dialecte : débat aussi politique) ; source.
+TODO : rapport avec le roumain (langue distincte ou dialecte : débat aussi politique) ; source.
 
 ## Situation actuelle
 

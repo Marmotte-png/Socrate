@@ -12,6 +12,6 @@ const points = fiches.map((f) => ({ nom: f.data.nom, lat: f.data.coordonnees.lat
   <Carte points={points} label="Carte de tous les peuples" />
   <details>
     <summary>Liste textuelle des points</summary>
-    <ul>{fiches.map((f) => <li><a href={lien(`/peuples/${f.id}/`)}>{f.data.nom}</a> — {f.data.region}</li>)}</ul>
+    <ul>{fiches.map((f) => <li><a href={lien(`/peuples/${f.id}/`)}>{f.data.nom}</a> ({f.data.region})</li>)}</ul>
   </details>
 </Base>

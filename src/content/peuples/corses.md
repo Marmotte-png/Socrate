@@ -9,7 +9,7 @@ langues: ["corse (corsu)","français"]
 famille_linguistique: "Indo-européenne (romane)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["minorite-linguistique","honneur","europe"]
 peuples_voisins: []
 sources:

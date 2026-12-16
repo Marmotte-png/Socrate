@@ -9,7 +9,7 @@ langues: ["langues dogon (plusieurs langues distinctes)"]
 famille_linguistique: "Dogon (classification débattue)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["agriculture","cosmologie","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
@@ -59,7 +59,7 @@ Il n’existe pas « une » langue dogon mais un ensemble de langues parfois mut
 
 ## Situation actuelle
 
-TODO — la région est touchée par les violences armées depuis les années 2010 ; à documenter avec des sources récentes.
+TODO : la région est touchée par les violences armées depuis les années 2010 ; à documenter avec des sources récentes.
 
 ## Bibliographie
 

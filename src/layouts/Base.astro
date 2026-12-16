@@ -7,7 +7,7 @@ interface Props {
   description?: string;
 }
 const { titre, description = 'Socrate, encyclopédie ethnologique libre et collaborative, en français.' } = Astro.props;
-const titreComplet = titre ? `${titre} — Socrate` : 'Socrate — encyclopédie ethnologique';
+const titreComplet = titre ? `${titre} | Socrate` : 'Socrate, encyclopédie ethnologique';
 const chemin = Astro.url.pathname;
 const nav = [
   { href: lien('/peuples/'), label: 'Peuples' },
@@ -57,7 +57,7 @@ const nav = [
     <footer class="pied">
       <div>
         <p>
-          <strong>Socrate</strong> — code sous licence MIT, contenu sous licence
+          <strong>Socrate</strong> : code sous licence MIT, contenu sous licence
           <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr" rel="license">CC BY-SA 4.0</a>.
           <a href="https://github.com/marmotte-png/socrate">Contribuer sur GitHub</a>.
         </p>

@@ -105,7 +105,7 @@ export const TAGS: Record<string, DefinitionTag> = {
     libelle: 'Chamanisme',
     categorie: 'Croyances et rites',
     description:
-      'Ensemble de pratiques où un spécialiste (chamane) entre en relation avec des êtres invisibles — esprits, ancêtres, « maîtres » des animaux — pour soigner, protéger ou guider. Le mot vient d’une langue toungouse de Sibérie ; son extension au monde entier est discutée.',
+      'Ensemble de pratiques où un spécialiste (chamane) entre en relation avec des êtres invisibles (esprits, ancêtres, « maîtres » des animaux) pour soigner, protéger ou guider. Le mot vient d’une langue toungouse de Sibérie ; son extension au monde entier est discutée.',
   },
   sorcellerie: {
     libelle: 'Sorcellerie',

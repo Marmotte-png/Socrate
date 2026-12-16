@@ -15,7 +15,7 @@ langues: ["ju/’hoan"]
 famille_linguistique: "Kx’a (langues dites « khoisan »)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette","langues-khoe-san","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
@@ -65,7 +65,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — sédentarisation, droits fonciers (conservancy de Nyae Nyae), à documenter.
+TODO : sédentarisation, droits fonciers (conservancy de Nyae Nyae), à documenter.
 
 ## Bibliographie
 

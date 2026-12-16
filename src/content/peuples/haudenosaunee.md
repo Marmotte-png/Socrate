@@ -12,7 +12,7 @@ langues: ["mohawk","oneida","onondaga","cayuga","seneca","tuscarora"]
 famille_linguistique: "Iroquoienne"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -26,7 +26,7 @@ a_verifier: true
 
 ## Présentation
 
-Les Haudenosaunee (« peuple de la maison longue ») forment une confédération de nations — Mohawk, Oneida, Onondaga, Cayuga, Seneca, puis Tuscarora — entre l’État de New York, l’Ontario et le Québec.
+Les Haudenosaunee (« peuple de la maison longue ») forment une confédération de nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca, puis Tuscarora) entre l’État de New York, l’Ontario et le Québec.
 
 ## Histoire
 

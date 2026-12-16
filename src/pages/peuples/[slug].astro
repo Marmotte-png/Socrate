@@ -23,12 +23,12 @@ const { Content, headings } = await render(fiche);
 const sommaire = headings.filter((h) => h.depth === 2);
 const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 ---
-<Base titre={d.nom} description={`${d.nom} (${d.endonyme}) — fiche ethnologique de Socrate.`}>
+<Base titre={d.nom} description={`${d.nom} (${d.endonyme}) : fiche ethnologique de Socrate.`}>
   <div class="fiche">
     <article class="fiche-corps" data-pagefind-body>
       {d.a_verifier && (
         <p class="a-verifier" role="note">
-          <strong>À VÉRIFIER</strong> — cette fiche est un exemple de démonstration. Son contenu
+          <strong>À VÉRIFIER</strong> : cette fiche est un exemple de démonstration. Son contenu
           n’a pas encore été relu par un·e spécialiste ; ne la citez pas comme référence.
         </p>
       )}

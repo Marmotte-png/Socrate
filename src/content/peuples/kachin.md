@@ -9,7 +9,7 @@ langues: ["jinghpaw","autres langues des groupes kachin"]
 famille_linguistique: "Sino-tibétaine"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","mariage-et-alliance","chefferie","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -55,7 +55,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — conflit armé au Kachin depuis des décennies ; sources récentes à ajouter.
+TODO : conflit armé au Kachin depuis des décennies ; sources récentes à ajouter.
 
 ## Bibliographie
 

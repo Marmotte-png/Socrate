@@ -12,7 +12,7 @@ langues: ["langues de leurs voisins agriculteurs (TODO : préciser)"]
 famille_linguistique: "TODO"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette","terrain-classique"]
 peuples_voisins: []
 sources:

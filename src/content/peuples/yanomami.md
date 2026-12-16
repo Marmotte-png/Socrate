@@ -9,7 +9,7 @@ langues: ["langues yanomami (yanomam, yanomamö, sanumá, ninam…)"]
 famille_linguistique: "Yanomami"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chamanisme","amazonie","cosmologie","auteurs-autochtones","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
@@ -55,7 +55,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
+TODO : orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
 
 ## Bibliographie
 

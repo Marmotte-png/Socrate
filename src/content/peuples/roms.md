@@ -12,7 +12,7 @@ langues: ["romani (nombreux dialectes)","langues des pays de résidence"]
 famille_linguistique: "Indo-européenne (indo-aryenne)"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["minorite-linguistique","nomadisme","europe"]
 peuples_voisins: []
 sources:
@@ -62,7 +62,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — discriminations, ségrégation scolaire, expulsions ; sources institutionnelles (Conseil de l’Europe, FRA) à ajouter.
+TODO : discriminations, ségrégation scolaire, expulsions ; sources institutionnelles (Conseil de l’Europe, FRA) à ajouter.
 
 ## Bibliographie
 

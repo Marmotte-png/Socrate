@@ -12,7 +12,7 @@ langues: ["na (narua)"]
 famille_linguistique: "Sino-tibétaine"
 population:
   estimation: "TODO"
-  source: "TODO — trouver une estimation récente et sourcée"
+  source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire","mariage-et-alliance","agriculture","controverse"]
 peuples_voisins: []
 sources:
