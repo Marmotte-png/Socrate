@@ -16,7 +16,7 @@ sources:
   - auteur: "Malinowski, Bronisław"
     titre: "Argonauts of the Western Pacific"
     annee: 1922
-    editeur: "Londres, Routledge & Kegan Paul"
+    editeur: "Londres, George Routledge & Sons"
   - auteur: "Weiner, Annette B."
     titre: "Women of Value, Men of Renown: New Perspectives in Trobriand Exchange"
     annee: 1976

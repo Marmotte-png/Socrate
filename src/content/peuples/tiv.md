@@ -17,6 +17,7 @@ sources:
     titre: "Some Principles of Exchange and Investment among the Tiv"
     annee: 1955
     editeur: "American Anthropologist, vol. 57, n° 1"
+    doi: "10.1525/aa.1955.57.1.02a00080"
   - auteur: "Bohannan, Laura et Bohannan, Paul"
     titre: "The Tiv of Central Nigeria"
     annee: 1953

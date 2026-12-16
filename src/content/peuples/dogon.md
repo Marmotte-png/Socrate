@@ -21,6 +21,7 @@ sources:
     titre: "Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule"
     annee: 1991
     editeur: "Current Anthropology, vol. 32, n° 2"
+    doi: "10.1086/203932"
 derniere_revision: 2026-12-16
 a_verifier: true
 ---

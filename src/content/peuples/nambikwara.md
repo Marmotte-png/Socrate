@@ -16,7 +16,8 @@ sources:
   - auteur: "Lévi-Strauss, Claude"
     titre: "La vie familiale et sociale des Indiens Nambikwara"
     annee: 1948
-    editeur: "Journal de la Société des Américanistes, vol. 37"
+    editeur: "Journal de la Société des Américanistes, vol. 37, n° 1"
+    doi: "10.3406/jsa.1948.2366"
   - auteur: "Lévi-Strauss, Claude"
     titre: "Tristes Tropiques"
     annee: 1955

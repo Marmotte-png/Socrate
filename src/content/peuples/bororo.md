@@ -17,6 +17,11 @@ sources:
     titre: "Tristes Tropiques"
     annee: 1955
     editeur: "Paris, Plon (Terre humaine)"
+  - auteur: "Lévi-Strauss, Claude"
+    titre: "Contribution à l’étude de l’organisation sociale des Indiens Bororo"
+    annee: 1936
+    editeur: "Journal de la Société des Américanistes, vol. 28, n° 2"
+    doi: "10.3406/jsa.1936.1942"
 derniere_revision: 2026-12-16
 a_verifier: true
 ---
