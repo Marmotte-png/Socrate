@@ -1,12 +1,30 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { tousLesPeuples, tousLesTags } from '../../lib/peuples';
+import { TAGS } from '../../lib/tags';
 import { lien } from '../../lib/url';
-const tags = tousLesTags(await tousLesPeuples());
+
+const compte = tousLesTags(await tousLesPeuples());
+const categories = new Map<string, [string, (typeof TAGS)[string]][]>();
+for (const [slug, def] of Object.entries(TAGS).sort((a, b) => a[1].libelle.localeCompare(b[1].libelle, 'fr'))) {
+  if (!categories.has(def.categorie)) categories.set(def.categorie, []);
+  categories.get(def.categorie)!.push([slug, def]);
+}
 ---
-<Base titre="Thèmes">
+<Base titre="Thèmes" description="Les thèmes de Socrate, expliqués.">
   <h1>Thèmes</h1>
-  <ul class="tags">
-    {[...tags].map(([t, n]) => <li><a href={lien(`/tags/${t}/`)}>#{t} <span class="sr-only">:</span>({n})</a></li>)}
-  </ul>
+  <p class="prose">Chaque fiche est classée par thèmes. Voici ce que recouvre chacun d’eux.</p>
+  {[...categories].map(([cat, tags]) => (
+    <section>
+      <h2>{cat}</h2>
+      <dl class="liste-themes">
+        {tags.map(([slug, def]) => (
+          <div>
+            <dt><a href={lien(`/tags/${slug}/`)}>{def.libelle}</a> <span class="compte">({compte.get(slug) ?? 0} fiche{(compte.get(slug) ?? 0) > 1 ? 's' : ''})</span></dt>
+            <dd>{def.description}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  ))}
 </Base>

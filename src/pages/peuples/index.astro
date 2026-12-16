@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import CarteFiche from '../../components/CarteFiche.astro';
 import { tousLesPeuples } from '../../lib/peuples';
+import { TAGS } from '../../lib/tags';
 
 const fiches = await tousLesPeuples();
 const unique = (xs: string[]) => [...new Set(xs)].sort((a, b) => a.localeCompare(b, 'fr'));
@@ -21,7 +22,7 @@ const tags = unique(fiches.flatMap((f) => f.data.tags));
       <select name="famille"><option value="">Toutes</option>{familles.map((r) => <option>{r}</option>)}</select>
     </label>
     <label>Thème
-      <select name="tag"><option value="">Tous</option>{tags.map((r) => <option>{r}</option>)}</select>
+      <select name="tag"><option value="">Tous</option>{tags.map((r) => <option value={r}>{TAGS[r]?.libelle ?? r}</option>)}</select>
     </label>
     <button type="reset">Réinitialiser</button>
   </form>

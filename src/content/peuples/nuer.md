@@ -13,7 +13,7 @@ famille_linguistique: "Nilotique occidentale"
 population:
   estimation: "TODO"
   source: "TODO — trouver une estimation récente et sourcée"
-tags: ["pastoralisme", "lignages-segmentaires", "nilotiques"]
+tags: ["pastoralisme", "lignages-segmentaires", "nilotiques", "societe-sans-etat", "patrilineaire", "terrain-classique", "controverse"]
 peuples_voisins: ["dinka"]
 sources:
   - auteur: "Evans-Pritchard, E. E."

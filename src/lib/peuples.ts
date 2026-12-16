@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { TAGS } from './tags';
 
 export type Peuple = CollectionEntry<'peuples'>;
 
@@ -21,9 +22,12 @@ export async function tousLesPeuples(): Promise<Peuple[]> {
       if (!ids.has(v)) erreurs.push(`  - ${f.id} → « ${v} » (aucune fiche avec ce slug)`);
       if (v === f.id) erreurs.push(`  - ${f.id} se cite lui-même comme voisin`);
     }
+    for (const t of f.data.tags) {
+      if (!TAGS[t]) erreurs.push(`  - ${f.id} → tag « ${t} » sans explication dans src/lib/tags.ts`);
+    }
   }
   if (erreurs.length) {
-    throw new Error(`Liens de voisinage invalides :\n${erreurs.join('\n')}`);
+    throw new Error(`Fiches invalides :\n${erreurs.join('\n')}`);
   }
   cache = fiches;
   return fiches;
