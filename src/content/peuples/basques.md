@@ -24,6 +24,10 @@ sources:
     titre: "The Circle of Mountains : A Basque Shepherding Community"
     annee: 1981
     editeur: "Oxford, Clarendon Press"
+  - auteur: "Barandiarán, José Miguel de"
+    titre: "Mitología vasca"
+    annee: 1960
+    editeur: "Madrid, Ediciones Minotauro"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -52,7 +56,7 @@ Agriculture et élevage ovin en montagne, pêche (baleine au Moyen Âge, morue �
 
 ## Croyances et rites
 
-Majoritairement catholiques, les Basques ont fourni de nombreux religieux, dont Ignace de Loyola. Des croyances anciennes, recueillies notamment par José Miguel de Barandiarán, évoquent des figures comme Mari, divinité féminine de la montagne. Caro Baroja (1949) a synthétisé ces traditions. TODO : référence vérifiée pour Barandiarán.
+Majoritairement catholiques, les Basques ont fourni de nombreux religieux, dont Ignace de Loyola. Des croyances anciennes, recueillies notamment par José Miguel de Barandiarán, évoquent des figures comme Mari, divinité féminine de la montagne. Barandiarán (1960) et Caro Baroja (1949) ont synthétisé ces traditions.
 
 ## Culture matérielle
 

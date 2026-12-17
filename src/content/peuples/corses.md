@@ -26,6 +26,10 @@ sources:
     titre: "Feuding, Conflict and Banditry in Nineteenth-Century Corsica"
     annee: 1988
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Carrington, Dorothy"
+    titre: "The Dream-Hunters of Corsica"
+    annee: 1995
+    editeur: "Londres, Weidenfeld & Nicolson"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -52,7 +56,7 @@ Pastoralisme ovin et caprin avec transhumance entre montagne et plaine (Ravis-Gi
 
 ## Croyances et rites
 
-Catholicisme, confréries religieuses, processions de la Semaine sainte (Catenacciu de Sartène). Croyances aux *mazzeri*, personnes qui « chassent » en rêve les âmes des futurs morts, étudiées par Carrington. TODO : source.
+Catholicisme, confréries religieuses, processions de la Semaine sainte (Catenacciu de Sartène). Croyances aux *mazzeri*, personnes qui « chassent » en rêve les âmes des futurs morts, étudiées par Dorothy Carrington (1995).
 
 ## Culture matérielle
 

@@ -25,6 +25,10 @@ sources:
     titre: "Rethinking Anthropology"
     annee: 1961
     editeur: "Londres, Athlone Press"
+  - auteur: "Sadan, Mandy"
+    titre: "Being and Becoming Kachin : Histories beyond the State in the Burma Borderworlds"
+    annee: 2013
+    editeur: "Oxford, Oxford University Press (British Academy)"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -37,7 +41,7 @@ a_verifier: true
 
 Après l’annexion de la Haute-Birmanie par les Britanniques (1885), les collines kachin sont administrées séparément de la Birmanie centrale, comme zones frontalières. Des missionnaires baptistes américains, dont Ola Hanson, mettent au point une écriture latine du jinghpaw et traduisent la Bible ; la majorité des Kachin est aujourd’hui chrétienne. Pendant la Seconde Guerre mondiale, des unités kachin combattent l’armée japonaise aux côtés des Britanniques et des Américains.
 
-Les Kachin participent à l’accord de Panglong (1947), qui prévoit l’union des peuples des frontières avec la Birmanie indépendante, et l’État kachin est créé en 1948. L’Organisation pour l’indépendance kachin (KIO) et son armée (KIA), fondées en 1961, mènent une lutte armée contre l’armée birmane, interrompue par un cessez-le-feu de 1994 à 2011, puis reprise. Le conflit, lié notamment au contrôle des mines de jade et des ressources naturelles, a provoqué le déplacement de plus de cent mille personnes et s’est intensifié après le coup d’État de 2021. TODO : sources dédiées.
+Les Kachin participent à l’accord de Panglong (1947), qui prévoit l’union des peuples des frontières avec la Birmanie indépendante, et l’État kachin est créé en 1948. L’Organisation pour l’indépendance kachin (KIO) et son armée (KIA), fondées en 1961, mènent une lutte armée contre l’armée birmane, interrompue par un cessez-le-feu de 1994 à 2011, puis reprise. Le conflit, lié notamment au contrôle des mines de jade et des ressources naturelles, a provoqué le déplacement de plus de cent mille personnes et s’est intensifié après le coup d’État de 2021. Mandy Sadan (2013) a retracé l’histoire des Kachin et la formation de leur identité, de la période coloniale au conflit contemporain. TODO : sources pour la période après 2013.
 
 ## Organisation sociale
 

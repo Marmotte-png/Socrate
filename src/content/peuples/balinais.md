@@ -25,6 +25,10 @@ sources:
     titre: "Priests and Programmers : Technologies of Power in the Engineered Landscape of Bali"
     annee: 1991
     editeur: "Princeton, Princeton University Press"
+  - auteur: "Geertz, Clifford"
+    titre: "The Interpretation of Cultures"
+    annee: 1973
+    editeur: "New York, Basic Books"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +58,7 @@ Le tourisme, développé depuis les années 1970, est devenu la principale resso
 
 ## Croyances et rites
 
-L’hindouisme balinais (*agama Hindu Dharma*) mêle divinités hindoues, ancêtres divinisés et esprits locaux, bienfaisants ou malfaisants. La vie est rythmée par des offrandes quotidiennes, les anniversaires des temples (*odalan*), les grandes fêtes comme Galungan et Nyepi (jour du silence, nouvel an du calendrier saka), et les crémations (*ngaben*), qui libèrent l’âme du défunt. Les calendriers rituels combinent un calendrier de 210 jours et un calendrier lunaire. Le combat de coqs, analysé par Geertz dans un essai célèbre, a aussi une dimension rituelle. TODO : référence vérifiée pour cet essai.
+L’hindouisme balinais (*agama Hindu Dharma*) mêle divinités hindoues, ancêtres divinisés et esprits locaux, bienfaisants ou malfaisants. La vie est rythmée par des offrandes quotidiennes, les anniversaires des temples (*odalan*), les grandes fêtes comme Galungan et Nyepi (jour du silence, nouvel an du calendrier saka), et les crémations (*ngaben*), qui libèrent l’âme du défunt. Les calendriers rituels combinent un calendrier de 210 jours et un calendrier lunaire. Le combat de coqs, analysé par Geertz dans un essai célèbre (« Deep Play », repris dans *The Interpretation of Cultures*, 1973), a aussi une dimension rituelle : Geertz y voit un texte à travers lequel les Balinais se racontent à eux-mêmes leurs hiérarchies et leurs rivalités.
 
 Gregory Bateson et Margaret Mead (1942) ont tenté de saisir le « caractère » balinais par des milliers de photographies, une expérience pionnière d’anthropologie visuelle.
 

@@ -21,6 +21,10 @@ sources:
     titre: "Ilongot Headhunting, 1883-1974 : A Study in Society and History"
     annee: 1980
     editeur: "Stanford, Stanford University Press"
+  - auteur: "Rosaldo, Renato"
+    titre: "Culture and Truth : The Remaking of Social Analysis"
+    annee: 1989
+    editeur: "Boston, Beacon Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -48,7 +52,7 @@ Horticulture sur brûlis (riz, patates douces), chasse et pêche. TODO : sources
 
 Michelle Rosaldo (1980) analyse la notion de *liget*, énergie, colère et passion, propre aux jeunes hommes, qui les pousse à prendre une tête pour devenir adultes et pouvoir se marier ; la « connaissance » (*beya*), propre aux adultes, permet de maîtriser ce *liget*. La chasse aux têtes ne visait pas à obtenir la tête pour elle-même (elle était jetée) mais à « libérer » le *liget* accumulé, notamment par le deuil. Renato Rosaldo (1980) montre que la chasse aux têtes a varié fortement selon les périodes historiques.
 
-Renato Rosaldo a décrit plus tard, dans un essai célèbre, comment la mort accidentelle de sa femme sur le terrain (1981) lui a fait comprendre la rage du deuil invoquée par les Ilongot. TODO : référence vérifiée pour cet essai. Le christianisme évangélique est aujourd’hui majoritaire.
+Renato Rosaldo a décrit plus tard, dans un essai célèbre, comment la mort accidentelle de sa femme sur le terrain (1981) lui a fait comprendre la rage du deuil invoquée par les Ilongot (« Grief and a Headhunter’s Rage », dans *Culture and Truth*, 1989). Le christianisme évangélique est aujourd’hui majoritaire.
 
 ## Culture matérielle
 
