@@ -8,8 +8,9 @@ coordonnees: { lat: 52.0, lon: 107.5 }
 langues: ["bouriate", "russe"]
 famille_linguistique: "Mongole"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 460053
+  annee: 2021
+  source: "Rosstat, recensement de la population de Russie 2020-2021, tome 5 ; Russie seulement ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["pastoralisme", "chamanisme", "nomadisme"]
 peuples_voisins: ["evenks"]
 sources:

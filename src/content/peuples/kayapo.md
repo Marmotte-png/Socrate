@@ -8,8 +8,9 @@ coordonnees: { lat: -7.5, lon: -52.5 }
 langues: ["kayapo"]
 famille_linguistique: "Macro-jê"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 11675
+  annee: 2014
+  source: "Instituto Socioambiental, Povos Indígenas no Brasil ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["amazonie", "horticulture", "rites-de-passage"]
 peuples_voisins: []
 sources:

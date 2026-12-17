@@ -8,8 +8,9 @@ coordonnees: { lat: 35.85, lon: -110.5 }
 langues: ["hopi", "anglais"]
 famille_linguistique: "Uto-aztèque"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 18327
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["matrilineaire", "agriculture", "cosmologie", "terrain-classique"]
 peuples_voisins: ["dine"]
 sources:

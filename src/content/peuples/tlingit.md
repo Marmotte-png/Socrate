@@ -8,8 +8,9 @@ coordonnees: { lat: 58.3, lon: -134.4 }
 langues: ["tlingit", "anglais"]
 famille_linguistique: "Na-dené"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 26080
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Tlingit-Haida », qui inclut les Haida, États-Unis seulement"
 tags: ["cote-nord-ouest", "potlatch", "matrilineaire"]
 peuples_voisins: ["kwakwakawakw"]
 sources:

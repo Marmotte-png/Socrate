@@ -8,8 +8,9 @@ coordonnees: { lat: 45.6, lon: -106.7 }
 langues: ["cheyenne", "anglais"]
 famille_linguistique: "Algonquienne"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 19051
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["chasse-cueillette", "nomadisme", "terrain-classique"]
 peuples_voisins: ["lakota"]
 sources:

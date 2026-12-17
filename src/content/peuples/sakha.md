@@ -8,8 +8,9 @@ coordonnees: { lat: 62.0, lon: 129.7 }
 langues: ["iakoute", "russe"]
 famille_linguistique: "Turque"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 478409
+  annee: 2021
+  source: "Rosstat, recensement de la population de Russie 2020-2021, tome 5 ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["pastoralisme", "chamanisme"]
 peuples_voisins: ["evenks"]
 sources:

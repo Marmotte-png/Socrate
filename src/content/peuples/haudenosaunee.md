@@ -11,8 +11,9 @@ coordonnees: { lat: 42.9, lon: -75.5 }
 langues: ["mohawk","oneida","onondaga","cayuga","seneca","tuscarora"]
 famille_linguistique: "Iroquoienne"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 81002
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Iroquois », États-Unis seulement, sans le Canada"
 tags: ["matrilineaire","terrain-classique"]
 peuples_voisins: []
 sources:

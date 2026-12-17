@@ -8,8 +8,9 @@ coordonnees: { lat: 43.4, lon: -102.0 }
 langues: ["lakota", "anglais"]
 famille_linguistique: "Siouane"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 170110
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Sioux », qui inclut aussi Dakota et Nakota, États-Unis seulement"
 tags: ["chasse-cueillette", "nomadisme", "cosmologie"]
 peuples_voisins: ["cheyennes"]
 sources:
