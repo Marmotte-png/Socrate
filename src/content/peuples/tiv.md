@@ -22,46 +22,54 @@ sources:
     titre: "The Tiv of Central Nigeria"
     annee: 1953
     editeur: "Londres, International African Institute (Ethnographic Survey of Africa)"
-derniere_revision: 2026-12-16
+  - auteur: "Bohannan, Paul"
+    titre: "Justice and Judgment among the Tiv"
+    annee: 1957
+    editeur: "Londres, Oxford University Press (pour l’International African Institute)"
+  - auteur: "Bohannan, Paul et Bohannan, Laura"
+    titre: "Tiv Economy"
+    annee: 1968
+    editeur: "Evanston, Northwestern University Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Tiv vivent dans la vallée de la Bénoué, au centre-est du Nigeria. Ils ont été étudiés par Laura et Paul Bohannan au début des années 1950.
+Les Tiv vivent dans la vallée de la Bénoué, principalement dans l’État de Benue (centre-est du Nigeria), ainsi que dans les États voisins et, en petit nombre, au Cameroun. Ils comptent parmi les groupes les plus nombreux du Nigeria. Laura et Paul Bohannan y ont enquêté entre 1949 et 1953 ; leurs travaux sur le droit, l’économie et la parenté tiv sont devenus des classiques.
 
 ## Histoire
 
-TODO
+Selon les traditions orales, les Tiv seraient venus du sud-est (région de l’actuelle frontière camerounaise) et se seraient étendus vers le nord et l’ouest dans la plaine de la Bénoué. La colonisation britannique s’établit au début du XXᵉ siècle. Les Tiv, sans chefs traditionnels, se voient imposer des chefs par l’administration coloniale. Après l’indépendance (1960), les émeutes tiv de 1960 et 1964 expriment l’opposition au parti dominant du Nord. Depuis les années 2010, la région est touchée par des conflits meurtriers entre agriculteurs et éleveurs. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
-TODO
+Les Bohannan décrivent une organisation segmentaire : tous les Tiv se rattachent, par une généalogie patrilinéaire, à un ancêtre commun nommé Tiv, et les segments territoriaux (*tar*) correspondent aux segments de cette généalogie (Bohannan et Bohannan, 1953). Paul Bohannan (1957) étudie la manière dont les conflits sont réglés lors d’assemblées publiques (*jir*), qui cherchent à rétablir l’harmonie plutôt qu’à appliquer des règles écrites ; son travail a alimenté un débat sur l’usage des catégories juridiques occidentales pour décrire d’autres systèmes de droit.
 
 ## Parenté
 
-TODO
+Filiation patrilinéaire. Selon les Bohannan, le mariage se faisait autrefois de préférence par échange de sœurs (ou de femmes « pupilles ») entre groupes ; l’administration coloniale l’a interdit en 1927 au profit du mariage avec compensation matrimoniale. TODO : vérifier la date avec la source.
 
 ## Économie
 
-Paul Bohannan (1955) décrit des « sphères d’échange » distinctes : biens de subsistance, biens de prestige, et droits sur les personnes, entre lesquelles la conversion était normalement limitée. Il analyse aussi les effets de l’introduction de la monnaie coloniale sur ce système. TODO : vérifier les numéros de pages et détailler.
+Agriculture d’igname, de sorgho, de mil, de manioc et, plus tard, de soja et de cultures de rente. Paul Bohannan (1955) distingue trois « sphères d’échange » hiérarchisées : les biens de subsistance (nourriture, ustensiles), les biens de prestige (bétail, esclaves autrefois, tissus, barres de laiton) et les droits sur les personnes, surtout les femmes. Les échanges se font normalement à l’intérieur d’une sphère ; « monter » d’une sphère à l’autre est valorisé. L’introduction de la monnaie coloniale, qui permet de tout convertir, bouleverse ce système. Les Bohannan approfondissent cette analyse dans *Tiv Economy* (1968).
 
 ## Croyances et rites
 
-TODO
+Les Tiv pensent le pouvoir et le malheur en termes de *tsav*, une substance sur le cœur de certaines personnes, qui donne capacité et influence, mais qui peut servir à nuire (sorcellerie) ; les anciens sont réputés former une association nocturne (*mbatsav*). Des mouvements anti-sorcellerie ont périodiquement agité la société tiv au XXᵉ siècle. TODO : source dédiée.
 
 ## Culture matérielle
 
-TODO
+TODO : habitat, tissage (tissu rayé noir et blanc *anger*), objets ; sources.
 
 ## Langue
 
-TODO
+Le tiv appartient à la branche bénoué-congo de la famille Niger-Congo, de la sous-famille dite « bantoïde » ; c’est une langue tonale. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+TODO : conflits fonciers, démographie, sources récentes.
 
 ## Bibliographie
 
-Voir la section Sources ci-dessous.
+Voir la section Sources ci-dessous. À lire aussi, le récit romancé de Laura Bohannan, publié sous pseudonyme, *Return to Laughter* (référence à vérifier).

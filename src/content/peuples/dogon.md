@@ -65,7 +65,7 @@ Agriculture de mil et de sorgho sur des terres souvent pauvres, cultures maraîc
 
 Griaule décrit d’abord les masques (*Masques dogons*, 1938) et les rites funéraires, en particulier la levée de deuil (*dama*). Le *Sigi*, cérémonie célébrée environ tous les soixante ans, a été organisé pour la dernière fois entre 1967 et 1973. Dans *Dieu d’eau* (1948), puis dans *Le Renard pâle* (avec Germaine Dieterlen, 1965), Griaule présente une cosmologie très élaborée, incluant des connaissances astronomiques sur l’étoile Sirius qui ont alimenté des spéculations hors du champ scientifique.
 
-Walter van Beek (1991), après un long terrain, n’a pas retrouvé cette cosmologie chez ses interlocuteurs ; il conclut qu’elle a été largement co-construite par Griaule et un petit nombre d’informateurs, ce que contestent ses défenseurs, parmi lesquels Geneviève Calame-Griaule, dont les réponses sont publiées dans le même numéro de *Current Anthropology*. L’islam et, dans une moindre mesure, le christianisme sont aujourd’hui majoritaires.
+Walter van Beek (1991), après un long terrain, n’a pas retrouvé cette cosmologie chez ses interlocuteurs ; il conclut qu’elle a été largement co-construite par Griaule et un petit nombre d’informateurs, ce que contestent ses défenseurs, parmi lesquels Geneviève Calame-Griaule, dont la réponse paraît la même année dans *Current Anthropology* (vol. 32, n° 5). L’islam et, dans une moindre mesure, le christianisme sont aujourd’hui majoritaires.
 
 ## Culture matérielle
 
