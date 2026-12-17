@@ -17,6 +17,10 @@ sources:
     titre: "Naven"
     annee: 1936
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Silverman, Eric Kline"
+    titre: "Masculinity, Motherhood, and Mockery : Psychoanalyzing Culture and the Iatmul Naven Rite in New Guinea"
+    annee: 2001
+    editeur: "Ann Arbor, University of Michigan Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -42,7 +46,9 @@ Pêche, sagou (échangé avec les voisins des collines), horticulture. TODO : so
 
 ## Croyances et rites
 
-Le *naven* est une cérémonie qui célèbre la première réalisation d’un neveu (tuer un ennemi, pêcher un grand poisson) : l’oncle maternel se travestit en femme et s’humilie, les tantes se travestissent en hommes. Bateson (1936) analyse ce rite et invente la notion de « schismogenèse » pour décrire les interactions qui s’amplifient. Initiation masculine avec scarifications imitant la peau du crocodile. TODO : source.
+Le *naven* est une cérémonie qui célèbre la première réalisation d’un neveu (tuer un ennemi, pêcher un grand poisson, construire une pirogue) : l’oncle maternel (*wau*) se travestit en vieille femme grotesque et s’humilie devant son neveu, tandis que les tantes paternelles se travestissent en guerriers. Bateson (1936) analyse ce rite sous plusieurs angles (structure, fonction, émotion ou « ethos ») et invente la notion de « schismogenèse » pour décrire les interactions qui s’amplifient d’elles-mêmes, par compétition ou par complémentarité. Eric Silverman (2001) a repris l’étude du *naven* et des représentations de la maternité et de la masculinité chez les Iatmul.
+
+L’initiation masculine comprenait des scarifications du dos et de la poitrine imitant la peau du crocodile, ancêtre mythique.
 
 ## Culture matérielle
 
