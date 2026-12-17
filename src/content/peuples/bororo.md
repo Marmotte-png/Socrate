@@ -26,7 +26,7 @@ sources:
   - auteur: "Albisetti, César et Venturelli, Angelo Jayme"
     titre: "Enciclopédia Bororo, vol. 1"
     annee: 1962
-    editeur: "Campo Grande, Museu Regional Dom Bosco"
+    editeur: "Campo Grande, Faculdade Dom Aquino de Filosofia, Ciências e Letras, Instituto de Pesquisas Etnográficas"
   - auteur: "Crocker, Jon Christopher"
     titre: "Vital Souls: Bororo Cosmology, Natural Symbolism, and Shamanism"
     annee: 1985
@@ -45,7 +45,7 @@ Les Boe, connus sous le nom de Bororo, vivent dans le Mato Grosso (Brésil), dan
 
 ## Histoire
 
-Les Bororo affrontent dès le XVIIIᵉ siècle les expéditions des *bandeirantes* et les colons attirés par l’or du Mato Grosso. Au XIXᵉ siècle, des campagnes militaires aboutissent à la « pacification » d’une partie des groupes. Les missionnaires salésiens s’installent au début du XXᵉ siècle (Meruri, Sangradouro) ; Lévi-Strauss (1955) affirme qu’ils cherchent à remplacer le village circulaire par des rangées de maisons, ce qui, selon lui, désorganise la vie sociale. En 1976, à Meruri, le père Rodolfo Lunkenbein et le Bororo Simão Cristino sont tués par des fermiers lors d’un conflit foncier. TODO : sources historiques dédiées.
+Les Bororo affrontent dès le XVIIIᵉ siècle les expéditions des *bandeirantes* et les colons attirés par l’or du Mato Grosso. Au XIXᵉ siècle, des campagnes militaires aboutissent à la « pacification » d’une partie des groupes. Les missionnaires salésiens s’installent au début du XXᵉ siècle (Meruri, Sangradouro) ; Lévi-Strauss (1955) affirme qu’ils cherchent à remplacer le village circulaire par des rangées de maisons, ce qui, selon lui, désorganise la vie sociale. En 1976, à Meruri, le père Rodolfo Lunkenbein et un Bororo, Simão, sont tués par des fermiers lors d’un conflit foncier. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
