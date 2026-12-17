@@ -17,6 +17,10 @@ sources:
     titre: "The Yakut"
     annee: 1933
     editeur: "New York, American Museum of Natural History"
+  - auteur: "Crate, Susan A."
+    titre: "Cows, Kin, and Globalization : An Ethnography of Sustainability"
+    annee: 2006
+    editeur: "Lanham, AltaMira Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,7 +34,7 @@ Les ancêtres des Sakha seraient venus du sud (région du lac Baïkal) vers le X
 
 ## Organisation sociale
 
-Clans patrilinéaires ; aristocratie de *toyon* avant la période soviétique. TODO : source.
+Les Sakha étaient organisés en clans patrilinéaires et en groupes territoriaux, avec une aristocratie de *toyon* qui servait d’intermédiaire avec l’administration russe. La collectivisation soviétique a regroupé les familles dans de grands villages. Marjorie Mandelstam Balzer (1999) a étudié, à partir des Khantys, les processus de construction de l’ethnicité en Sibérie ; pour les Sakha, la question de la souveraineté de la république a dominé les années 1990. TODO : référence dédiée aux Sakha pour cette période.
 
 ## Parenté
 
@@ -38,7 +42,7 @@ Patrilinéarité, exogamie de clan, compensation matrimoniale en bétail. TODO :
 
 ## Économie
 
-Élevage de chevaux et de bovins adaptés au froid, fenaison ; aujourd’hui mines de diamants et d’or qui font la richesse de la république. TODO : source.
+Élevage de chevaux et de bovins adaptés au froid (race de vache iakoute), fenaison en été pour nourrir les bêtes pendant le long hiver ; chasse et pêche. Susan Crate (2006) a étudié, dans le district de Viliouï, l’économie de « vaches et de parents » qui a permis aux familles de survivre après la fin des sovkhozes, et les effets du changement climatique. La république est riche grâce aux mines de diamants (Mirny, Oudatchny) et d’or.
 
 ## Croyances et rites
 
