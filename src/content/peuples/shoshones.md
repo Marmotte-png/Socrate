@@ -30,7 +30,7 @@ Les Shoshones de l’Est adoptent le cheval et la chasse au bison ; Sacagawea, u
 
 ## Organisation sociale
 
-Steward (1938) montre que, dans un milieu aride, la famille était l’unité principale, les groupes plus larges ne se formant que temporairement, pour les chasses collectives ou la récolte des pignons. TODO : source.
+Steward (1938) montre que, dans un milieu aride aux ressources dispersées et irrégulières, la famille était l’unité principale de la vie économique et sociale. Les groupes plus larges ne se formaient que temporairement, pour les chasses collectives aux lapins ou aux antilopes, ou pour la récolte des pignons en automne, sous la direction d’un chef temporaire. Steward en tire la notion d’« écologie culturelle » : les formes sociales s’expliquent en grande partie par l’adaptation aux ressources. Cette interprétation a ensuite été discutée, notamment pour avoir sous-estimé les effets de la colonisation.
 
 ## Parenté
 
