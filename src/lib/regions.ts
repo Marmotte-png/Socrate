@@ -10,6 +10,7 @@ export const REGIONS = [
   'Asie du Sud',
   'Asie du Sud-Est',
   'Europe',
+  'Russie et Sibérie',
   'Moyen-Orient et Afrique du Nord',
   'Océanie',
 ] as const;
