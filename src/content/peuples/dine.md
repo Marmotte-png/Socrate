@@ -20,13 +20,25 @@ sources:
     titre: "The Navaho"
     annee: 1946
     editeur: "Cambridge (Mass.), Harvard University Press"
-derniere_revision: 2026-12-16
+  - auteur: "Witherspoon, Gary"
+    titre: "Navajo Kinship and Marriage"
+    annee: 1975
+    editeur: "Chicago, University of Chicago Press"
+  - auteur: "Witherspoon, Gary"
+    titre: "Language and Art in the Navajo Universe"
+    annee: 1977
+    editeur: "Ann Arbor, University of Michigan Press"
+  - auteur: "Reichard, Gladys A."
+    titre: "Navaho Religion: A Study of Symbolism"
+    annee: 1950
+    editeur: "New York, Pantheon Books (Bollingen Series)"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Diné vivent principalement dans le sud-ouest des États-Unis (Arizona, Nouveau-Mexique, Utah), sur le territoire de la Navajo Nation, la plus grande réserve du pays.
+Les Diné (« le Peuple »), appelés Navajos, vivent principalement dans le sud-ouest des États-Unis, sur le territoire de la Navajo Nation, qui s’étend sur plus de 70 000 km² entre l’Arizona, le Nouveau-Mexique et l’Utah. Leur pays traditionnel, le Dinétah, est délimité par quatre montagnes sacrées. La Navajo Nation, dont le gouvernement siège à Window Rock, compte le plus grand nombre de citoyens inscrits parmi les nations autochtones des États-Unis.
 
 ## Histoire
 
@@ -36,31 +48,31 @@ Après l’annexion du Sud-Ouest par les États-Unis (1848), les conflits s’in
 
 ## Organisation sociale
 
-TODO
+Les Diné ne formaient pas d’entité politique unifiée avant la période de réserve : l’autorité reposait sur des chefs locaux, choisis pour leur éloquence et leur sagesse. Le Conseil tribal navajo, créé dans les années 1920 en grande partie pour permettre la signature de concessions pétrolières, est devenu le gouvernement de la Navajo Nation. La vie quotidienne s’organise autour du groupe résidentiel : plusieurs foyers apparentés partageant un troupeau et des pâturages.
 
 ## Parenté
 
-TODO
+Les clans sont matrilinéaires et exogames ; une personne se présente en nommant le clan de sa mère (« né pour ») et celui de son père (« né de »), puis ceux de ses grands-parents. La résidence est traditionnellement matrilocale. Gary Witherspoon (1975) montre que la parenté diné repose sur la notion de *k’é* (solidarité, entraide), dont le modèle est la relation entre une mère et son enfant, plutôt que sur la seule généalogie.
 
 ## Économie
 
-L’élevage du mouton, introduit par les Espagnols, est devenu un pilier de l’économie et du tissage diné. Kluckhohn et Leighton (1946) décrivent aussi les effets de la réduction forcée du cheptel dans les années 1930. TODO : préciser.
+L’élevage du mouton et le tissage, introduits à l’époque espagnole, ont été au cœur de l’économie jusqu’à la réduction forcée du cheptel des années 1930 (Kluckhohn et Leighton, 1946). Au XXᵉ siècle, l’exploitation du charbon, du pétrole et de l’uranium sur le territoire diné a apporté des revenus mais aussi une contamination durable, en particulier liée aux mines d’uranium de la guerre froide. Le chômage reste élevé, et une partie importante des foyers n’a pas l’eau courante. TODO : sources récentes.
 
 ## Croyances et rites
 
-TODO
+La pensée religieuse diné s’organise autour de *hózhó*, notion qui associe beauté, harmonie, santé et ordre ; la maladie et le malheur sont des ruptures de cet ordre, que restaurent des cérémonies (*chantways*) dirigées par des chanteurs (*hataałii*), pouvant durer plusieurs nuits, avec des peintures de sable éphémères représentant les Êtres saints (Reichard, 1950). La Voie de la bénédiction (*Blessingway*) est la cérémonie centrale. L’Église amérindienne (usage rituel du peyotl) et diverses Églises chrétiennes sont aussi très présentes.
 
 ## Culture matérielle
 
-TODO
+Le *hogan* (*hooghan*), habitation ronde ou octogonale ouverte à l’est, reste un lieu rituel important. Les tapis et couvertures tissés, aux styles régionaux nommés, et l’orfèvrerie en argent et turquoise, développée à partir de la fin du XIXᵉ siècle, sont mondialement connus. Witherspoon (1977) relie l’art du tissage à la conception diné du langage et de la création.
 
 ## Langue
 
-TODO
+Le navajo (*Diné bizaad*) appartient à la branche athapascane méridionale de la famille na-dené. C’est la langue autochtone la plus parlée des États-Unis, même si sa transmission aux enfants recule. Pendant la Seconde Guerre mondiale, des « code talkers » diné ont utilisé un code fondé sur leur langue dans le Pacifique, qui n’a jamais été déchiffré. TODO : source linguistique et chiffres de locuteurs.
 
 ## Situation actuelle
 
-TODO
+TODO : démographie, accès à l’eau, héritage des mines d’uranium, éducation en langue diné ; sources récentes.
 
 ## Bibliographie
 
