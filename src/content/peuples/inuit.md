@@ -33,13 +33,25 @@ sources:
   - auteur: "Commission de vérité et réconciliation du Canada"
     titre: "Honorer la vérité, réconcilier pour l’avenir. Sommaire du rapport final"
     annee: 2015
+  - auteur: "Boas, Franz"
+    titre: "The Central Eskimo"
+    annee: 1888
+    editeur: "Washington, Government Printing Office"
+  - auteur: "Briggs, Jean L."
+    titre: "Never in Anger : Portrait of an Eskimo Family"
+    annee: 1970
+    editeur: "Cambridge (Mass.), Harvard University Press"
+  - auteur: "Saladin d’Anglure, Bernard"
+    titre: "Être et renaître inuit : homme, femme ou chamane"
+    annee: 2006
+    editeur: "Paris, Gallimard"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Inuit vivent dans l’Arctique, de l’Alaska au Groenland en passant par le nord du Canada. Ce terme englobe de nombreux groupes régionaux qui mériteraient chacun leur fiche (Inuit du Nunavik, Kalaallit du Groenland, etc.).
+Les Inuit (singulier Inuk) habitent l’Arctique, du nord de l’Alaska au Groenland en passant par le Canada (Nunavut, Nunavik, Nunatsiavut, Inuvialuit) ; des groupes apparentés (Yupik) vivent en Alaska et en Tchoukotka. Le terme « Esquimau », exonyme, est rejeté au Canada et au Groenland mais encore employé en Alaska pour englober Inuit et Yupik.
 
 ## Histoire
 
@@ -51,31 +63,31 @@ Les Inuit ont ensuite obtenu des formes d’autonomie politique : autonomie inte
 
 ## Organisation sociale
 
-Mauss et Beuchat (1906), sans enquête de terrain et à partir de la littérature disponible, montrent que la vie sociale alterne entre une dispersion estivale en petits groupes et une concentration hivernale où vie religieuse et collective s’intensifient. Ce texte est un classique de la sociologie française.
+La société traditionnelle n’a pas de chefs permanents : l’autorité revient aux aînés et aux chasseurs reconnus, et les conflits se règlent par la moquerie, les duels de chants ou l’éloignement. Mauss et Beuchat (1906) ont montré l’alternance entre une dispersion estivale en petites familles et un regroupement hivernal dans de grands villages, avec des règles de propriété, de partage et une vie religieuse différentes selon la saison. Jean Briggs (1970) a décrit, chez les Utku, l’importance de la maîtrise des émotions et le rejet de la colère.
 
 ## Parenté
 
-TODO
+Parenté bilatérale, centrée sur la famille étendue. Des relations choisies s’y ajoutent : partenaires de partage de la viande, homonymes, alliances d’échange de conjoints, adoption très répandue. Le nom joue un rôle essentiel : un enfant reçoit le nom d’un défunt, dont il est considéré comme une réincarnation partielle. Bernard Saladin d’Anglure (2006) a étudié ces liens, ainsi que l’existence d’un « troisième sexe » social, chez les Inuit du Nunavik et d’Igloulik.
 
 ## Économie
 
-TODO
+Chasse aux mammifères marins (phoques, morses, baleines), au caribou, pêche, avec un partage obligatoire de la viande. Le commerce des fourrures puis la sédentarisation ont introduit l’économie monétaire ; aujourd’hui économie mixte, entre emploi salarié, aides publiques et chasse, qui reste essentielle à l’alimentation et à l’identité. Le coût de la vie dans le Grand Nord est très élevé. TODO : sources récentes.
 
 ## Croyances et rites
 
-TODO
+La religion ancienne repose sur les âmes des humains et des animaux, et sur des êtres puissants comme Sedna (ou Nuliajuk), mère des animaux marins, que les chamanes (*angakkuit*) allaient apaiser lorsque le gibier manquait ; de nombreux interdits encadraient la chasse. Boas (1888) et Saladin d’Anglure (2006) en ont donné des descriptions détaillées. La majorité des Inuit est aujourd’hui chrétienne (anglicans, catholiques, luthériens au Groenland).
 
 ## Culture matérielle
 
-TODO
+Kayak et oumiak, harpon à tête détachable, traîneau à chiens, igloo (maison de neige, surtout dans l’Arctique central) et maisons semi-souterraines, vêtements de peau de caribou et de phoque, lampe à huile de pierre ollaire. Boas (1888) en a fait un inventaire détaillé. L’art (sculpture, gravure, notamment à Cape Dorset/Kinngait) est devenu une ressource à partir des années 1950.
 
 ## Langue
 
-TODO
+L’inuktitut et les langues apparentées (inupiaq, inuinnaqtun, kalaallisut au Groenland) forment la branche inuit de la famille eskimo-aléoute. Au Canada, on écrit en partie l’inuktitut avec un syllabaire adapté par les missionnaires au XIXe siècle ; le kalaallisut est la seule langue officielle du Groenland depuis 2009. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO : Nunavut (1999), autonomie du Groenland, Conseil circumpolaire inuit ; sources à ajouter. Cette fiche devrait à terme être découpée en fiches régionales.
+Revendications territoriales, autonomie, effets du changement climatique sur la glace et la chasse, problèmes sociaux (taux de suicide élevé chez les jeunes, logement surpeuplé) liés à l’histoire coloniale. TODO : sources récentes.
 
 ## Bibliographie
 

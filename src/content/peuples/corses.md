@@ -18,45 +18,53 @@ sources:
     titre: "Granite Island: A Portrait of Corsica"
     annee: 1971
     editeur: "Londres, Longman"
-derniere_revision: 2026-12-16
+  - auteur: "Ravis-Giordani, Georges"
+    titre: "Bergers corses : les communautés villageoises du Niolu"
+    annee: 1983
+    editeur: "Aix-en-Provence, Édisud"
+  - auteur: "Wilson, Stephen"
+    titre: "Feuding, Conflict and Banditry in Nineteenth-Century Corsica"
+    annee: 1988
+    editeur: "Cambridge, Cambridge University Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Corses sont les habitants de la Corse, île de la Méditerranée rattachée à la France depuis 1768 (après une période d’indépendance sous Pascal Paoli).
+Les Corses habitent la Corse, île de la Méditerranée rattachée à la France depuis 1768. L’île est entrée dans l’anthropologie à travers l’étude du pastoralisme, de la vendetta et de l’honneur.
 
 ## Histoire
 
-Dorothy Carrington (1971) propose un portrait historique et culturel de l’île, qui reste une référence de lecture. TODO : sources historiques et anthropologiques complémentaires (vendetta, clanisme politique), à vérifier.
+L’île passe sous la domination de Pise puis de Gênes (à partir du XIIIe siècle). Une révolte contre Gênes (1729) aboutit à l’indépendance de fait ; Pascal Paoli dirige de 1755 à 1769 un État corse doté d’une constitution. Gênes cède l’île à la France (traité de Versailles, 1768) et les troupes de Paoli sont battues à Ponte-Novu (1769). Napoléon Bonaparte naît à Ajaccio la même année. Au XIXe et au XXe siècle, l’île connaît une forte émigration (vers le continent et les colonies). Le nationalisme corse se développe dans les années 1970 (affaire d’Aléria, 1975) ; le FLNC, fondé en 1976, mène des actions armées. La Collectivité de Corse, unique, est créée en 2018. Carrington (1971) retrace cette histoire. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
-TODO
+Les villages sont structurés par les familles et leurs alliances, avec une forte opposition entre clans politiques. Stephen Wilson (1988) a étudié la vendetta au XIXe siècle : des conflits entre familles réglés par des règles d’honneur, avec la médiation de « pacieri ». Le banditisme d’honneur (bandits réfugiés dans le maquis après une vengeance) y est associé.
 
 ## Parenté
 
-TODO
+Parenté bilatérale, importance de la famille étendue et des alliances ; l’honneur de la famille est lié au comportement des femmes. TODO : source.
 
 ## Économie
 
-TODO
+Pastoralisme ovin et caprin avec transhumance entre montagne et plaine (Ravis-Giordani, 1983), châtaigneraie (la « civilisation du châtaignier »), oléiculture. Aujourd’hui, l’économie repose surtout sur le tourisme et les services publics. TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Catholicisme, confréries religieuses, processions de la Semaine sainte (Catenacciu de Sartène). Croyances aux *mazzeri*, personnes qui « chassent » en rêve les âmes des futurs morts, étudiées par Carrington. TODO : source.
 
 ## Culture matérielle
 
-TODO
+Villages perchés en pierre, bergeries, chant polyphonique (*paghjella*, inscrite au patrimoine de l’UNESCO en 2009). TODO : source.
 
 ## Langue
 
-Le corse est une langue romane proche des parlers toscans. TODO : source et statut.
+Le corse est une langue romane proche des dialectes toscans. Il est enseigné et reconnu localement, sans statut officiel. TODO : source.
 
 ## Situation actuelle
 
-TODO
+Débat sur l’autonomie, la co-officialité de la langue et le statut de résident ; le FLNC a annoncé l’abandon de la lutte armée en 2014. TODO : sources récentes.
 
 ## Bibliographie
 

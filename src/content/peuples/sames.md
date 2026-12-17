@@ -29,13 +29,21 @@ sources:
     annee: 2018
     editeur: "Genome Biology, vol. 19, article 139"
     doi: "10.1186/s13059-018-1522-1"
+  - auteur: "Pehrson, Robert N."
+    titre: "The Bilateral Network of Social Relations in Könkämä Lapp District"
+    annee: 1957
+    editeur: "Oslo, Norsk Folkemuseum"
+  - auteur: "Lehtola, Veli-Pekka"
+    titre: "The Sámi People : Traditions in Transition"
+    annee: 2002
+    editeur: "Inari, Kustannus-Puntsi"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Sames sont le seul peuple reconnu comme autochtone dans l’Union européenne. Leur territoire, le Sápmi, s’étend sur le nord de la Norvège, de la Suède, de la Finlande et sur la péninsule de Kola en Russie.
+Les Sames (Samis, ou Saami) sont le peuple autochtone du nord de la Fennoscandie et de la péninsule de Kola : Norvège, Suède, Finlande et Russie. Leur territoire est appelé Sápmi. Le terme « Lapon », exonyme, est aujourd’hui considéré comme péjoratif.
 
 ## Histoire
 
@@ -47,31 +55,31 @@ Aux XIXᵉ et XXᵉ siècles, les États mènent des politiques d’assimilation
 
 ## Organisation sociale
 
-TODO
+L’unité traditionnelle est le *siida*, groupe de familles qui exploitent ensemble un territoire et un troupeau de rennes, et se déplacent ensemble. Robert Pehrson (1957) a montré, chez les éleveurs de Könkämä, que ces groupes se forment à partir de réseaux bilatéraux de frères, sœurs et beaux-frères. En Suède et en Norvège, l’élevage de rennes est aujourd’hui organisé en districts définis par l’État, ce qui a transformé le *siida*.
 
 ## Parenté
 
-TODO
+Parenté bilatérale ; les liens entre frères et sœurs et entre beaux-frères comptent beaucoup pour l’organisation du travail pastoral (Pehrson, 1957). TODO : source complémentaire.
 
 ## Économie
 
-L’élevage du renne n’est pratiqué que par une partie des Sames, mais il a été au centre des études ethnographiques. Robert Paine (1994) décrit l’élevage des Sames du Nord en Norvège ; Tim Ingold (1976) étudie les Sames skolts de Finlande, réinstallés après la Seconde Guerre mondiale, et les transformations de leur élevage (motoneige notamment). La pêche, l’agriculture et le salariat ont aussi une grande place. TODO : développer.
+L’élevage de rennes, souvent vu comme l’activité same par excellence, ne concerne en fait qu’une minorité de Sames ; d’autres groupes vivaient de la pêche (Sames de la mer en Norvège), de la chasse ou de l’agriculture. Paine (1994) a décrit le pastoralisme de rennes en Norvège ; Ingold (1976) a étudié les Sames skolts de Finlande, réinstallés après la Seconde Guerre mondiale et confrontés à la mécanisation (motoneige). Aujourd’hui, la majorité des Sames a des emplois dans tous les secteurs.
 
 ## Croyances et rites
 
-TODO
+La religion ancienne reposait sur des esprits et des divinités liés à la nature, des lieux sacrés (*sieidi*, rochers ou arbres), et sur le chamane (*noaidi*) qui utilisait un tambour peint pour voyager dans l’autre monde. Les missions luthériennes et orthodoxes ont imposé le christianisme ; le mouvement laestadien, réveil luthérien né au XIXe siècle, est très influent. Le chant *joik*, longtemps condamné par l’Église, est redevenu un symbole identitaire.
 
 ## Culture matérielle
 
-TODO
+Tente (*lavvu*) et hutte de tourbe (*goahti*), traîneau tiré par des rennes (*pulka*), vêtement traditionnel (*gákti*) dont les couleurs et les formes indiquent la région d’origine, artisanat (*duodji*) de bois de renne, de cuir et d’étain. TODO : source.
 
 ## Langue
 
-Les langues sames forment une branche de la famille ouralienne ; plusieurs sont menacées. TODO : source linguistique, statut légal dans chaque pays.
+Les langues sames forment une branche de la famille ouralienne, apparentée au finnois. On en compte une dizaine, souvent peu intercompréhensibles ; le same du Nord est de loin le plus parlé. Plusieurs sont en danger. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO : parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
+Les parlements sames ont un rôle consultatif. Les conflits portent sur l’usage des terres (mines, éoliennes, comme l’affaire de Fosen en Norvège), et sur les effets du climat sur le pâturage. Des commissions vérité et réconciliation ont été créées en Norvège, en Finlande et en Suède. TODO : sources récentes.
 
 ## Bibliographie
 

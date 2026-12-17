@@ -33,13 +33,21 @@ sources:
     titre: "We Are the Romani People"
     annee: 2002
     editeur: "Hatfield, University of Hertfordshire Press"
+  - auteur: "Okely, Judith"
+    titre: "The Traveller-Gypsies"
+    annee: 1983
+    editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Fraser, Angus"
+    titre: "The Gypsies"
+    annee: 1992
+    editeur: "Oxford, Blackwell"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Roms sont la plus grande minorité d’Europe. Ce terme regroupe une grande diversité de groupes, dont la plupart sont sédentaires depuis longtemps. L’idée d’un peuple « nomade par nature » est un cliché.
+Les Roms forment la plus grande minorité transnationale d’Europe, présente dans presque tous les pays. Le terme « Roms » est utilisé par les institutions européennes comme terme générique, mais les groupes se nomment eux-mêmes de manières diverses (Roms, Sinti, Manouches, Gitans/Kale, Romanichals). Les termes « Tsiganes » et « Gitans », exonymes, sont parfois jugés péjoratifs.
 
 ## Histoire
 
@@ -51,31 +59,31 @@ Pendant la Seconde Guerre mondiale, les Roms sont victimes d’un génocide de l
 
 ## Organisation sociale
 
-Michael Stewart (1997) étudie des Roms de Hongrie sous le socialisme et la manière dont ils maintiennent une identité propre face aux politiques d’assimilation. Patrick Williams (1984) analyse les fiançailles chez des Rom kalderash de la région parisienne.
+Les groupes roms sont très divers et n’ont pas d’organisation commune. Michael Stewart (1997), étudiant des Roms de Hongrie sous le communisme, montre que l’égalité entre frères (*phral*), le partage et le rejet du travail salarié (associé aux *gaže*, les non-Roms) fondent leur identité. Judith Okely (1983) a étudié les Travellers d’Angleterre, en montrant leur rapport avec la société sédentaire. Patrick Williams (1984) a étudié les Rom kalderash de Paris.
 
 ## Parenté
 
-TODO
+Familles étendues, souvent patrilocales ; le mariage, longtemps arrangé entre familles, peut comprendre une compensation matrimoniale chez certains groupes. Williams (1984) décrit les fiançailles chez les Rom de Paris comme un moment où se construit la communauté. TODO : source complémentaire.
 
 ## Économie
 
-TODO
+Activités indépendantes et mobiles : commerce, métiers du métal, musique, travaux saisonniers, ferraillage. Stewart (1997) montre la valeur accordée au commerce des chevaux plutôt qu’au salariat. Aujourd’hui, les situations vont de l’intégration à une grande pauvreté. TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Les Roms adoptent généralement la religion du pays (catholicisme, orthodoxie, islam, protestantisme) ; le mouvement évangélique pentecôtiste a connu une forte croissance depuis les années 1950 (en France, Vie et Lumière). Pèlerinage aux Saintes-Maries-de-la-Mer. Certaines règles de pureté (*marimé*) existent chez certains groupes. TODO : source.
 
 ## Culture matérielle
 
-TODO
+Roulottes puis caravanes chez les groupes itinérants ; mais la majorité des Roms d’Europe est sédentaire. Musiques (flamenco, musique tzigane d’Europe centrale, jazz manouche). TODO : source.
 
 ## Langue
 
-TODO
+Le romani est une langue indo-aryenne, avec de nombreux dialectes et des emprunts aux langues des pays traversés. Certains groupes ne le parlent plus (Kale d’Espagne, qui parlent le caló, mélange de vocabulaire romani et de grammaire espagnole). Hancock (2002) présente la langue et l’histoire du point de vue d’un auteur rom. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO : discriminations, ségrégation scolaire, expulsions ; sources institutionnelles (Conseil de l’Europe, FRA) à ajouter.
+Discriminations (ségrégation scolaire en Europe centrale, expulsions de campements), pauvreté, mais aussi mouvements politiques roms (Union romani internationale, 1971 ; 8 avril, journée internationale des Roms). Fraser (1992) offre une synthèse historique. TODO : sources récentes.
 
 ## Bibliographie
 
