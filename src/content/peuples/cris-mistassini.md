@@ -17,6 +17,10 @@ sources:
     titre: "Bringing Home Animals : Religious Ideology and Mode of Production of the Mistassini Cree Hunters"
     annee: 1979
     editeur: "St. John’s, Institute of Social and Economic Research, Memorial University of Newfoundland"
+  - auteur: "Niezen, Ronald"
+    titre: "Defending the Land : Sovereignty and Forest Life in James Bay Cree Society"
+    annee: 1998
+    editeur: "Boston, Allyn and Bacon"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -26,7 +30,7 @@ Les Cris de l’Est (Eeyou) vivent dans le nord du Québec, à l’est de la bai
 
 ## Histoire
 
-Les Cris commercent avec la Compagnie de la Baie d’Hudson dès le XVIIe siècle. Le projet hydroélectrique de la baie James, lancé en 1971 sans consultation, provoque leur mobilisation et aboutit à la Convention de la Baie-James et du Nord québécois (1975), premier traité moderne au Canada ; la « Paix des Braves » avec le Québec suit en 2002. TODO : sources dédiées.
+Les Cris commercent avec la Compagnie de la Baie d’Hudson dès la fin du XVIIe siècle. Le projet hydroélectrique de la baie James, lancé en 1971 sans consultation, provoque leur mobilisation et un recours en justice ; il aboutit à la Convention de la Baie-James et du Nord québécois (1975), premier traité moderne au Canada, qui crée des institutions cries et un programme de soutien aux chasseurs. Ronald Niezen (1998) a analysé la mobilisation des Cris contre le projet Grande-Baleine (abandonné en 1994) et leur recours aux arènes internationales. La « Paix des Braves » avec le Québec suit en 2002.
 
 ## Organisation sociale
 
