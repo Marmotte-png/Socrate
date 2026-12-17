@@ -17,6 +17,14 @@ sources:
     titre: "Ojibwa Sociology"
     annee: 1937
     editeur: "New York, Columbia University Press"
+  - auteur: "Hallowell, A. Irving"
+    titre: "Culture and Experience"
+    annee: 1955
+    editeur: "Philadelphie, University of Pennsylvania Press"
+  - auteur: "Densmore, Frances"
+    titre: "Chippewa Customs"
+    annee: 1929
+    editeur: "Washington, Government Printing Office (Bureau of American Ethnology)"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -42,7 +50,7 @@ Chasse, pêche, cueillette, récolte du riz sauvage (*manoomin*), sucre d’éra
 
 ## Croyances et rites
 
-Société de médecine (*Midewiwin*) aux rouleaux d’écorce de bouleau gravés ; esprits (*manidoog*). TODO : source.
+La société de médecine (*Midewiwin*) réunit des initiés en plusieurs degrés, qui conservent des rouleaux d’écorce de bouleau gravés de figures mnémotechniques ; Frances Densmore (1929) en a décrit les rites et les chants. Le monde est peuplé d’esprits (*manidoog*). A. Irving Hallowell (1955) a montré que, chez les Ojibwés de la rivière Berens (Manitoba), la catégorie de « personne » inclut des êtres autres qu’humains (certaines pierres, le tonnerre, les animaux), une analyse qui a beaucoup influencé les travaux récents sur l’animisme. La tente tremblante permet de communiquer avec les esprits.
 
 ## Culture matérielle
 
