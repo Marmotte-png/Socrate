@@ -8,8 +8,9 @@ coordonnees: { lat: -16, lon: -54.5 }
 langues: ["bororo"]
 famille_linguistique: "Macro-jê"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 1817
+  annee: 2014
+  source: "Instituto Socioambiental, Povos Indígenas no Brasil, « Bororo » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["matrilineaire","amazonie","cosmologie","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -17,6 +18,11 @@ sources:
     titre: "Tristes Tropiques"
     annee: 1955
     editeur: "Paris, Plon (Terre humaine)"
+  - auteur: "Lévi-Strauss, Claude"
+    titre: "Contribution à l’étude de l’organisation sociale des Indiens Bororo"
+    annee: 1936
+    editeur: "Journal de la Société des Américanistes, vol. 28, n° 2"
+    doi: "10.3406/jsa.1936.1942"
 derniere_revision: 2026-12-16
 a_verifier: true
 ---

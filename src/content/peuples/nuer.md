@@ -11,8 +11,8 @@ coordonnees: { lat: 8.5, lon: 31.5 }
 langues: ["nuer (thok naath)"]
 famille_linguistique: "Nilotique occidentale"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 2 millions (dont 147 672 en Éthiopie au recensement de 2007)"
+  source: "CIA World Factbook (Soudan du Sud) et Central Statistical Agency d’Éthiopie, recensement 2007 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; pas de recensement récent au Soudan du Sud"
 tags: ["pastoralisme", "lignages-segmentaires", "nilotiques", "societe-sans-etat", "patrilineaire", "terrain-classique"]
 peuples_voisins: ["dinka"]
 sources:

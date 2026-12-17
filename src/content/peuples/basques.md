@@ -8,8 +8,8 @@ coordonnees: { lat: 43.1, lon: -2 }
 langues: ["basque (euskara)"]
 famille_linguistique: "Isolat (basque)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 3 millions (diaspora comprise)"
+  source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; total non sourcé"
 tags: ["minorite-linguistique","societes-paysannes","europe"]
 peuples_voisins: ["bearnais"]
 sources:

@@ -11,8 +11,8 @@ coordonnees: { lat: 4.5, lon: 27.5 }
 langues: ["zande (pazande)"]
 famille_linguistique: "Niger-Congo (oubanguienne)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 3,8 millions (fin du XXᵉ siècle)"
+  source: "Encyclopædia Britannica, article « Zande » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["sorcellerie","terrain-classique"]
 peuples_voisins: []
 sources:

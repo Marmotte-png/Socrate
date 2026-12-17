@@ -8,15 +8,17 @@ coordonnees: { lat: -13.5, lon: -59.5 }
 langues: ["langues nambikwara"]
 famille_linguistique: "Nambikwara"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 1150
+  annee: 2000
+  source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; source exacte non identifiée"
 tags: ["amazonie","chasse-cueillette","horticulture","terrain-classique"]
 peuples_voisins: []
 sources:
   - auteur: "Lévi-Strauss, Claude"
     titre: "La vie familiale et sociale des Indiens Nambikwara"
     annee: 1948
-    editeur: "Journal de la Société des Américanistes, vol. 37"
+    editeur: "Journal de la Société des Américanistes, vol. 37, n° 1"
+    doi: "10.3406/jsa.1948.2366"
   - auteur: "Lévi-Strauss, Claude"
     titre: "Tristes Tropiques"
     annee: 1955

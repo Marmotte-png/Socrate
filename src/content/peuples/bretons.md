@@ -8,8 +8,9 @@ coordonnees: { lat: 48.2, lon: -3.3 }
 langues: ["breton (brezhoneg)","gallo","français"]
 famille_linguistique: "Indo-européenne (celtique brittonique ; romane pour le gallo)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "population de la région Bretagne : 3 318 904 (sans compter la Loire-Atlantique)"
+  annee: 2017
+  source: "INSEE, populations légales des régions 2017 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; nombre d’habitants, pas une mesure d’identité bretonne"
 tags: ["minorite-linguistique","societes-paysannes","auteurs-autochtones","europe"]
 peuples_voisins: []
 sources:

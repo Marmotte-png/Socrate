@@ -11,8 +11,8 @@ coordonnees: { lat: 66, lon: -75 }
 langues: ["inuktitut et autres langues inuit"]
 famille_linguistique: "Eskimo-aléoute"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 155 000 (dont 70 540 au Canada en 2021)"
+  source: "Statistique Canada (recensement 2021) et autres statistiques nationales ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["chasse-cueillette","chamanisme","terrain-classique"]
 peuples_voisins: []
 sources:

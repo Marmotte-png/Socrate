@@ -8,8 +8,9 @@ coordonnees: { lat: 14.35, lon: -3.6 }
 langues: ["langues dogon (plusieurs langues distinctes)"]
 famille_linguistique: "Dogon (classification débattue)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 1,6 à 1,75 million"
+  annee: 2009
+  source: "recensement du Mali (chiffres incohérents entre deux champs de l’article) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["agriculture","cosmologie","terrain-classique","controverse"]
 peuples_voisins: []
 sources:
@@ -21,6 +22,7 @@ sources:
     titre: "Dogon Restudied: A Field Evaluation of the Work of Marcel Griaule"
     annee: 1991
     editeur: "Current Anthropology, vol. 32, n° 2"
+    doi: "10.1086/203932"
 derniere_revision: 2026-12-16
 a_verifier: true
 ---

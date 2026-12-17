@@ -8,8 +8,8 @@ coordonnees: { lat: 7.3, lon: 8.8 }
 langues: ["tiv"]
 famille_linguistique: "Niger-Congo (bénoué-congo)"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  estimation: "environ 5 millions"
+  source: "Minority Rights Group International, fiche « Tiv » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["echange","lignages-segmentaires","patrilineaire","agriculture","terrain-classique"]
 peuples_voisins: []
 sources:
@@ -17,6 +17,7 @@ sources:
     titre: "Some Principles of Exchange and Investment among the Tiv"
     annee: 1955
     editeur: "American Anthropologist, vol. 57, n° 1"
+    doi: "10.1525/aa.1955.57.1.02a00080"
   - auteur: "Bohannan, Laura et Bohannan, Paul"
     titre: "The Tiv of Central Nigeria"
     annee: 1953
