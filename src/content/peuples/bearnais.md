@@ -17,6 +17,11 @@ sources:
     titre: "Le Bal des célibataires. Crise de la société paysanne en Béarn"
     annee: 2002
     editeur: "Paris, Seuil"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Occitan"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/occi1239"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -51,7 +56,7 @@ Maisons de galets du gave et toits d’ardoise ou de tuiles, béret, chant polyp
 
 ## Langue
 
-Le béarnais est une variété du gascon, lui-même rattaché à l’occitan (avec un débat sur l’autonomie du gascon). Il est aujourd’hui surtout parlé par des personnes âgées ; des écoles bilingues (Calandretas) en assurent l’enseignement. TODO : source.
+Le béarnais est une variété du gascon, lui-même rattaché à l’occitan (avec un débat sur l’autonomie du gascon). Il est aujourd’hui surtout parlé par des personnes âgées ; des écoles bilingues (Calandretas) en assurent l’enseignement. Classification de Glottolog 5.4 pour le Occitan (occi1239) : Indo-European > Classical Indo-European > Italic > Latino-Faliscan > Latinic > Imperial Latin > Romance > Italo-Western Romance > Western Romance > Shifted Western Romance > Southwestern Shifted Romance > Occitanic.
 
 ## Situation actuelle
 

@@ -21,6 +21,11 @@ sources:
     titre: "Saints, Scholars, and Schizophrenics: Mental Illness in Rural Ireland"
     annee: 1979
     editeur: "Berkeley, University of California Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Irish"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/iris1253"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +60,7 @@ Maisons au toit de chaume, murets de pierre sèche, champs gagnés sur la roche 
 
 ## Langue
 
-L’irlandais (gaélique) est une langue celtique goïdélique. Langue officielle et enseignée partout, elle n’est langue de vie courante que dans les *Gaeltachtaí*, surtout sur la côte ouest. TODO : source et chiffres.
+L’irlandais (gaélique) est une langue celtique goïdélique. Langue officielle et enseignée partout, elle n’est langue de vie courante que dans les *Gaeltachtaí*, surtout sur la côte ouest. Classification de Glottolog 5.4 pour le Irish (iris1253) : Indo-European > Classical Indo-European > Celtic > Nuclear Celtic > Core Celtic > Insular Celtic > Goidelic > Modern Goidelic. TODO : chiffres de locuteurs.
 
 ## Situation actuelle
 

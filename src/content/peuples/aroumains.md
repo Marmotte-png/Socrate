@@ -23,6 +23,11 @@ sources:
   - auteur: "Winnifrith, Tom J."
     titre: "The Vlachs : The History of a Balkan People"
     annee: 1987
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Aromanian"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/arom1237"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -57,7 +62,7 @@ Villages de montagne en pierre comme Metsovo (Grèce) ; costumes et tissages. TO
 
 ## Langue
 
-L’aroumain est une langue romane orientale, apparentée au roumain (certains linguistes la considèrent comme un dialecte du roumain). Il n’a pas de norme commune et la plupart des locuteurs sont âgés ; elle est classée en danger par l’UNESCO. TODO : source.
+L’aroumain est une langue romane orientale, apparentée au roumain (certains linguistes la considèrent comme un dialecte du roumain). Il n’a pas de norme commune et la plupart des locuteurs sont âgés ; elle est classée en danger par l’UNESCO. Classification de Glottolog 5.4 pour le Aromanian (arom1237) : Indo-European > Classical Indo-European > Italic > Latino-Faliscan > Latinic > Imperial Latin > Romance > Eastern Romance.
 
 ## Situation actuelle
 

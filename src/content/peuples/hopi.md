@@ -8,8 +8,9 @@ coordonnees: { lat: 35.85, lon: -110.5 }
 langues: ["hopi", "anglais"]
 famille_linguistique: "Uto-aztèque"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 18327
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["matrilineaire", "agriculture", "cosmologie", "terrain-classique"]
 peuples_voisins: ["dine"]
 sources:
@@ -25,6 +26,11 @@ sources:
     titre: "Deliberate Acts : Changing Hopi Culture through the Oraibi Split"
     annee: 1988
     editeur: "Tucson, University of Arizona Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Hopi"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/hopi1249"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +64,7 @@ Villages de maisons en pierre à plusieurs étages, *kivas* (salles cérémoniel
 
 ## Langue
 
-Le hopi est une langue uto-aztèque. Benjamin Lee Whorf l’a utilisée pour soutenir l’hypothèse que la langue structure la pensée du temps ; ses analyses ont été contestées. TODO : source.
+Le hopi est une langue uto-aztèque. Benjamin Lee Whorf l’a utilisée pour soutenir l’hypothèse que la langue structure la pensée du temps ; ses analyses ont été contestées. Classification de Glottolog 5.4 pour le Hopi (hopi1249) : Uto-Aztecan > Northern Uto-Aztecan.
 
 ## Situation actuelle
 

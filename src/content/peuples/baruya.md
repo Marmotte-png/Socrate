@@ -21,6 +21,11 @@ sources:
     titre: "L’Idéel et le matériel : pensée, économies, sociétés"
     annee: 1984
     editeur: "Paris, Fayard"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Baruya"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/baru1267"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +60,7 @@ Arcs et flèches, haches de pierre (remplacées par l’acier), parures de plume
 
 ## Langue
 
-Le baruya est une langue de la famille anga, de l’ensemble trans-Nouvelle-Guinée. TODO : source linguistique.
+Le baruya est une langue de la famille anga, de l’ensemble trans-Nouvelle-Guinée. Classification de Glottolog 5.4 pour le Baruya (baru1267) : Angan > Nuclear Angan > Baruya-Simbari.
 
 ## Situation actuelle
 

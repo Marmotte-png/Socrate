@@ -17,6 +17,11 @@ sources:
     titre: "In the Soviet House of Culture : A Century of Perestroikas"
     annee: 1995
     editeur: "Princeton, Princeton University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Amur Nivkh"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/gily1242"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -50,7 +55,7 @@ Pirogues, vêtements de peau de poisson et de phoque. TODO : source.
 
 ## Langue
 
-Le nivkhe est un isolat linguistique, aujourd’hui gravement menacé. TODO : source.
+Le nivkhe est un isolat linguistique, aujourd’hui gravement menacé. Classification de Glottolog 5.4 pour le Amur Nivkh (gily1242) : Nivkh.
 
 ## Situation actuelle
 

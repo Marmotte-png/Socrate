@@ -28,6 +28,11 @@ sources:
     titre: "Par-delà nature et culture"
     annee: 2005
     editeur: "Paris, Gallimard"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Achuar-Shiwiar"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/achu1248"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -64,7 +69,7 @@ Grandes maisons ovales divisées en une partie masculine (accueil des visiteurs)
 
 ## Langue
 
-L’achuar (achuar-shiwiar) appartient à la famille chicham, avec le shuar, l’awajún et le wampis. TODO : source linguistique.
+L’achuar (achuar-shiwiar) appartient à la famille chicham, avec le shuar, l’awajún et le wampis. Classification de Glottolog 5.4 pour le Achuar-Shiwiar (achu1248) : Chicham > Shuaric.
 
 ## Situation actuelle
 

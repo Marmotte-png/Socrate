@@ -35,6 +35,11 @@ sources:
     annee: 2000
     editeur: "New York, W. W. Norton"
     note: "Ouvrage polémique dont plusieurs accusations ont été réfutées."
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Yanomám"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/yano1262"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -73,7 +78,7 @@ Maisons collectives, arcs et longues flèches, vannerie peinte, hamacs, peinture
 
 ## Langue
 
-Les langues yanomami forment une petite famille isolée, sans parenté démontrée avec les autres familles de la région. TODO : source linguistique.
+Les langues yanomami forment une petite famille isolée, sans parenté démontrée avec les autres familles de la région. Classification de Glottolog 5.4 pour le Yanomám (yano1262) : Yanomamic > Ninam-Yanomam-Yaroame > Yanomam-Yaroame > Yanomam-Yanimamo.
 
 ## Situation actuelle
 

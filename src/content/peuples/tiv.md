@@ -30,6 +30,11 @@ sources:
     titre: "Tiv Economy"
     annee: 1968
     editeur: "Evanston, Northwestern University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Tiv"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/tivv1240"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -64,7 +69,7 @@ TODO : habitat, tissage (tissu rayé noir et blanc *anger*), objets ; sources.
 
 ## Langue
 
-Le tiv appartient à la branche bénoué-congo de la famille Niger-Congo, de la sous-famille dite « bantoïde » ; c’est une langue tonale. TODO : source linguistique.
+Le tiv appartient à la branche bénoué-congo de la famille Niger-Congo, de la sous-famille dite « bantoïde » ; c’est une langue tonale. Classification de Glottolog 5.4 pour le Tiv (tivv1240) : Atlantic-Congo > Volta-Congo > Benue-Congo > Bantoid > Southern Bantoid > Tivoid > Central Tivoid > Central Tivoid A > Tiv-Evand > Tiv-Iyive-Otanga.
 
 ## Situation actuelle
 

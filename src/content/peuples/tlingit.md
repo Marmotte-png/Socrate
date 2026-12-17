@@ -8,8 +8,9 @@ coordonnees: { lat: 58.3, lon: -134.4 }
 langues: ["tlingit", "anglais"]
 famille_linguistique: "Na-dené"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 26080
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Tlingit-Haida », qui inclut les Haida, États-Unis seulement"
 tags: ["cote-nord-ouest", "potlatch", "matrilineaire"]
 peuples_voisins: ["kwakwakawakw"]
 sources:
@@ -25,6 +26,11 @@ sources:
     titre: "Haa Shuká, Our Ancestors : Tlingit Oral Narratives"
     annee: 1987
     editeur: "Seattle, University of Washington Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Tlingit"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/tlin1245"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +64,7 @@ Couvertures chilkat tissées, mâts, maisons de planches, canots. TODO : source.
 
 ## Langue
 
-Le tlingit est une langue na-dené, apparentée de loin aux langues athapascanes. TODO : source.
+Le tlingit est une langue na-dené, apparentée de loin aux langues athapascanes. Classification de Glottolog 5.4 pour le Tlingit (tlin1245) : Athabaskan-Eyak-Tlingit.
 
 ## Situation actuelle
 

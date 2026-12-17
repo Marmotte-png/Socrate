@@ -44,6 +44,11 @@ sources:
     titre: "Nuer Journeys, Nuer Lives: Sudanese Refugees in Minnesota"
     annee: 2000
     editeur: "Boston, Allyn and Bacon"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Nuer"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/nuer1246"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -90,7 +95,7 @@ Habitat de huttes rondes et de grandes étables (*luak*) ; camps de bétail de s
 
 ## Langue
 
-Le nuer (*thok naath*) appartient au groupe nilotique occidental et forme avec le dinka un sous-groupe « dinka-nuer » ; les deux langues sont apparentées mais ne sont pas mutuellement intelligibles. TODO : source linguistique.
+Le nuer (*thok naath*) appartient au groupe nilotique occidental et forme avec le dinka un sous-groupe « dinka-nuer » ; les deux langues sont apparentées mais ne sont pas mutuellement intelligibles. Classification de Glottolog 5.4 pour le Nuer (nuer1246) : Nilotic > Western Nilotic > Dinka-Nuer > Nuer-Reel.
 
 ## Situation actuelle
 

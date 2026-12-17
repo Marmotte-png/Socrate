@@ -8,8 +8,9 @@ coordonnees: { lat: 47.5, lon: -88.0 }
 langues: ["ojibwé", "anglais"]
 famille_linguistique: "Algonquienne"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 170742
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Chippewa », États-Unis seulement, les Ojibwés du Canada ne sont pas comptés"
 tags: ["chasse-cueillette", "animisme", "chamanisme"]
 peuples_voisins: ["haudenosaunee", "cris-mistassini"]
 sources:

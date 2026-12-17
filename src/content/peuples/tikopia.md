@@ -29,6 +29,11 @@ sources:
     titre: "Social Change in Tikopia : Re-study of a Polynesian Community after a Generation"
     annee: 1959
     editeur: "Londres, Allen & Unwin"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Tikopia"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/tiko1237"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -63,7 +68,7 @@ Pirogues à balancier, étoffes d’écorce, nattes, maisons basses au toit de f
 
 ## Langue
 
-Le tikopia est une langue polynésienne, de la branche dite des « exclaves polynésiennes ». TODO : source linguistique.
+Le tikopia est une langue polynésienne, de la branche dite des « exclaves polynésiennes ». Classification de Glottolog 5.4 pour le Tikopia (tiko1237) : Austronesian > Malayo-Polynesian > Eastern Malayo-Polynesian > Oceanic > Central Pacific linkage > Tokalau Fijian > Polynesian > Nuclear Polynesian.
 
 ## Situation actuelle
 

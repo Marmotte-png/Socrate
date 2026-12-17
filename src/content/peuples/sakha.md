@@ -8,8 +8,9 @@ coordonnees: { lat: 62.0, lon: 129.7 }
 langues: ["iakoute", "russe"]
 famille_linguistique: "Turque"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 478409
+  annee: 2021
+  source: "Rosstat, recensement de la population de Russie 2020-2021, tome 5 ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["pastoralisme", "chamanisme"]
 peuples_voisins: ["evenks"]
 sources:
@@ -21,6 +22,11 @@ sources:
     titre: "Cows, Kin, and Globalization : An Ethnography of Sustainability"
     annee: 2006
     editeur: "Lanham, AltaMira Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Sakha"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/yaku1245"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +60,7 @@ Maisons d’hiver (*balagan*), chevaux, orfèvrerie en argent, guimbarde (*khomu
 
 ## Langue
 
-Le iakoute est une langue turque, avec de nombreux emprunts mongols. TODO : source.
+Le iakoute est une langue turque, avec de nombreux emprunts mongols. Classification de Glottolog 5.4 pour le Sakha (yaku1245) : Turkic > Common Turkic > Sakha-Dolgan.
 
 ## Situation actuelle
 

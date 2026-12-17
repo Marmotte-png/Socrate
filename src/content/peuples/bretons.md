@@ -26,6 +26,11 @@ sources:
     titre: "« We Are Not French! » Language, Culture and Identity in Brittany"
     annee: 1989
     editeur: "Londres, Routledge"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Breton"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/bret1244"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -62,7 +67,7 @@ Costumes et coiffes différents selon les pays (la haute coiffe bigoudène), mus
 
 ## Langue
 
-Le breton est une langue celtique brittonique, proche du gallois et du cornique. Le nombre de locuteurs a fortement baissé au XXe siècle ; des écoles en immersion (Diwan, depuis 1977) et des filières bilingues en assurent la transmission. Le gallo est une langue d’oïl. TODO : source et chiffres.
+Le breton est une langue celtique brittonique, proche du gallois et du cornique. Le nombre de locuteurs a fortement baissé au XXe siècle ; des écoles en immersion (Diwan, depuis 1977) et des filières bilingues en assurent la transmission. Le gallo est une langue d’oïl. Classification de Glottolog 5.4 pour le Breton (bret1244) : Indo-European > Classical Indo-European > Celtic > Nuclear Celtic > Core Celtic > Insular Celtic > Brythonic > Southwestern Brythonic > Middle-Modern Southwestern Brythonic > Bretonic. TODO : chiffres de locuteurs.
 
 ## Situation actuelle
 

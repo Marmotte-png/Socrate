@@ -25,6 +25,15 @@ sources:
     titre: "Priests and Programmers : Technologies of Power in the Engineered Landscape of Bali"
     annee: 1991
     editeur: "Princeton, Princeton University Press"
+  - auteur: "Geertz, Clifford"
+    titre: "The Interpretation of Cultures"
+    annee: 1973
+    editeur: "New York, Basic Books"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Balinese"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/bali1278"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +63,7 @@ Le tourisme, développé depuis les années 1970, est devenu la principale resso
 
 ## Croyances et rites
 
-L’hindouisme balinais (*agama Hindu Dharma*) mêle divinités hindoues, ancêtres divinisés et esprits locaux, bienfaisants ou malfaisants. La vie est rythmée par des offrandes quotidiennes, les anniversaires des temples (*odalan*), les grandes fêtes comme Galungan et Nyepi (jour du silence, nouvel an du calendrier saka), et les crémations (*ngaben*), qui libèrent l’âme du défunt. Les calendriers rituels combinent un calendrier de 210 jours et un calendrier lunaire. Le combat de coqs, analysé par Geertz dans un essai célèbre, a aussi une dimension rituelle. TODO : référence vérifiée pour cet essai.
+L’hindouisme balinais (*agama Hindu Dharma*) mêle divinités hindoues, ancêtres divinisés et esprits locaux, bienfaisants ou malfaisants. La vie est rythmée par des offrandes quotidiennes, les anniversaires des temples (*odalan*), les grandes fêtes comme Galungan et Nyepi (jour du silence, nouvel an du calendrier saka), et les crémations (*ngaben*), qui libèrent l’âme du défunt. Les calendriers rituels combinent un calendrier de 210 jours et un calendrier lunaire. Le combat de coqs, analysé par Geertz dans un essai célèbre (« Deep Play », repris dans *The Interpretation of Cultures*, 1973), a aussi une dimension rituelle : Geertz y voit un texte à travers lequel les Balinais se racontent à eux-mêmes leurs hiérarchies et leurs rivalités.
 
 Gregory Bateson et Margaret Mead (1942) ont tenté de saisir le « caractère » balinais par des milliers de photographies, une expérience pionnière d’anthropologie visuelle.
 
@@ -64,7 +73,7 @@ Temples (*pura*) à portes fendues, autels et pagodes à toits multiples (*meru*
 
 ## Langue
 
-Le balinais est une langue austronésienne, de la branche malayo-polynésienne. Il possède des registres hiérarchisés : on ne s’adresse pas de la même manière à quelqu’un de rang supérieur, égal ou inférieur. Il s’écrit traditionnellement dans une écriture d’origine indienne (*aksara Bali*), aujourd’hui surtout en alphabet latin. L’indonésien est la langue officielle et gagne du terrain. TODO : source.
+Le balinais est une langue austronésienne, de la branche malayo-polynésienne. Il possède des registres hiérarchisés : on ne s’adresse pas de la même manière à quelqu’un de rang supérieur, égal ou inférieur. Il s’écrit traditionnellement dans une écriture d’origine indienne (*aksara Bali*), aujourd’hui surtout en alphabet latin. L’indonésien est la langue officielle et gagne du terrain. Classification de Glottolog 5.4 pour le Balinese (bali1278) : Austronesian > Malayo-Polynesian > Bali-Sasak-Sumbawa.
 
 ## Situation actuelle
 

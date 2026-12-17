@@ -25,6 +25,11 @@ sources:
     titre: "The Ilahita Arapesh : Dimensions of Unity"
     annee: 1976
     editeur: "Berkeley, University of California Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Bukiyip"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/buki1249"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -60,7 +65,7 @@ Maisons des hommes, flûtes sacrées. TODO : source.
 
 ## Langue
 
-Les langues arapesh appartiennent à la famille de Torricelli (non austronésienne). TODO : source.
+Les langues arapesh appartiennent à la famille de Torricelli (non austronésienne). Classification de Glottolog 5.4 pour le Bukiyip (buki1249) : Nuclear Torricelli > Kombio-Arapesh-Urat > Arapesh > Mufian-Bukiyip-Abu > Bukiyip-Abu.
 
 ## Situation actuelle
 

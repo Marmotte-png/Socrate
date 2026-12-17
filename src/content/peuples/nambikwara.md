@@ -23,6 +23,11 @@ sources:
     titre: "Tristes Tropiques"
     annee: 1955
     editeur: "Paris, Plon (Terre humaine)"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Southern Nambikuára"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/sout2994"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -57,7 +62,7 @@ Dans le chapitre « Leçon d’écriture » de *Tristes Tropiques*, Lévi-Straus
 
 ## Langue
 
-Les langues nambikwara forment une petite famille (nambikwara du Nord, du Sud, et le sabanê, plus éloigné), sans parenté démontrée avec d’autres familles. TODO : source linguistique.
+Les langues nambikwara forment une petite famille (nambikwara du Nord, du Sud, et le sabanê, plus éloigné), sans parenté démontrée avec d’autres familles. Classification de Glottolog 5.4 pour le Southern Nambikuára (sout2994) : Nambiquaran > Nambikwara Complex.
 
 ## Situation actuelle
 

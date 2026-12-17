@@ -8,8 +8,9 @@ coordonnees: { lat: 43.4, lon: -102.0 }
 langues: ["lakota", "anglais"]
 famille_linguistique: "Siouane"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 170110
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Sioux », qui inclut aussi Dakota et Nakota, États-Unis seulement"
 tags: ["chasse-cueillette", "nomadisme", "cosmologie"]
 peuples_voisins: ["cheyennes"]
 sources:
@@ -21,6 +22,11 @@ sources:
     titre: "The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee"
     annee: 2004
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Lakota"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/lako1247"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +60,7 @@ Tipis, coiffes de plumes, peintures sur peau (calendriers « winter counts »). 
 
 ## Langue
 
-Le lakota est une langue siouane. TODO : source.
+Le lakota est une langue siouane. Classification de Glottolog 5.4 pour le Lakota (lako1247) : Siouan > Mississippi Valley > Dakotan > Sioux.
 
 ## Situation actuelle
 

@@ -26,6 +26,15 @@ sources:
     titre: "Feuding, Conflict and Banditry in Nineteenth-Century Corsica"
     annee: 1988
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Carrington, Dorothy"
+    titre: "The Dream-Hunters of Corsica"
+    annee: 1995
+    editeur: "Londres, Weidenfeld & Nicolson"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Corsican"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/cors1241"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -52,7 +61,7 @@ Pastoralisme ovin et caprin avec transhumance entre montagne et plaine (Ravis-Gi
 
 ## Croyances et rites
 
-Catholicisme, confréries religieuses, processions de la Semaine sainte (Catenacciu de Sartène). Croyances aux *mazzeri*, personnes qui « chassent » en rêve les âmes des futurs morts, étudiées par Carrington. TODO : source.
+Catholicisme, confréries religieuses, processions de la Semaine sainte (Catenacciu de Sartène). Croyances aux *mazzeri*, personnes qui « chassent » en rêve les âmes des futurs morts, étudiées par Dorothy Carrington (1995).
 
 ## Culture matérielle
 
@@ -60,7 +69,7 @@ Villages perchés en pierre, bergeries, chant polyphonique (*paghjella*, inscrit
 
 ## Langue
 
-Le corse est une langue romane proche des dialectes toscans. Il est enseigné et reconnu localement, sans statut officiel. TODO : source.
+Le corse est une langue romane proche des dialectes toscans. Il est enseigné et reconnu localement, sans statut officiel. Classification de Glottolog 5.4 pour le Corsican (cors1241) : Indo-European > Classical Indo-European > Italic > Latino-Faliscan > Latinic > Imperial Latin > Romance > Italo-Western Romance > Italo-Dalmatian > Italian Romance > Central Italian Romance > Corsic.
 
 ## Situation actuelle
 

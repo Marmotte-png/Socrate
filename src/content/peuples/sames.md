@@ -37,6 +37,11 @@ sources:
     titre: "The Sámi People : Traditions in Transition"
     annee: 2002
     editeur: "Inari, Kustannus-Puntsi"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : North Saami"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/nort2671"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -75,7 +80,7 @@ Tente (*lavvu*) et hutte de tourbe (*goahti*), traîneau tiré par des rennes (*
 
 ## Langue
 
-Les langues sames forment une branche de la famille ouralienne, apparentée au finnois. On en compte une dizaine, souvent peu intercompréhensibles ; le same du Nord est de loin le plus parlé. Plusieurs sont en danger. TODO : source linguistique.
+Les langues sames forment une branche de la famille ouralienne, apparentée au finnois. On en compte une dizaine, souvent peu intercompréhensibles ; le same du Nord est de loin le plus parlé. Plusieurs sont en danger. Classification de Glottolog 5.4 pour le North Saami (nort2671) : Uralic > Saamic > Western Saamic > Central Western Saamic.
 
 ## Situation actuelle
 

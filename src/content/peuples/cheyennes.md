@@ -8,8 +8,9 @@ coordonnees: { lat: 45.6, lon: -106.7 }
 langues: ["cheyenne", "anglais"]
 famille_linguistique: "Algonquienne"
 population:
-  estimation: "TODO"
-  source: "TODO : trouver une estimation récente et sourcée"
+  nombre: 19051
+  annee: 2010
+  source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["chasse-cueillette", "nomadisme", "terrain-classique"]
 peuples_voisins: ["lakota"]
 sources:
@@ -25,6 +26,11 @@ sources:
     titre: "The Cheyenne Nation : A Social and Demographic History"
     annee: 1987
     editeur: "Lincoln, University of Nebraska Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Cheyenne"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/chey1247"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +64,7 @@ Tipis, travois, vêtements de peau ornés de piquants de porc-épic puis de perl
 
 ## Langue
 
-Le cheyenne est une langue algonquienne. TODO : source.
+Le cheyenne est une langue algonquienne. Classification de Glottolog 5.4 pour le Cheyenne (chey1247) : Algic > Algonquian-Blackfoot > Algonquian.
 
 ## Situation actuelle
 

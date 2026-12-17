@@ -24,6 +24,11 @@ sources:
     titre: "High Albania"
     annee: 1909
     editeur: "Londres, Edward Arnold"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Albanian"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/alba1267"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +63,7 @@ Tours fortifiées (*kulla*) servant de refuge lors des vendettas, costumes, chan
 
 ## Langue
 
-L’albanais forme une branche isolée de la famille indo-européenne. Une norme commune fondée surtout sur le tosque a été adoptée en 1972. TODO : source.
+L’albanais forme une branche isolée de la famille indo-européenne. Une norme commune fondée surtout sur le tosque a été adoptée en 1972. Classification de Glottolog 5.4 pour le Albanian (alba1267) : Indo-European > Classical Indo-European.
 
 ## Situation actuelle
 

@@ -41,6 +41,15 @@ sources:
     titre: "The Gypsies"
     annee: 1992
     editeur: "Oxford, Blackwell"
+  - auteur: "Peschanski, Denis, Hubert, Marie-Christine et Philippon, Emmanuel"
+    titre: "Les Tsiganes en France, 1939-1946"
+    annee: 1994
+    editeur: "Paris, CNRS Éditions"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Romani"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/roma1329"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +64,7 @@ Les données linguistiques puis génétiques s’accordent sur une origine dans 
 
 Dans les principautés de Valachie et de Moldavie, les Roms sont tenus en servitude (*robie*), propriété de monastères, de boyards ou du prince, du XIVᵉ siècle jusqu’à l’abolition de 1855-1856 (Hancock, 2002). Ailleurs, ils subissent des politiques d’expulsion, d’assimilation forcée ou de répression.
 
-Pendant la Seconde Guerre mondiale, les Roms sont victimes d’un génocide de la part de l’Allemagne nazie et de ses alliés (*Samudaripen* ou *Porajmos*) ; le nombre de victimes reste débattu, les estimations allant de plusieurs centaines de milliers à davantage (Hancock, 2002). En France, le décret-loi du 6 avril 1940 interdit la circulation des « nomades », et plusieurs milliers de personnes sont internées dans des camps jusqu’en 1946 ; l’État français a reconnu sa responsabilité en 2016. TODO : ajouter les travaux de Marie-Christine Hubert et Denis Peschanski après vérification des références.
+Pendant la Seconde Guerre mondiale, les Roms sont victimes d’un génocide de la part de l’Allemagne nazie et de ses alliés (*Samudaripen* ou *Porajmos*) ; le nombre de victimes reste débattu, les estimations allant de plusieurs centaines de milliers à davantage (Hancock, 2002). En France, le décret-loi du 6 avril 1940 interdit la circulation des « nomades », et plusieurs milliers de personnes sont internées dans des camps jusqu’en 1946 ; l’État français a reconnu sa responsabilité en 2016. Denis Peschanski, avec Marie-Christine Hubert et Emmanuel Philippon, a documenté cet internement (1994).
 
 ## Organisation sociale
 
@@ -79,7 +88,7 @@ Roulottes puis caravanes chez les groupes itinérants ; mais la majorité des Ro
 
 ## Langue
 
-Le romani est une langue indo-aryenne, avec de nombreux dialectes et des emprunts aux langues des pays traversés. Certains groupes ne le parlent plus (Kale d’Espagne, qui parlent le caló, mélange de vocabulaire romani et de grammaire espagnole). Hancock (2002) présente la langue et l’histoire du point de vue d’un auteur rom. TODO : source linguistique.
+Le romani est une langue indo-aryenne, avec de nombreux dialectes et des emprunts aux langues des pays traversés. Certains groupes ne le parlent plus (Kale d’Espagne, qui parlent le caló, mélange de vocabulaire romani et de grammaire espagnole). Hancock (2002) présente la langue et l’histoire du point de vue d’un auteur rom. Classification de Glottolog 5.4 pour le Romani (roma1329) : Indo-European > Classical Indo-European > Indo-Iranian > Indo-Aryan > Middle-Modern Indo-Aryan > Continental Indo-Aryan > Midlands Indo-Aryan > Shaurasenic > Indo-Aryan Central zone.
 
 ## Situation actuelle
 
