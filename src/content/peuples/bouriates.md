@@ -17,6 +17,10 @@ sources:
     titre: "Karl Marx Collective : Economy, Society and Religion in a Siberian Collective Farm"
     annee: 1983
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Humphrey, Caroline et Sneath, David"
+    titre: "The End of Nomadism? Society, State and the Environment in Inner Asia"
+    annee: 1999
+    editeur: "Durham, Duke University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +58,7 @@ Le bouriate est une langue mongole. TODO : source.
 
 ## Situation actuelle
 
-Recul de la langue au profit du russe, renouveau religieux. TODO : source.
+Recul de la langue au profit du russe, notamment en ville. Renouveau religieux depuis 1990 : reconstruction de monastères bouddhistes, renaissance du chamanisme, souvent organisé en associations. Caroline Humphrey et David Sneath (1999) ont comparé l’évolution du pastoralisme en Bouriatie, en Mongolie et en Mongolie-Intérieure chinoise après la fin de l’économie collectiviste. TODO : sources récentes.
 
 ## Bibliographie
 
