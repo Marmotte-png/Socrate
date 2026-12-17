@@ -21,6 +21,10 @@ sources:
     titre: "Arctic Mirrors : Russia and the Small Peoples of the North"
     annee: 1994
     editeur: "Ithaca, Cornell University Press"
+  - auteur: "Stammler, Florian"
+    titre: "Reindeer Nomads Meet the Market : Culture, Property and Globalisation at the End of the Land"
+    annee: 2005
+    editeur: "Münster, LIT Verlag"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -42,7 +46,7 @@ Patrilinéarité, exogamie de clan. TODO : source.
 
 ## Économie
 
-Élevage de rennes nomade, avec migrations de plusieurs centaines de kilomètres entre toundra et forêt ; pêche. Une partie des Nénètses vit encore en nomades. TODO : source.
+Élevage de rennes nomade : les troupeaux migrent chaque année sur plusieurs centaines de kilomètres entre les pâturages d’hiver, à la limite de la forêt, et ceux d’été, au nord de la péninsule de Iamal. Une partie importante des Nénètses de Iamal vit encore en nomades, et le nombre de rennes y a augmenté après 1991, contrairement au reste de la Russie. Florian Stammler (2005) analyse comment ces éleveurs se sont adaptés à l’économie de marché, en vendant la viande et les bois de rennes, tout en préservant leur mode de vie. La pêche complète l’économie.
 
 ## Croyances et rites
 
