@@ -34,11 +34,11 @@ Les Ilongot échappent en grande partie à la colonisation espagnole. Renato Ros
 
 ## Organisation sociale
 
-Petites communautés de quelques maisons, sans chefs ; groupes régionaux (*bertan*) liés par la parenté. Les conflits entre groupes donnaient lieu à des vendettas et à des négociations.
+Les Ilongot vivent en petites communautés de quelques maisons, sans chefs ni institutions politiques permanentes. Les groupes régionaux (*bertan*) sont liés par la parenté et partagent une histoire de conflits et d’alliances. Les conflits entre groupes donnaient lieu à des vendettas, puis à des négociations publiques où l’éloquence comptait beaucoup ; Michelle Rosaldo (1980) analyse ces discours (*purung*) et le rôle de la parole dans la vie politique.
 
 ## Parenté
 
-Parenté bilatérale ; après le mariage, l’homme va vivre chez sa femme et les sœurs mariées restent ensemble. TODO : source.
+Parenté bilatérale. Après le mariage, l’homme va vivre chez les parents de sa femme, et les sœurs mariées restent souvent dans la même maisonnée ou à proximité. Le mariage s’accompagne de négociations et de prestations entre familles, qui peuvent rester tendues pendant des années. Renato Rosaldo (1980) montre que les groupes *bertan* sont définis à la fois par la parenté et par l’histoire commune. TODO : source complémentaire.
 
 ## Économie
 
@@ -46,7 +46,9 @@ Horticulture sur brûlis (riz, patates douces), chasse et pêche. TODO : sources
 
 ## Croyances et rites
 
-Michelle Rosaldo (1980) analyse la notion de *liget*, énergie, colère et passion, qui pousse les jeunes hommes à prendre une tête pour devenir adultes ; elle s’oppose à la « connaissance » (*beya*). Renato Rosaldo a décrit plus tard, dans un essai célèbre, comment la mort accidentelle de sa femme sur le terrain (1981) lui a fait comprendre la rage du deuil invoquée par les Ilongot. TODO : référence vérifiée pour cet essai.
+Michelle Rosaldo (1980) analyse la notion de *liget*, énergie, colère et passion, propre aux jeunes hommes, qui les pousse à prendre une tête pour devenir adultes et pouvoir se marier ; la « connaissance » (*beya*), propre aux adultes, permet de maîtriser ce *liget*. La chasse aux têtes ne visait pas à obtenir la tête pour elle-même (elle était jetée) mais à « libérer » le *liget* accumulé, notamment par le deuil. Renato Rosaldo (1980) montre que la chasse aux têtes a varié fortement selon les périodes historiques.
+
+Renato Rosaldo a décrit plus tard, dans un essai célèbre, comment la mort accidentelle de sa femme sur le terrain (1981) lui a fait comprendre la rage du deuil invoquée par les Ilongot. TODO : référence vérifiée pour cet essai. Le christianisme évangélique est aujourd’hui majoritaire.
 
 ## Culture matérielle
 
