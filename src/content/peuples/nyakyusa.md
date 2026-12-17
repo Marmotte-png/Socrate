@@ -17,6 +17,10 @@ sources:
     titre: "Good Company : A Study of Nyakyusa Age-Villages"
     annee: 1951
     editeur: "Londres, Oxford University Press (International African Institute)"
+  - auteur: "Wilson, Monica"
+    titre: "Rituals of Kinship among the Nyakyusa"
+    annee: 1957
+    editeur: "Londres, Oxford University Press (International African Institute)"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -34,7 +38,7 @@ Les garçons, vers dix ans, quittent la maison de leur père pour construire leu
 
 ## Parenté
 
-Patrilinéarité ; polygynie, avec des épouses plus jeunes que leurs maris ; compensation matrimoniale en bétail. TODO : source complémentaire.
+Patrilinéarité ; polygynie, avec des épouses souvent bien plus jeunes que leurs maris ; compensation matrimoniale en bétail, qui circule du père au fils pour lui permettre de se marier, d’où des tensions entre générations. Les jeunes filles étaient fiancées très jeunes. Monica Wilson (1957) a décrit les rituels qui marquent la naissance, la puberté, le mariage et la mort, tous liés au culte des ancêtres de la lignée.
 
 ## Économie
 
@@ -42,7 +46,7 @@ Agriculture intensive (bananes, millet, maïs, haricots) sur des terres volcaniq
 
 ## Croyances et rites
 
-Les anciens rites associaient la fertilité au chef et aux ancêtres, et à la sorcellerie, attribuée à des « pythons » dans le ventre de certains. Christianisme majoritaire aujourd’hui. TODO : source.
+Monica Wilson (1957) décrit des rites de parenté (mariage, naissance, mort) qui purifient les vivants de la souillure et apaisent les « ombres » des morts. La sorcellerie était attribuée à des « pythons » dans le ventre de certaines personnes, qui se nourrissaient de la chair de leurs voisins la nuit ; les « défenseurs » (*abamanga*), dotés du même pouvoir, protégeaient le village. Les chefs avaient des fonctions rituelles liées à la fertilité. Le christianisme (morave, luthérien, catholique, pentecôtiste) est aujourd’hui majoritaire.
 
 ## Culture matérielle
 
