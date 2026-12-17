@@ -17,6 +17,10 @@ sources:
     titre: "Rain Forest Exchanges : Industry and Community on an Amazonian Frontier"
     annee: 2000
     editeur: "Washington, Smithsonian Institution Press"
+  - auteur: "Zanotti, Laura"
+    titre: "Radical Territories in the Brazilian Amazon : The Kayapó’s Fight for Just Livelihoods"
+    annee: 2016
+    editeur: "Tucson, University of Arizona Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +58,7 @@ Le kayapo appartient à la famille jê (macro-jê). TODO : source.
 
 ## Situation actuelle
 
-Défense du territoire contre l’orpaillage illégal et l’exploitation forestière. TODO : source.
+Les Kayapo sont devenus l’un des symboles mondiaux de la défense de l’Amazonie. Laura Zanotti (2016) a étudié leurs stratégies de défense territoriale, entre alliances avec des ONG, surveillance des frontières de leur territoire et négociations avec l’État brésilien. Ils doivent faire face à l’orpaillage illégal, à l’exploitation forestière et aux grands projets (barrage de Belo Monte, inauguré en 2016) ; certains groupes ont aussi conclu des accords avec des chercheurs d’or ou des exploitants forestiers. TODO : sources récentes.
 
 ## Bibliographie
 
