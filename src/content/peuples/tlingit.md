@@ -17,6 +17,14 @@ sources:
     titre: "Under Mount Saint Elias : The History and Culture of the Yakutat Tlingit"
     annee: 1972
     editeur: "Washington, Smithsonian Institution Press"
+  - auteur: "Kan, Sergei"
+    titre: "Symbolic Immortality : The Tlingit Potlatch of the Nineteenth Century"
+    annee: 1989
+    editeur: "Washington, Smithsonian Institution Press"
+  - auteur: "Dauenhauer, Nora Marks et Dauenhauer, Richard (dir.)"
+    titre: "Haa Shuká, Our Ancestors : Tlingit Oral Narratives"
+    annee: 1987
+    editeur: "Seattle, University of Washington Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -42,7 +50,7 @@ Pêche au saumon, chasse, cueillette ; commerce entre la côte et l’intérieur
 
 ## Croyances et rites
 
-Les potlatchs commémoratifs pour les morts (*ku.éex’*) valident les titres et les biens des clans (*at.óow*). Chamanisme. TODO : source.
+Les potlatchs commémoratifs pour les morts (*ku.éex’*) valident les titres et les biens sacrés des clans (*at.óow* : couvertures, chapeaux, récits, chants). Sergei Kan (1989) a montré comment ces rites funéraires assurent une « immortalité symbolique » aux défunts et au clan. Nora et Richard Dauenhauer (1987) ont publié, en tlingit et en anglais, les récits des ancêtres racontés par des aînés. Chamanisme ancien ; l’orthodoxie russe, adoptée au XIXe siècle, reste importante.
 
 ## Culture matérielle
 
