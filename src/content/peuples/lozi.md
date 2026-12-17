@@ -17,6 +17,10 @@ sources:
     titre: "The Judicial Process among the Barotse of Northern Rhodesia"
     annee: 1955
     editeur: "Manchester, Manchester University Press"
+  - auteur: "Mainga, Mutumba"
+    titre: "Bulozi under the Luyana Kings : Political Evolution and State Formation in Pre-colonial Zambia"
+    annee: 1973
+    editeur: "Londres, Longman"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -26,15 +30,19 @@ Les Lozi vivent dans la plaine d’inondation du haut Zambèze, dans l’ouest d
 
 ## Histoire
 
-Le royaume lozi (ou luyi) se forme dans la plaine du Zambèze. Vers 1840, il est conquis par les Kololo, venus du sud, dont la langue sotho est à l’origine du silozi actuel ; les Lozi reprennent le pouvoir vers 1864. Le roi Lewanika (règne 1878-1916, avec interruption) signe des concessions avec la British South Africa Company et obtient un statut de protectorat. L’accord du Barotseland de 1964, signé à l’indépendance de la Zambie, garantissait une autonomie, abrogé ensuite par l’État zambien, ce qui nourrit encore des revendications. TODO : sources historiques dédiées.
+Le royaume luyi (ou lozi) se forme dans la plaine d’inondation du haut Zambèze, sans doute au XVIIe siècle ; Mutumba Mainga (1973) en a retracé l’histoire à partir des traditions orales et des archives. Vers 1840, il est conquis par les Kololo, venus du sud, dont la langue sotho est à l’origine du silozi actuel ; les Lozi reprennent le pouvoir vers 1864. Le roi Lewanika (règne 1878-1916, avec une interruption en 1884-1885) signe des concessions avec la British South Africa Company (concession Lochner, 1890) et obtient un statut de protectorat qui préserve une partie de son autorité ; il assiste au couronnement d’Édouard VII à Londres en 1902.
+
+L’accord du Barotseland de 1964, signé à l’indépendance de la Zambie, garantissait une autonomie ; il a été abrogé en 1969 par l’État zambien, ce qui nourrit encore des revendications, parfois sécessionnistes. TODO : sources pour la période récente.
 
 ## Organisation sociale
 
-Le roi gouverne avec des conseils (*kuta*) de titulaires de charges, qui sont aussi des tribunaux. Gluckman (1955) a étudié leur manière de juger : les juges se réfèrent à la figure de l’« homme raisonnable » qui remplit ses obligations, une notion qu’il rapproche du droit occidental.
+Le roi (*Litunga*) gouverne depuis sa capitale de Lealui avec des conseils (*kuta*) réunissant des titulaires de charges, nobles et roturiers, organisés en hiérarchies parallèles ; une reine (*Mulena Mukwae*) gouverne la partie sud du royaume. Les sujets étaient répartis dans des unités politiques non territoriales, rattachées chacune à un titulaire de charge.
+
+Ces conseils sont aussi des tribunaux. Gluckman (1955) a étudié leur manière de juger en observant des affaires en audience : les juges se réfèrent à la figure de l’« homme raisonnable », qui remplit les obligations de ses rôles sociaux, une notion qu’il rapproche du droit occidental. Ils cherchent aussi à réconcilier les parties, car celles-ci sont liées par des relations multiples et durables.
 
 ## Parenté
 
-Parenté bilatérale ; mariages instables et divorce fréquent, que Gluckman a reliés à l’absence de groupes de filiation unilinéaires forts. TODO : source.
+Parenté bilatérale ; les droits sur la terre et l’appartenance aux villages se transmettent par les deux lignées. Les mariages sont instables et le divorce fréquent, ce que Gluckman a relié à l’absence de groupes de filiation unilinéaires forts : la femme reste attachée à son groupe d’origine. TODO : source complémentaire.
 
 ## Économie
 
