@@ -35,6 +35,11 @@ sources:
     titre: "Le Cru et le cuit (Mythologiques, 1)"
     annee: 1964
     editeur: "Paris, Plon"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Bororo"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/boro1282"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -69,7 +74,7 @@ Ornements de plumes (diadèmes, labrets), peintures corporelles au roucou et au 
 
 ## Langue
 
-Le bororo appartient au tronc macro-jê. TODO : source linguistique.
+Le bororo appartient au tronc macro-jê. Classification de Glottolog 5.4 pour le Bororo (boro1282) : Bororoan > Bororo-Otuke.
 
 ## Situation actuelle
 

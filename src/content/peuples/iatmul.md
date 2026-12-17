@@ -21,6 +21,11 @@ sources:
     titre: "Masculinity, Motherhood, and Mockery : Psychoanalyzing Culture and the Iatmul Naven Rite in New Guinea"
     annee: 2001
     editeur: "Ann Arbor, University of Michigan Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Iatmul"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/iatm1242"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -56,7 +61,7 @@ Maisons cérémonielles (*tambaran*) à pignons élevés, sculptures, crochets, 
 
 ## Langue
 
-Le iatmul est une langue de la famille ndu (Sepik). TODO : source.
+Le iatmul est une langue de la famille ndu (Sepik). Classification de Glottolog 5.4 pour le Iatmul (iatm1242) : Ndu > Nuclear Ndu > Sawosic > Iatmulic.
 
 ## Situation actuelle
 

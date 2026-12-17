@@ -28,6 +28,11 @@ sources:
     titre: "Mitología vasca"
     annee: 1960
     editeur: "Madrid, Ediciones Minotauro"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Basque"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/basq1248"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -64,7 +69,7 @@ Ferme (*baserri*) abritant famille et bétail, pelote basque, chants et danses, 
 
 ## Langue
 
-L’euskara est un isolat. Il a été unifié au XXe siècle (euskara batua, à partir de 1968). Il est langue co-officielle dans la Communauté autonome basque et en partie en Navarre, sans statut officiel en France ; il est enseigné par les écoles en immersion (*ikastola*). TODO : source linguistique et chiffres.
+L’euskara est un isolat. Il a été unifié au XXe siècle (euskara batua, à partir de 1968). Il est langue co-officielle dans la Communauté autonome basque et en partie en Navarre, sans statut officiel en France ; il est enseigné par les écoles en immersion (*ikastola*). Glottolog 5.4 le classe comme isolat (basq1248). TODO : chiffres de locuteurs.
 
 ## Situation actuelle
 

@@ -22,6 +22,11 @@ sources:
     titre: "Radical Territories in the Brazilian Amazon : The Kayapó’s Fight for Just Livelihoods"
     annee: 2016
     editeur: "Tucson, University of Arizona Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Mebengokre"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/kaya1330"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +60,7 @@ Peintures corporelles, parures de plumes, plateaux labiaux portés autrefois par
 
 ## Langue
 
-Le kayapo appartient à la famille jê (macro-jê). TODO : source.
+Le kayapo appartient à la famille jê (macro-jê). Classification de Glottolog 5.4 pour le Mebengokre (kaya1330) : Nuclear-Macro-Je > Je > Cerrado > Goyaz > Northern Je.
 
 ## Situation actuelle
 

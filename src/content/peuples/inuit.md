@@ -45,6 +45,11 @@ sources:
     titre: "Être et renaître inuit : homme, femme ou chamane"
     annee: 2006
     editeur: "Paris, Gallimard"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Eastern Canadian Inuktitut"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/east2534"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -83,7 +88,7 @@ Kayak et oumiak, harpon à tête détachable, traîneau à chiens, igloo (maison
 
 ## Langue
 
-L’inuktitut et les langues apparentées (inupiaq, inuinnaqtun, kalaallisut au Groenland) forment la branche inuit de la famille eskimo-aléoute. Au Canada, on écrit en partie l’inuktitut avec un syllabaire adapté par les missionnaires au XIXe siècle ; le kalaallisut est la seule langue officielle du Groenland depuis 2009. TODO : source linguistique.
+L’inuktitut et les langues apparentées (inupiaq, inuinnaqtun, kalaallisut au Groenland) forment la branche inuit de la famille eskimo-aléoute. Au Canada, on écrit en partie l’inuktitut avec un syllabaire adapté par les missionnaires au XIXe siècle ; le kalaallisut est la seule langue officielle du Groenland depuis 2009. Classification de Glottolog 5.4 pour le Eastern Canadian Inuktitut (east2534) : Eskimo-Aleut > Eskimo > Inuit.
 
 ## Situation actuelle
 

@@ -33,6 +33,11 @@ sources:
     titre: "Experiencing Ritual: A New Interpretation of African Healing"
     annee: 1992
     editeur: "Philadelphie, University of Pennsylvania Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Lunda"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/lund1266"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -69,7 +74,7 @@ Masques et costumes des initiations (*makishi*), objets rituels végétaux. TODO
 
 ## Langue
 
-Le lunda (ndembu) est une langue bantoue (famille Niger-Congo), étroitement apparentée aux autres parlers lunda. TODO : source linguistique.
+Le lunda (ndembu) est une langue bantoue (famille Niger-Congo), étroitement apparentée aux autres parlers lunda. Classification de Glottolog 5.4 pour le Lunda (lund1266) : Atlantic-Congo > Volta-Congo > Benue-Congo > Bantoid > Southern Bantoid > Narrow Bantu > Central-Western Bantu > Njila > Southern Njila > Chokwe-Lunda > Ruund-Salampasu > Lunda-Ruund-Kete.
 
 ## Situation actuelle
 

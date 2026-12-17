@@ -25,6 +25,11 @@ sources:
     titre: "Culture and Truth : The Remaking of Social Analysis"
     annee: 1989
     editeur: "Boston, Beacon Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Ilongot"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/ilon1239"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -60,7 +65,7 @@ Maisons sur pilotis, parures de bec de calao portées par ceux qui ont pris une 
 
 ## Langue
 
-L’ilongot est une langue austronésienne des Philippines. TODO : source.
+L’ilongot est une langue austronésienne des Philippines. Classification de Glottolog 5.4 pour le Ilongot (ilon1239) : Austronesian > Malayo-Polynesian > Northern Luzon > Meso-Cordilleran > South-Central Cordilleran > Southern Cordilleran.
 
 ## Situation actuelle
 

@@ -25,6 +25,11 @@ sources:
     titre: "Lost People : Magic and the Legacy of Slavery in Madagascar"
     annee: 2007
     editeur: "Bloomington, Indiana University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Plateau Malagasy"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/plat1254"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -60,7 +65,7 @@ Tombeaux familiaux en pierre, plus durables que les maisons ; maisons à étage 
 
 ## Langue
 
-Le malgache est une langue austronésienne, de la branche barito (Bornéo) ; le dialecte merina est la base du malgache officiel. TODO : source.
+Le malgache est une langue austronésienne, de la branche barito (Bornéo) ; le dialecte merina est la base du malgache officiel. Classification de Glottolog 5.4 pour le Plateau Malagasy (plat1254) : Austronesian > Malayo-Polynesian > Basap-Greater Barito > Greater Barito linkage > Southeast Barito > Malagasic > North-Central Malagasic > Central-Eastern Malagasic.
 
 ## Situation actuelle
 

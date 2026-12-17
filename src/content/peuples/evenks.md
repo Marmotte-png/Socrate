@@ -21,6 +21,11 @@ sources:
     titre: "Arctic Mirrors : Russia and the Small Peoples of the North"
     annee: 1994
     editeur: "Ithaca, Cornell University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Evenki"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/even1259"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +59,7 @@ Tente conique, rennes de selle, vêtements de peau. TODO : source.
 
 ## Langue
 
-L’évenk appartient à la famille toungouse (mandchou-toungouse). TODO : source.
+L’évenk appartient à la famille toungouse (mandchou-toungouse). Classification de Glottolog 5.4 pour le Evenki (even1259) : Tungusic > Northeastern Tungusic > Northern Tungusic.
 
 ## Situation actuelle
 

@@ -21,6 +21,11 @@ sources:
     titre: "Rituals of Kinship among the Nyakyusa"
     annee: 1957
     editeur: "Londres, Oxford University Press (International African Institute)"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Nyakyusa-Ngonde"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/nyak1260"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +59,7 @@ Maisons rondes ou rectangulaires aux murs décorés, villages entourés de banan
 
 ## Langue
 
-Le nyakyusa est une langue bantoue. TODO : source.
+Le nyakyusa est une langue bantoue. Classification de Glottolog 5.4 pour le Nyakyusa-Ngonde (nyak1260) : Atlantic-Congo > Volta-Congo > Benue-Congo > Bantoid > Southern Bantoid > Narrow Bantu > East Bantu > Corridor Bantu > Nyakyusa-Ndali.
 
 ## Situation actuelle
 

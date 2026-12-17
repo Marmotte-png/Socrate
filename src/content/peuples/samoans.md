@@ -29,6 +29,11 @@ sources:
     titre: "The Making of Modern Samoa"
     annee: 1987
     editeur: "Suva, Institute of Pacific Studies, University of the South Pacific"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Samoan"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/samo1305"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -63,7 +68,7 @@ Maisons ouvertes (*fale*) au toit ovale porté par des poteaux, sans murs ; tato
 
 ## Langue
 
-Le samoan est une langue polynésienne ; elle possède un registre de respect utilisé pour s’adresser aux chefs. Langue officielle avec l’anglais. TODO : source linguistique.
+Le samoan est une langue polynésienne ; elle possède un registre de respect utilisé pour s’adresser aux chefs. Langue officielle avec l’anglais. Classification de Glottolog 5.4 pour le Samoan (samo1305) : Austronesian > Malayo-Polynesian > Eastern Malayo-Polynesian > Oceanic > Central Pacific linkage > Tokalau Fijian > Polynesian > Nuclear Polynesian > Ellicean > Pukapukic > Samoan-Tokelauan.
 
 ## Situation actuelle
 

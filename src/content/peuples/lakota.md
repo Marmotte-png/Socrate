@@ -22,6 +22,11 @@ sources:
     titre: "The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee"
     annee: 2004
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Lakota"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/lako1247"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +60,7 @@ Tipis, coiffes de plumes, peintures sur peau (calendriers « winter counts »). 
 
 ## Langue
 
-Le lakota est une langue siouane. TODO : source.
+Le lakota est une langue siouane. Classification de Glottolog 5.4 pour le Lakota (lako1247) : Siouan > Mississippi Valley > Dakotan > Sioux.
 
 ## Situation actuelle
 

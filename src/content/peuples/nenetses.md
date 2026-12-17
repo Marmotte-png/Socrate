@@ -25,6 +25,11 @@ sources:
     titre: "Reindeer Nomads Meet the Market : Culture, Property and Globalisation at the End of the Land"
     annee: 2005
     editeur: "Münster, LIT Verlag"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Tundra Nenets"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/nene1249"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +63,7 @@ Tente conique (*tchoum*), traîneaux, vêtements de peau de renne. TODO : source
 
 ## Langue
 
-Le nénètse est une langue samoyède, branche de la famille ouralienne. TODO : source.
+Le nénètse est une langue samoyède, branche de la famille ouralienne. Classification de Glottolog 5.4 pour le Tundra Nenets (nene1249) : Uralic > Samoyedic > Enets-Nenets > Nenets.
 
 ## Situation actuelle
 

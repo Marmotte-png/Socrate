@@ -29,6 +29,11 @@ sources:
     titre: "The Interpretation of Cultures"
     annee: 1973
     editeur: "New York, Basic Books"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Balinese"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/bali1278"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -68,7 +73,7 @@ Temples (*pura*) à portes fendues, autels et pagodes à toits multiples (*meru*
 
 ## Langue
 
-Le balinais est une langue austronésienne, de la branche malayo-polynésienne. Il possède des registres hiérarchisés : on ne s’adresse pas de la même manière à quelqu’un de rang supérieur, égal ou inférieur. Il s’écrit traditionnellement dans une écriture d’origine indienne (*aksara Bali*), aujourd’hui surtout en alphabet latin. L’indonésien est la langue officielle et gagne du terrain. TODO : source.
+Le balinais est une langue austronésienne, de la branche malayo-polynésienne. Il possède des registres hiérarchisés : on ne s’adresse pas de la même manière à quelqu’un de rang supérieur, égal ou inférieur. Il s’écrit traditionnellement dans une écriture d’origine indienne (*aksara Bali*), aujourd’hui surtout en alphabet latin. L’indonésien est la langue officielle et gagne du terrain. Classification de Glottolog 5.4 pour le Balinese (bali1278) : Austronesian > Malayo-Polynesian > Bali-Sasak-Sumbawa.
 
 ## Situation actuelle
 

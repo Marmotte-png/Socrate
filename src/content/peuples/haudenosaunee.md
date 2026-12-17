@@ -33,6 +33,11 @@ sources:
     titre: "The Death and Rebirth of the Seneca"
     annee: 1970
     editeur: "New York, Alfred A. Knopf"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Mohawk"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/moha1258"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -71,7 +76,7 @@ Maisons longues en écorce, poterie, objets en bois et en écorce, ceintures de 
 
 ## Langue
 
-Les six langues appartiennent à la famille iroquoienne du Nord. Toutes sont menacées ; le mohawk fait l’objet de programmes de revitalisation importants, notamment par des écoles en immersion. TODO : source.
+Les six langues appartiennent à la famille iroquoienne du Nord. Toutes sont menacées ; le mohawk fait l’objet de programmes de revitalisation importants, notamment par des écoles en immersion. Classification de Glottolog 5.4 pour le Mohawk (moha1258) : Iroquoian > Northern Iroquoian > Lake Iroquoian > Greater Iroquois > Iroquois > Mohawk-Oneida.
 
 ## Situation actuelle
 

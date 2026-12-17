@@ -32,6 +32,11 @@ sources:
     titre: "The Zande Trickster"
     annee: 1967
     editeur: "Oxford, Clarendon Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Zande"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/zand1248"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -70,7 +75,7 @@ Les Azandé sont connus pour leurs harpes arquées, leurs couteaux de jet, leurs
 
 ## Langue
 
-Le zande (*pazande*) appartient à la branche oubanguienne de la famille Niger-Congo (classification discutée). Evans-Pritchard (1967) a publié un recueil de récits du personnage rusé Ture, « l’araignée ». TODO : source linguistique.
+Le zande (*pazande*) appartient à la branche oubanguienne de la famille Niger-Congo (classification discutée). Evans-Pritchard (1967) a publié un recueil de récits du personnage rusé Ture, « l’araignée ». Classification de Glottolog 5.4 pour le Zande (zand1248) : Atlantic-Congo > Volta-Congo > North Volta-Congo > Cameroun-Ubangian > Ubangi > Zandic > Zande-Nzakara.
 
 ## Situation actuelle
 

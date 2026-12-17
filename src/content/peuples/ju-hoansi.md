@@ -43,6 +43,11 @@ sources:
     titre: "Women Like Meat: The Folklore and Foraging Ideology of the Kalahari Ju/’hoan"
     annee: 1993
     editeur: "Johannesburg, Witwatersrand University Press ; Bloomington, Indiana University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : South-Eastern Ju"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/juho1239"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -79,7 +84,7 @@ Arcs et flèches empoisonnées, bâtons à fouir, porte-bébé et sacs en peau, 
 
 ## Langue
 
-Le ju/’hoan appartient à la famille kx’a (anciennement classée dans un ensemble « khoisan ») et compte de nombreuses consonnes à clic. TODO : source linguistique.
+Le ju/’hoan appartient à la famille kx’a (anciennement classée dans un ensemble « khoisan ») et compte de nombreuses consonnes à clic. Classification de Glottolog 5.4 pour le South-Eastern Ju (juho1239) : Kxa > Ju-Kung.
 
 ## Situation actuelle
 

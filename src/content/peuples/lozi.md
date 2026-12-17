@@ -21,6 +21,11 @@ sources:
     titre: "Bulozi under the Luyana Kings : Political Evolution and State Formation in Pre-colonial Zambia"
     annee: 1973
     editeur: "Londres, Longman"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Lozi"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/lozi1239"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +63,7 @@ Barques, monticules artificiels où sont bâtis les villages de la plaine, vanne
 
 ## Langue
 
-Le silozi est une langue bantoue issue du sotho des Kololo, avec un substrat luyana. TODO : source.
+Le silozi est une langue bantoue issue du sotho des Kololo, avec un substrat luyana. Classification de Glottolog 5.4 pour le Lozi (lozi1239) : Atlantic-Congo > Volta-Congo > Benue-Congo > Bantoid > Southern Bantoid > Narrow Bantu > East Bantu > Southern Bantu > Nuclear Southern Bantu > Dimsuffix Southern Bantu > Sotho-Tswana (S.30) > Western Sotho-Tswana > Central Sotho-Tswana > Sesotho-Lozi.
 
 ## Situation actuelle
 

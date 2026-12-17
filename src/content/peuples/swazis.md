@@ -21,6 +21,11 @@ sources:
     titre: "Sobhuza II, Ngwenyama and King of Swaziland"
     annee: 1978
     editeur: "Londres, Duckworth"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Swati"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/swat1243"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -56,7 +61,7 @@ Huttes en forme de ruche, boucliers de peau, costumes cérémoniels. TODO : sour
 
 ## Langue
 
-Le siswati est une langue bantoue du groupe nguni, proche du zoulou. TODO : source.
+Le siswati est une langue bantoue du groupe nguni, proche du zoulou. Classification de Glottolog 5.4 pour le Swati (swat1243) : Atlantic-Congo > Volta-Congo > Benue-Congo > Bantoid > Southern Bantoid > Narrow Bantu > East Bantu > Southern Bantu > Nuclear Southern Bantu > Dimsuffix Southern Bantu > Nguni-Tsonga-Copi > Nguni (S.40) > Nuclear Nguni > Southern Ndebele-Lowland > Swatic.
 
 ## Situation actuelle
 

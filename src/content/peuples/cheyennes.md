@@ -26,6 +26,11 @@ sources:
     titre: "The Cheyenne Nation : A Social and Demographic History"
     annee: 1987
     editeur: "Lincoln, University of Nebraska Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Cheyenne"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/chey1247"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -59,7 +64,7 @@ Tipis, travois, vêtements de peau ornés de piquants de porc-épic puis de perl
 
 ## Langue
 
-Le cheyenne est une langue algonquienne. TODO : source.
+Le cheyenne est une langue algonquienne. Classification de Glottolog 5.4 pour le Cheyenne (chey1247) : Algic > Algonquian-Blackfoot > Algonquian.
 
 ## Situation actuelle
 

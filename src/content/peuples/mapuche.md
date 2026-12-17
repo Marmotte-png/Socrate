@@ -25,6 +25,11 @@ sources:
     titre: "Shamans of the Foye Tree : Gender, Power, and Healing among Chilean Mapuche"
     annee: 2007
     editeur: "Austin, University of Texas Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Mapudungun"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/mapu1245"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -60,7 +65,7 @@ Maison traditionnelle (*ruka*), orfèvrerie en argent, textiles. TODO : source.
 
 ## Langue
 
-Le mapudungun est considéré comme un isolat ou le seul membre de la famille araucanienne. TODO : source.
+Le mapudungun est considéré comme un isolat ou le seul membre de la famille araucanienne. Classification de Glottolog 5.4 pour le Mapudungun (mapu1245) : Araucanian.
 
 ## Situation actuelle
 

@@ -25,6 +25,11 @@ sources:
     titre: "The Predicament of Chukotka’s Indigenous Movement : Post-Soviet Activism in the Russian Far North"
     annee: 2005
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Chukchi"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/chuk1273"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -60,7 +65,7 @@ Tente (*yaranga*) de peaux de renne, traîneaux, vêtements de fourrure ; sculpt
 
 ## Langue
 
-Le tchouktche appartient à la famille tchoukotko-kamtchatkienne. TODO : source.
+Le tchouktche appartient à la famille tchoukotko-kamtchatkienne. Classification de Glottolog 5.4 pour le Chukchi (chuk1273) : Chukotko-Kamchatkan > Chukotian > R-Koryakic.
 
 ## Situation actuelle
 

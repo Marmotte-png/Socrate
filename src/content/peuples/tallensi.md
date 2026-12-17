@@ -34,6 +34,11 @@ sources:
     annee: 2005
     editeur: "Bloomington, Indiana University Press"
     doi: "10.2979/4047.0"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Farefare"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/fare1241"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -70,7 +75,7 @@ Les fermes (*yir*) sont des enclos circulaires de cases en banco reliées par de
 
 ## Langue
 
-Le talni appartient au groupe oti-volta des langues gur (famille Niger-Congo), proche du frafra (gurenne) et du mampruli. TODO : source linguistique.
+Le talni appartient au groupe oti-volta des langues gur (famille Niger-Congo), proche du frafra (gurenne) et du mampruli. Classification de Glottolog 5.4 pour le Farefare (fare1241) : Atlantic-Congo > Volta-Congo > North Volta-Congo > Gur > Central Gur > Northern Central Gur > Bwamu-Oti-Volta > Oti-Volta > Nuclear Oti-Volta > Gurma-Yom-Oti-Volta Occidental > Oti-Volta Occidental > Nuclear Oti-Volta Occidental > Northwest Oti-Volta > Mossi-Farefare > Farefareic.
 
 ## Situation actuelle
 

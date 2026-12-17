@@ -24,6 +24,11 @@ sources:
     titre: "A History and Anthropological Study of the Ancient Kingdoms of the Sino-Tibetan Borderland : Naxi and Mosuo"
     annee: 2003
     editeur: "Lewiston, Edwin Mellen Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Narua"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/yong1270"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -58,7 +63,7 @@ Maisons en rondins organisées autour d’une cour, avec une pièce principale o
 
 ## Langue
 
-Le na (ou mosuo) est une langue sino-tibétaine, proche du naxi ; elle n’a pas d’écriture propre d’usage courant. La plupart des Na parlent aussi le chinois. TODO : source linguistique.
+Le na (ou mosuo) est une langue sino-tibétaine, proche du naxi ; elle n’a pas d’écriture propre d’usage courant. La plupart des Na parlent aussi le chinois. Classification de Glottolog 5.4 pour le Narua (yong1270) : Sino-Tibetan > Burmo-Qiangic > Na-Qiangic > Naic > Naish.
 
 ## Situation actuelle
 

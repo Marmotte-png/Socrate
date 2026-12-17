@@ -25,6 +25,11 @@ sources:
     titre: "The Last Wali of Swat : An Autobiography as Told to Fredrik Barth"
     annee: 1985
     editeur: "New York, Columbia University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Northern Pashto"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/nort2646"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -62,7 +67,7 @@ Maisons d’hommes (*hujra*) où le chef reçoit ses partisans ; maisons fortifi
 
 ## Langue
 
-Le pachto est une langue iranienne orientale. TODO : source.
+Le pachto est une langue iranienne orientale. Classification de Glottolog 5.4 pour le Northern Pashto (nort2646) : Indo-European > Classical Indo-European > Indo-Iranian > Iranian-Nuristani > Iranian > Pashto > Nuclear Pashto.
 
 ## Situation actuelle
 

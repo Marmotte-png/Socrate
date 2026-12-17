@@ -29,6 +29,11 @@ sources:
     titre: "Being and Becoming Kachin : Histories beyond the State in the Burma Borderworlds"
     annee: 2013
     editeur: "Oxford, Oxford University Press (British Academy)"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Southern Jinghpaw"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/kach1280"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -65,7 +70,7 @@ Maisons longues sur pilotis, tissages aux motifs propres à chaque groupe, épé
 
 ## Langue
 
-Le jinghpaw appartient à la famille sino-tibétaine (branche sal) ; les autres groupes kachin parlent des langues lolo-birmanes (lisu, lhaovo, lacid, zaiwa) ou nungiques (rawang). Le jinghpaw sert de langue commune. TODO : source linguistique.
+Le jinghpaw appartient à la famille sino-tibétaine (branche sal) ; les autres groupes kachin parlent des langues lolo-birmanes (lisu, lhaovo, lacid, zaiwa) ou nungiques (rawang). Le jinghpaw sert de langue commune. Classification de Glottolog 5.4 pour le Southern Jinghpaw (kach1280) : Sino-Tibetan > Brahmaputran > Jingpho-Luish > Jingpho.
 
 ## Situation actuelle
 

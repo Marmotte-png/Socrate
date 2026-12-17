@@ -26,6 +26,11 @@ sources:
     titre: "Haa Shuká, Our Ancestors : Tlingit Oral Narratives"
     annee: 1987
     editeur: "Seattle, University of Washington Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Tlingit"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/tlin1245"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -59,7 +64,7 @@ Couvertures chilkat tissées, mâts, maisons de planches, canots. TODO : source.
 
 ## Langue
 
-Le tlingit est une langue na-dené, apparentée de loin aux langues athapascanes. TODO : source.
+Le tlingit est une langue na-dené, apparentée de loin aux langues athapascanes. Classification de Glottolog 5.4 pour le Tlingit (tlin1245) : Athabaskan-Eyak-Tlingit.
 
 ## Situation actuelle
 

@@ -22,6 +22,11 @@ sources:
     titre: "The End of Nomadism? Society, State and the Environment in Inner Asia"
     annee: 1999
     editeur: "Durham, Duke University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Russia Buriat"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/russ1264"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -55,7 +60,7 @@ Yourte, costumes, chevaux. TODO : source.
 
 ## Langue
 
-Le bouriate est une langue mongole. TODO : source.
+Le bouriate est une langue mongole. Classification de Glottolog 5.4 pour le Russia Buriat (russ1264) : Mongolic-Khitan > Mongolic > Eastern Mongolic > Khalkha-Buriat > Buriat.
 
 ## Situation actuelle
 

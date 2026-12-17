@@ -18,6 +18,11 @@ sources:
     titre: "Basin-Plateau Aboriginal Sociopolitical Groups"
     annee: 1938
     editeur: "Washington, Smithsonian Institution (Bureau of American Ethnology)"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Shoshoni"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/shos1248"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -51,7 +56,7 @@ Huttes de branchages, vannerie, filets de chasse. TODO : source.
 
 ## Langue
 
-Le shoshone appartient à la branche numique de la famille uto-aztèque. TODO : source.
+Le shoshone appartient à la branche numique de la famille uto-aztèque. Classification de Glottolog 5.4 pour le Shoshoni (shos1248) : Uto-Aztecan > Northern Uto-Aztecan > Numic > Central Numic.
 
 ## Situation actuelle
 

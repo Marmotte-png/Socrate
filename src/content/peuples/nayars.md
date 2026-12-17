@@ -21,6 +21,11 @@ sources:
     titre: "The Nayars Today"
     annee: 1976
     editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Malayalam"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/mala1464"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +59,7 @@ Grandes maisons de *taravad* (*nalukettu*) organisées autour d’une cour ; art
 
 ## Langue
 
-Le malayalam est une langue dravidienne. TODO : source.
+Le malayalam est une langue dravidienne. Classification de Glottolog 5.4 pour le Malayalam (mala1464) : Dravidian > South Dravidian > South Dravidian I > Tamil-Kannada > Tamil-Kota > Tamil-Toda > Tamil-Irula > Tamil-Kodagu > Tamil-Malayalam > Malayalamoid.
 
 ## Situation actuelle
 

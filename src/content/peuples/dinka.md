@@ -36,6 +36,11 @@ sources:
     titre: "Africans of Two Worlds: The Dinka in Afro-Arab Sudan"
     annee: 1978
     editeur: "New Haven, Yale University Press"
+  - auteur: "Hammarström, Harald, Forkel, Robert, Haspelmath, Martin et Bank, Sebastian"
+    titre: "Glottolog 5.4 : Dinka"
+    annee: 2026
+    editeur: "Leipzig, Max Planck Institute for Evolutionary Anthropology"
+    url: "https://glottolog.org/resource/languoid/id/dink1262"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -74,7 +79,7 @@ Les chants, en particulier les chants composés par un homme pour son bœuf de p
 
 ## Langue
 
-Le dinka (*thuɔŋjäŋ*) est une langue nilotique occidentale, apparentée au nuer, avec plusieurs grands ensembles dialectaux (padang, rek, agar, bor…). TODO : source linguistique.
+Le dinka (*thuɔŋjäŋ*) est une langue nilotique occidentale, apparentée au nuer, avec plusieurs grands ensembles dialectaux (padang, rek, agar, bor…). Classification de Glottolog 5.4 pour le Dinka (dink1262) : Nilotic > Western Nilotic > Dinka-Nuer.
 
 ## Situation actuelle
 
