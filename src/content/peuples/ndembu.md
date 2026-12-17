@@ -21,45 +21,59 @@ sources:
     titre: "The Forest of Symbols: Aspects of Ndembu Ritual"
     annee: 1967
     editeur: "Ithaca, Cornell University Press"
-derniere_revision: 2026-12-16
+  - auteur: "Turner, Victor W."
+    titre: "The Drums of Affliction: A Study of Religious Processes among the Ndembu of Zambia"
+    annee: 1968
+    editeur: "Oxford, Clarendon Press (pour l’International African Institute)"
+  - auteur: "Turner, Victor W."
+    titre: "The Ritual Process: Structure and Anti-Structure"
+    annee: 1969
+    editeur: "Chicago, Aldine"
+  - auteur: "Turner, Edith"
+    titre: "Experiencing Ritual: A New Interpretation of African Healing"
+    annee: 1992
+    editeur: "Philadelphie, University of Pennsylvania Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Ndembu, de langue lunda, vivent dans le nord-ouest de la Zambie. Victor Turner, qui y a enquêté dans les années 1950, en a tiré des travaux majeurs sur le rituel et le symbolisme.
+Les Ndembu, de langue lunda, vivent dans le nord-ouest de la Zambie (district de Mwinilunga), près des frontières de l’Angola et de la République démocratique du Congo. Ils sont connus en anthropologie par les travaux de Victor Turner, qui y enquête avec Edith Turner entre 1950 et 1954 pour le Rhodes-Livingstone Institute. Ses analyses du rituel ndembu sont devenues des classiques bien au-delà de l’anthropologie africaniste.
 
 ## Histoire
 
-TODO
+Selon leurs traditions, les Ndembu sont issus de groupes lunda venus du royaume du Mwant Yav (Mwantiyanvwa), dans l’actuel Katanga, aux XVIIᵉ-XVIIIᵉ siècles. La région est intégrée à la Rhodésie du Nord britannique au début du XXᵉ siècle, puis à la Zambie indépendante en 1964. À l’époque de Turner, de nombreux hommes partent travailler dans les mines de la Copperbelt. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
-Turner (1957) décrit des villages dont la composition repose sur la filiation matrilinéaire, alors que les femmes vont habiter chez leur mari : cette tension explique, selon lui, la fréquence des scissions de villages.
+Turner (1957) décrit des villages formés autour d’un chef de village et d’un noyau de parents matrilinéaires. Comme les femmes vont habiter chez leur mari, mais que leurs enfants appartiennent au lignage de leur mère, les hommes cherchent à faire revenir leurs sœurs et les enfants de celles-ci : cette contradiction structurelle explique, selon Turner, la fréquence des conflits et des scissions de villages. Pour les analyser, il développe la notion de « drame social », suite d’étapes (rupture, crise, réparation, réintégration ou scission).
 
 ## Parenté
 
-TODO
+Filiation matrilinéaire, résidence virilocale, mariages souvent instables ; les enfants restent liés au village de leur oncle maternel. Les chefs de village sont choisis parmi les hommes du noyau matrilinéaire (Turner, 1957).
 
 ## Économie
 
-TODO
+Agriculture itinérante, avec le manioc comme base de l’alimentation, ainsi que le millet et le maïs. La chasse a une grande valeur symbolique et sociale, entourée de rites et d’associations de chasseurs. TODO : données récentes.
 
 ## Croyances et rites
 
-Dans *The Forest of Symbols* (1967), Turner analyse les rites ndembu (initiation, rites de guérison) et développe la notion de « liminarité », reprise de la phase de marge des rites de passage d’Arnold van Gennep.
+Turner distingue les rites du cycle de vie et les « rites d’affliction », organisés lorsqu’une personne souffre d’un malheur attribué à un ancêtre mécontent (*The Drums of Affliction*, 1968). Parmi les rites étudiés : la circoncision collective des garçons (*Mukanda*), l’initiation des filles (*Nkang’a*), centrée sur l’arbre à lait (*mudyi*), symbole de la matrilinéarité et de l’allaitement, et le rite d’*Ihamba*, qui extrait du corps du malade la dent d’un ancêtre chasseur.
+
+Dans *The Forest of Symbols* (1967), Turner montre qu’un même symbole condense plusieurs sens, à la fois physiologiques et sociaux. Dans *The Ritual Process* (1969), il développe les notions de « liminalité » (l’état intermédiaire des initiés) et de « communitas » (le lien égalitaire qui se forme entre eux). Edith Turner (1992) revient sur le rite d’*Ihamba* auquel elle a participé en 1985 et défend une approche qui prend au sérieux l’expérience vécue du rituel.
 
 ## Culture matérielle
 
-TODO
+Masques et costumes des initiations (*makishi*), objets rituels végétaux. TODO : sources.
 
 ## Langue
 
-TODO
+Le lunda (ndembu) est une langue bantoue (famille Niger-Congo), étroitement apparentée aux autres parlers lunda. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+TODO : sources récentes.
 
 ## Bibliographie
 
