@@ -20,45 +20,49 @@ sources:
     titre: "Une société sans père ni mari. Les Na de Chine"
     annee: 1997
     editeur: "Paris, Presses universitaires de France"
-derniere_revision: 2026-12-16
+  - auteur: "Mathieu, Christine"
+    titre: "A History and Anthropological Study of the Ancient Kingdoms of the Sino-Tibetan Borderland : Naxi and Mosuo"
+    annee: 2003
+    editeur: "Lewiston, Edwin Mellen Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Na vivent autour du lac Lugu, à la limite du Yunnan et du Sichuan, dans le sud-ouest de la Chine.
+Les Na (appelés Mosuo en Chine) vivent autour du lac Lugu, à la frontière du Yunnan et du Sichuan, dans le sud-ouest de la Chine. Officiellement, l’État chinois les classe parmi les Naxi (Yunnan) ou les Mongols (Sichuan), ce qu’une partie d’entre eux conteste. Ils sont devenus célèbres en anthropologie comme exemple d’une société sans mariage ni rôle social reconnu du père.
 
 ## Histoire
 
-TODO
+La région a longtemps été gouvernée par des chefs locaux héréditaires (*tusi*) reconnus par l’empire chinois, eux-mêmes d’origine na, dont le pouvoir s’est maintenu jusqu’au milieu du XXe siècle. Christine Mathieu (2003) retrace l’histoire de ces royaumes des confins sino-tibétains. Après 1949, les autorités communistes ont fait pression, en particulier dans les années 1970, pour imposer le mariage monogame, considéré comme plus « avancé » ; la plupart des couples sont revenus aux pratiques anciennes ensuite. Depuis les années 1990, le lac Lugu est devenu une destination touristique majeure, vendue comme le « royaume des femmes ». TODO : sources sur la période maoïste.
 
 ## Organisation sociale
 
-TODO
+La maison (*yidu*) regroupe des frères et sœurs, les enfants des sœurs et les enfants de leurs filles. Une femme, souvent la plus âgée ou la plus compétente, dirige la maisonnée, et un homme (souvent un frère) gère les relations extérieures. Les hommes vivent toute leur vie dans la maison de leur mère et élèvent les enfants de leurs sœurs. Cai Hua (1997) insiste sur le fait que cette organisation n’est pas un « matriarcat » au sens d’un pouvoir politique des femmes.
 
 ## Parenté
 
-Cai Hua (1997) décrit une société matrilinéaire où les maisonnées réunissent frères et sœurs et les enfants des sœurs, et où les relations sexuelles prennent la forme de « visites » nocturnes sans mariage, le géniteur n’ayant pas de rôle de père social. Ce cas a été présenté comme un défi aux définitions universelles du mariage, ce qui a été discuté. TODO : sources critiques et données récentes (tourisme notamment).
+La filiation est exclusivement matrilinéaire. La pratique centrale est la « visite » nocturne (*sese*) : un homme rend visite la nuit à une femme d’une autre maison et repart le matin. Ces relations, librement consenties et non exclusives, peuvent durer une nuit ou des années, sans obligation économique. Le géniteur n’a pas de rôle social reconnu envers ses enfants. Cai Hua (1997) présente les Na comme un cas qui met à l’épreuve les définitions universelles du mariage ; Shih Chuan-kang a proposé une autre analyse, qui insiste sur la coexistence de plusieurs formes d’union. TODO : référence vérifiée pour Shih.
 
 ## Économie
 
-TODO
+Agriculture (maïs, orge, avoine, pommes de terre), élevage (porcs, yaks, chevaux), pêche sur le lac. Le tourisme est devenu une ressource majeure autour du lac Lugu, avec des effets ambigus : revenus nouveaux, mais commercialisation de l’image d’une sexualité « libre ». TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Coexistence du bouddhisme tibétain (école gelugpa surtout), d’une religion locale avec des spécialistes rituels appelés *daba*, et de cultes de la montagne (la déesse de la montagne Gemu, qui domine le lac) et du lac. Un rite de passage marque, vers 13 ans, l’entrée dans l’âge adulte : les filles reçoivent la jupe, les garçons le pantalon. TODO : source.
 
 ## Culture matérielle
 
-TODO
+Maisons en rondins organisées autour d’une cour, avec une pièce principale où se trouve le foyer, centre de la vie de la maisonnée ; les femmes en âge d’avoir des relations disposent de chambres individuelles où elles reçoivent leurs visiteurs. Pirogues sur le lac. TODO : source.
 
 ## Langue
 
-TODO
+Le na (ou mosuo) est une langue sino-tibétaine, proche du naxi ; elle n’a pas d’écriture propre d’usage courant. La plupart des Na parlent aussi le chinois. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+Le tourisme et l’intégration à l’économie chinoise transforment les pratiques : scolarisation, migration des jeunes vers les villes, augmentation des unions durables et des mariages. TODO : sources récentes.
 
 ## Bibliographie
 
