@@ -17,6 +17,10 @@ sources:
     titre: "Matrilineal Kinship"
     annee: 1961
     editeur: "Berkeley, University of California Press"
+  - auteur: "Fuller, C. J."
+    titre: "The Nayars Today"
+    annee: 1976
+    editeur: "Cambridge, Cambridge University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -54,7 +58,7 @@ Le malayalam est une langue dravidienne. TODO : source.
 
 ## Situation actuelle
 
-La maisonnée matrilinéaire a disparu au profit de la famille nucléaire. TODO : source.
+La maisonnée matrilinéaire a disparu au profit de la famille nucléaire, et les Nayars exercent toutes sortes de professions. Christopher Fuller (1976) a étudié ces transformations au Kerala et discuté les interprétations de Gough ; il montre que les Nayars eux-mêmes, au XXe siècle, ont souvent rejeté leurs anciennes pratiques sous l’influence des valeurs brahmaniques et britanniques.
 
 ## Bibliographie
 
