@@ -34,7 +34,7 @@ Soumis au tribut russe au XVIIe siècle. Au XXe siècle, le pouvoir soviétique 
 
 ## Organisation sociale
 
-Petits groupes nomades de quelques familles, clans patrilinéaires. TODO : source.
+Les Évenks vivaient en petits groupes nomades de quelques familles, membres de clans patrilinéaires dispersés sur de grandes distances. Le chamane du clan avait un rôle central. La période soviétique a créé des villages, des brigades d’élevage et des internats ; Anderson (2000) montre que les éleveurs du Taïmyr ont construit leur identité à la fois dans les catégories ethniques soviétiques et dans leur relation à la terre et aux rennes (« savoir vivre bien » sur la terre).
 
 ## Parenté
 
@@ -42,7 +42,7 @@ Clans patrilinéaires exogames. TODO : source.
 
 ## Économie
 
-Chasse (élan, renne sauvage, animaux à fourrure), élevage de rennes de taille réduite servant de monture et d’animal de bât, pêche. TODO : source.
+Chasse (élan, renne sauvage, animaux à fourrure, en particulier la zibeline pour le tribut puis le commerce), élevage de rennes de taille réduite servant de monture et d’animal de bât plutôt qu’à la viande, pêche. Les troupeaux ont fortement diminué après la fin des sovkhozes dans les années 1990. TODO : sources récentes.
 
 ## Croyances et rites
 
