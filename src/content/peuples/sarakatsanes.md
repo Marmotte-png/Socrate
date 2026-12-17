@@ -17,45 +17,45 @@ sources:
     titre: "Honour, Family and Patronage: A Study of Institutions and Moral Values in a Greek Mountain Community"
     annee: 1964
     editeur: "Oxford, Clarendon Press"
-derniere_revision: 2026-12-16
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Sarakatsanes sont des bergers transhumants de langue grecque, présents en Grèce continentale et en Bulgarie. Leur origine fait débat. TODO : sources sur la question.
+Les Sarakatsanes sont des bergers transhumants de Grèce, de langue grecque, présents aussi en Bulgarie. John K. Campbell les a étudiés dans la région du Zagori (Épire) en 1954-1955 ; son livre est un classique de l’anthropologie de la Méditerranée.
 
 ## Histoire
 
-TODO
+L’origine des Sarakatsanes est discutée : certains auteurs y voient une population grecque ancienne, d’autres un groupe formé plus tardivement ; aucune thèse ne fait consensus. TODO : sources. Sous l’Empire ottoman, ils pratiquent une transhumance à longue distance entre les montagnes du Pinde ou des Balkans et les plaines côtières. Les frontières nées des guerres balkaniques (1912-1913) séparent les groupes de Grèce et de Bulgarie. Au XXe siècle, la fermeture des frontières, les réformes agraires et l’urbanisation conduisent à la sédentarisation ; en Bulgarie communiste, ils sont sédentarisés de force et leurs troupeaux collectivisés. TODO : sources.
 
 ## Organisation sociale
 
-J. K. Campbell (1964), à partir d’un terrain dans le Zagori (Épire) au milieu des années 1950, montre comment la famille, la rivalité entre familles et les valeurs d’honneur et de honte organisent la vie de ces bergers, ainsi que leurs relations de patronage avec les villageois et l’administration.
+L’unité de base est la famille, et un groupe de familles apparentées s’associe sous la direction d’un chef (*tselingas*) pour la transhumance. Campbell (1964) montre que chaque famille est en concurrence avec les autres pour l’honneur (*timi*), lié à la virilité des hommes et à la pudeur (*dropi*) des femmes. Les relations avec les villageois et l’administration passent par le patronage.
 
 ## Parenté
 
-TODO
+Parenté bilatérale, avec une forte solidarité entre frères ; les liens de parenté s’étendent aux cousins germains et issus de germains, au-delà desquels on se méfie. La mariée rejoint la famille du mari. TODO : source complémentaire.
 
 ## Économie
 
-TODO
+Élevage de moutons et de chèvres, transhumance entre pâturages d’été en montagne et d’hiver en plaine, vente de lait, de fromage et de laine. Aujourd’hui, la plupart des Sarakatsanes sont sédentaires. TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Christianisme orthodoxe ; Campbell (1964) souligne le lien entre les valeurs d’honneur et la morale religieuse. TODO : source.
 
 ## Culture matérielle
 
-TODO
+Huttes coniques ou à deux pentes en branchages et chaume, costumes richement brodés. TODO : source.
 
 ## Langue
 
-TODO
+Ils parlent un dialecte grec du Nord. Ce point les distingue des Aroumains, eux aussi bergers transhumants. TODO : source.
 
 ## Situation actuelle
 
-TODO : sédentarisation largement achevée.
+Associations culturelles en Grèce et en Bulgarie, rassemblements annuels. TODO : sources récentes.
 
 ## Bibliographie
 
