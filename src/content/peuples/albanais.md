@@ -20,45 +20,49 @@ sources:
     titre: "The Unwritten Law in Albania"
     annee: 1954
     editeur: "Cambridge, Cambridge University Press"
-derniere_revision: 2026-12-16
+  - auteur: "Durham, M. Edith"
+    titre: "High Albania"
+    annee: 1909
+    editeur: "Londres, Edward Arnold"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Albanais vivent en Albanie, au Kosovo et dans les pays voisins, avec des communautés anciennes en Italie (Arbërèches) et en Grèce (Arvanites), et une large diaspora.
+Les Albanais vivent en Albanie, au Kosovo, en Macédoine du Nord, au Monténégro, et forment une importante diaspora (Italie, Grèce, Suisse, Allemagne, États-Unis). On distingue deux grands groupes dialectaux : les Guègues au nord et les Tosques au sud. Cette fiche s’intéresse surtout aux montagnards du nord, connus pour le droit coutumier du Kanun.
 
 ## Histoire
 
-TODO
+L’origine des Albanais est discutée (Illyriens, Thraces ou autre) ; leur nom (*Arbanon*) apparaît dans les sources byzantines au XIe siècle. Skanderbeg (Gjergj Kastrioti) résiste aux Ottomans de 1443 à sa mort (1468) ; il est devenu le héros national. Sous la domination ottomane, une majorité se convertit à l’islam. L’Albanie proclame son indépendance en 1912 ; les frontières fixées en 1913 laissent une grande partie des Albanais hors du nouvel État, notamment au Kosovo. Après l’occupation italienne (1939), le régime communiste d’Enver Hoxha (1944-1985) isole le pays et interdit toute religion en 1967. Au Kosovo, la répression serbe des années 1990 mène à la guerre de 1998-1999 ; le Kosovo proclame son indépendance en 2008. Malcolm (1998) en a retracé l’histoire. TODO : référence vérifiée pour Malcolm.
 
 ## Organisation sociale
 
-Margaret Hasluck (1954) décrit le droit coutumier des montagnes du nord, le *Kanun*, dans la première moitié du XXᵉ siècle : organisation en clans patrilinéaires, hospitalité, parole donnée (*besa*), et règles de la vengeance de sang. Ce tableau concerne les hautes terres du nord et ne doit pas être étendu à toute l’Albanie. TODO : préciser.
+Dans les montagnes du nord, la société était organisée en tribus territoriales (*fis*), composées de clans patrilinéaires, et régie par le Kanun, droit coutumier attribué à Lekë Dukagjini (XVe siècle), transmis oralement et compilé au début du XXe siècle par le père Shtjefën Gjeçovi. Le Kanun règle l’hospitalité, la parole donnée (*besa*), le mariage et la vengeance de sang (*gjakmarrja*). Margaret Hasluck (1954) et Edith Durham (1909) en ont donné des descriptions de première main. Les « vierges jurées », femmes qui faisaient vœu de célibat et vivaient comme des hommes, étaient reconnues dans ce cadre.
 
 ## Parenté
 
-TODO
+Patrilinéarité stricte, exogamie de clan, grande maisonnée (plusieurs frères mariés sous l’autorité d’un chef de maison). Le mariage était arrangé entre familles. TODO : source complémentaire.
 
 ## Économie
 
-TODO
+Élevage et agriculture de montagne, puis collectivisation sous le régime communiste. Depuis 1991, émigration massive, et les envois d’argent de la diaspora sont devenus essentiels. TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Majorité musulmane (sunnites et bektachis), avec des minorités catholique (au nord) et orthodoxe (au sud). La coexistence religieuse est un élément de l’identité nationale, résumée par la formule « la religion des Albanais est l’albanité ». TODO : source.
 
 ## Culture matérielle
 
-TODO
+Tours fortifiées (*kulla*) servant de refuge lors des vendettas, costumes, chant iso-polyphonique du sud (inscrit au patrimoine de l’UNESCO en 2005). TODO : source.
 
 ## Langue
 
-L’albanais forme une branche à part de la famille indo-européenne. TODO : source.
+L’albanais forme une branche isolée de la famille indo-européenne. Une norme commune fondée surtout sur le tosque a été adoptée en 1972. TODO : source.
 
 ## Situation actuelle
 
-TODO
+La vendetta a resurgi après la chute du communisme dans certaines régions du nord, obligeant des familles à s’enfermer chez elles ; son ampleur réelle est débattue. TODO : sources récentes.
 
 ## Bibliographie
 
