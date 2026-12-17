@@ -20,45 +20,53 @@ sources:
     titre: "The Forest People"
     annee: 1961
     editeur: "New York, Simon & Schuster"
-derniere_revision: 2026-12-16
+  - auteur: "Turnbull, Colin M."
+    titre: "Wayward Servants: The Two Worlds of the African Pygmies"
+    annee: 1965
+    editeur: "Garden City, Natural History Press"
+  - auteur: "Grinker, Roy Richard"
+    titre: "Houses in the Rainforest: Ethnicity and Inequality among Farmers and Foragers in Central Africa"
+    annee: 1994
+    editeur: "Berkeley, University of California Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Mbuti vivent dans la forêt de l’Ituri, au nord-est de la République démocratique du Congo. *The Forest People* de Colin Turnbull (1961) a fait connaître leur vie au grand public.
+Les Mbuti vivent dans la forêt de l’Ituri, au nord-est de la République démocratique du Congo. Le terme désigne, au sens large, plusieurs groupes de chasseurs-cueilleurs de la forêt (Mbuti au sens strict, Efe, Sua…), chacun associé à un peuple d’agriculteurs voisin dont il parle la langue. Ils ont été rendus célèbres par Colin Turnbull (1961), dont le récit, très lu, a contribué à une image idéalisée des « peuples de la forêt ».
 
 ## Histoire
 
-TODO
+Les chasseurs-cueilleurs de l’Ituri entretiennent depuis longtemps des relations avec les agriculteurs bantouphones et soudaniques centraux venus s’installer dans la forêt. Sous la colonisation belge puis après l’indépendance, des politiques de sédentarisation et le développement de plantations et de mines réduisent leur accès à la forêt. La réserve de faune à okapis (1992), inscrite au patrimoine mondial en 1996, couvre une partie de leur territoire. Pendant la deuxième guerre du Congo (1998-2003), des Mbuti ont été victimes de graves exactions commises par des groupes armés. TODO : sources (rapports de l’ONU sur l’Ituri, 2003).
 
 ## Organisation sociale
 
-TODO
+Turnbull (1961, 1965) décrit des bandes mobiles sans chefs, où les décisions et les conflits se règlent par la discussion, la moquerie et la séparation des groupes. Il insiste sur la double vie des Mbuti : dépendants et apparemment soumis dans les villages, autonomes en forêt (*Wayward Servants*, 1965). Roy Richard Grinker (1994), qui a travaillé chez les Lese, agriculteurs voisins des Efe, montre que ces deux groupes forment une seule société, organisée par des « maisons » qui unissent des familles lese et efe dans des relations héréditaires, inégales mais réciproques.
 
 ## Parenté
 
-TODO
+Mariage souvent par échange de sœurs entre groupes ; parenté largement pensée à travers la résidence commune dans la bande. Des mariages entre femmes mbuti et hommes des villages existent, mais rarement l’inverse (Grinker, 1994). TODO : préciser.
 
 ## Économie
 
-Turnbull décrit la chasse au filet et les relations d’échange avec les villages agriculteurs voisins. Son récit, très lu, est aussi critiqué pour son romantisme. TODO : sources critiques et travaux plus récents.
+Chasse au filet collective (Mbuti au sens strict), chasse à l’arc (Efe), cueillette (miel, ignames sauvages, champignons) ; échange de viande et de produits forestiers contre des produits agricoles, du fer et des biens manufacturés. Une partie importante des calories provient des produits agricoles des villages, ce qui a nourri le débat sur la possibilité de vivre en forêt tropicale de la seule chasse-cueillette. TODO : source sur ce débat.
 
 ## Croyances et rites
 
-TODO
+Turnbull (1961) décrit le *molimo*, rite où une trompe est jouée la nuit pour « réveiller » la forêt, conçue comme parent bienveillant, en période de malheur ou de deuil. Les Mbuti participent aussi aux rites des villageois (initiation des garçons notamment), ce que Turnbull interprète comme une participation de façade (1965). TODO : sources plus récentes.
 
 ## Culture matérielle
 
-TODO
+Huttes en dôme recouvertes de feuilles, filets de chasse en fibres, écorces battues décorées (tissus d’écorce peints), très recherchées par les collectionneurs. TODO : source.
 
 ## Langue
 
-Les Mbuti parlent les langues de leurs voisins agriculteurs ; la question d’une langue ancienne propre est débattue. TODO : source.
+Chaque groupe parle la langue des agriculteurs auxquels il est associé (langues bantoues comme le bila, ou soudaniques centrales comme le lese) ; l’existence d’une langue propre plus ancienne est une hypothèse débattue. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+TODO : déforestation, conflits armés, droits fonciers ; sources récentes.
 
 ## Bibliographie
 

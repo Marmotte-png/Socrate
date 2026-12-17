@@ -21,52 +21,68 @@ sources:
     titre: "Women of Value, Men of Renown: New Perspectives in Trobriand Exchange"
     annee: 1976
     editeur: "Austin, University of Texas Press"
-derniere_revision: 2026-12-15
+  - auteur: "Malinowski, Bronisław"
+    titre: "The Sexual Life of Savages in North-Western Melanesia"
+    annee: 1929
+    editeur: "Londres, George Routledge & Sons"
+    note: "Le titre reflète le vocabulaire de l’époque."
+  - auteur: "Malinowski, Bronisław"
+    titre: "Coral Gardens and Their Magic"
+    annee: 1935
+    editeur: "Londres, George Allen & Unwin"
+  - auteur: "Weiner, Annette B."
+    titre: "The Trobrianders of Papua New Guinea"
+    annee: 1988
+    editeur: "New York, Holt, Rinehart and Winston"
+  - auteur: "Leach, Jerry W. et Leach, Edmund (dir.)"
+    titre: "The Kula: New Perspectives on Massim Exchange"
+    annee: 1983
+    editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Senft, Gunter"
+    titre: "Classificatory Particles in Kilivila"
+    annee: 1996
+    editeur: "New York, Oxford University Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les habitants des îles Trobriand, au large de la pointe orientale de la Nouvelle-Guinée, sont
-célèbres en anthropologie depuis les enquêtes de Bronisław Malinowski, menées pendant la
-Première Guerre mondiale.
+Les îles Trobriand (Kiriwina, la plus grande, ainsi que Kaileuna, Vakuta, Kitava et des îlots) se trouvent au large de la pointe orientale de la Nouvelle-Guinée, dans la province de Milne Bay (Papouasie-Nouvelle-Guinée). Leurs habitants, de langue kilivila, sont parmi les peuples les plus cités de l’anthropologie, depuis les enquêtes de Bronisław Malinowski (1915-1918), qui ont fondé la méthode de l’observation participante.
 
 ## Histoire
 
-TODO
+Les îles sont intégrées à la Nouvelle-Guinée britannique à la fin du XIXᵉ siècle, puis au territoire australien de Papouasie (1906). Une mission méthodiste s’y installe dans les années 1890 ; elle introduit notamment le cricket, que les Trobriandais transforment en un jeu cérémoniel et compétitif entre villages, avec danses et chants. Malinowski y séjourne longuement pendant la Première Guerre mondiale. Pendant la Seconde Guerre mondiale, les forces alliées construisent des pistes d’aviation sur Kiriwina (1943). L’archipel fait partie de la Papouasie-Nouvelle-Guinée indépendante depuis 1975. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
-La société trobriandaise est matrilinéaire : l’appartenance au clan et au sous-clan se
-transmet par les femmes. TODO : préciser (chefferies, rangs).
+La société est divisée en quatre clans matrilinéaires, eux-mêmes composés de sous-clans (*dala*) hiérarchisés ; les chefs sont issus des sous-clans de rang le plus élevé, le plus prestigieux étant celui des Tabalu, à Omarakana (Malinowski, 1922 et 1935). Le pouvoir des chefs repose en grande partie sur les ignames qu’ils reçoivent des parents de leurs nombreuses épouses et qu’ils redistribuent.
 
 ## Parenté
 
-Annette Weiner (1976) a montré, en revisitant les terrains de Malinowski, le rôle central des
-femmes et des échanges de richesses féminines (notamment lors des cérémonies funéraires),
-largement ignoré par les premières descriptions.
+L’appartenance au clan se transmet par la mère, et l’homme a des obligations fortes envers ses sœurs : chaque année, il cultive pour le mari de sa sœur des ignames destinées à la maisonnée de celle-ci. Malinowski (1929) rapporte que les Trobriandais ne reconnaissaient pas au père de rôle dans la conception, attribuée à un esprit (*baloma*) entrant dans la femme ; cette affirmation a suscité un long débat sur l’« ignorance de la paternité ».
+
+Annette Weiner (1976, 1988) a montré que Malinowski avait négligé les richesses féminines (paquets de feuilles de bananier, jupes en fibres) échangées lors des grandes distributions funéraires (*sagali*), par lesquelles les femmes reconstituent l’identité du lignage du défunt : un pan entier de l’organisation sociale, contrôlé par les femmes, était resté invisible.
 
 ## Économie
 
-L’horticulture, en particulier de l’igname, structure le calendrier et les échanges.
-Malinowski (1922) décrit la *kula*, circuit d’échanges cérémoniels de colliers et de
-brassards entre îles de la région, qui a nourri des débats durables sur le don.
+L’horticulture de l’igname structure l’année, le prestige et les rapports entre familles : les plus belles ignames sont exposées dans des greniers décorés (Malinowski, 1935). La *kula* relie les Trobriand à d’autres îles du Massim : des colliers de coquillage rouges (*soulava*) circulent dans le sens des aiguilles d’une montre, des brassards de coquillage blanc (*mwali*) en sens inverse, entre partenaires liés à vie (Malinowski, 1922). Les études réunies par Jerry et Edmund Leach (1983) ont renouvelé l’analyse de ce circuit à l’échelle régionale.
 
 ## Croyances et rites
 
-TODO
+La magie (*megwa*) accompagne les jardins, la construction des pirogues, la navigation, l’amour et la kula ; Malinowski (1935) publie un vaste corpus de formules. Les esprits des morts partent vers l’île de Tuma et reviennent lors de la fête des récoltes (*milamala*). TODO : préciser la place du christianisme.
 
 ## Culture matérielle
 
-TODO
+Pirogues de haute mer décorées pour la kula, planches de proue sculptées et peintes, greniers à ignames ornés. La sculpture sur bois s’est développée au XXᵉ siècle en direction du marché touristique. TODO : source.
 
 ## Langue
 
-Le kilivila appartient à la famille austronésienne. TODO : préciser la sous-classification.
+Le kilivila est une langue austronésienne (océanienne, groupe de la pointe papoue). Il possède un système de classificateurs nominaux particulièrement riche, étudié par Gunter Senft (1996).
 
 ## Situation actuelle
 
-TODO
+TODO : démographie, tourisme, effets des changements environnementaux ; sources récentes à ajouter.
 
 ## Bibliographie
 

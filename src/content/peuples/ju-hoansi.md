@@ -27,45 +27,63 @@ sources:
     titre: "The !Kung of Nyae Nyae"
     annee: 1976
     editeur: "Cambridge (Mass.), Harvard University Press"
-derniere_revision: 2026-12-16
+  - auteur: "Lee, Richard B."
+    titre: "The Dobe Ju/’hoansi"
+    annee: 1993
+    editeur: "Fort Worth, Harcourt Brace College Publishers (2ᵉ édition)"
+  - auteur: "Wilmsen, Edwin N."
+    titre: "Land Filled with Flies: A Political Economy of the Kalahari"
+    annee: 1989
+    editeur: "Chicago, University of Chicago Press"
+  - auteur: "Shostak, Marjorie"
+    titre: "Nisa: The Life and Words of a !Kung Woman"
+    annee: 1981
+    editeur: "Cambridge (Mass.), Harvard University Press"
+  - auteur: "Biesele, Megan"
+    titre: "Women Like Meat: The Folklore and Foraging Ideology of the Kalahari Ju/’hoan"
+    annee: 1993
+    editeur: "Johannesburg, Witwatersrand University Press ; Bloomington, Indiana University Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Ju/’hoansi vivent dans le nord-est de la Namibie et le nord-ouest du Botswana, en bordure du Kalahari. Ils ont été très étudiés à partir des années 1950 (famille Marshall, puis Richard Lee et le Harvard Kalahari Research Group).
+Les Ju/’hoansi (« personnes véritables ») vivent dans le nord-est de la Namibie (région de Nyae Nyae, autour de Tsumkwe) et dans le nord-ouest du Botswana (région de Dobe). Ils font partie des peuples d’Afrique australe autrefois réunis sous l’étiquette coloniale de « Bushmen » et aujourd’hui souvent désignés comme San. Ils sont l’un des peuples les plus étudiés au monde : expéditions de la famille Marshall dans les années 1950 (Lorna Marshall, 1976), puis Harvard Kalahari Research Group à partir de 1963 (Richard Lee).
 
 ## Histoire
 
-TODO
+Les Ju/’hoansi ont longtemps été présentés comme des chasseurs-cueilleurs isolés, vestiges d’un mode de vie préhistorique. Edwin Wilmsen (1989) a soutenu au contraire qu’ils étaient intégrés depuis des siècles à des réseaux d’échanges avec les éleveurs bantouphones et au commerce régional, et que leur pauvreté résultait de cette histoire ; ce « débat du Kalahari » l’a opposé notamment à Richard Lee.
+
+En Namibie, sous administration sud-africaine, les Ju/’hoansi de Nyae Nyae sont regroupés à Tsumkwe à partir des années 1960 et perdent la majeure partie de leur territoire ; dans les années 1970-1980, l’armée sud-africaine recrute des San pendant la guerre de Namibie. Après l’indépendance (1990), la conservancy de Nyae Nyae (1998) leur donne des droits de gestion sur une partie de leurs terres. TODO : sources dédiées pour cette période.
 
 ## Organisation sociale
 
-TODO
+Les Ju/’hoansi vivaient en camps de quelques dizaines de personnes, dont la composition changeait selon les saisons et les relations. Chaque groupe est associé à un territoire (*n!ore*) et à ses points d’eau, dont l’accès se négocie entre parents. La société est égalitaire : les chasseurs qui réussissent sont moqués s’ils se vantent, et la viande est partagée selon des règles précises (Lee, 1979 et 1993).
 
 ## Parenté
 
-TODO
+Parenté bilatérale ; le partage d’un même prénom crée une relation proche de la parenté. Le jeune mari vit souvent quelques années chez ses beaux-parents (service de la fiancée). Marjorie Shostak (1981) a publié le récit de vie de Nisa, une femme ju/’hoan, qui décrit de l’intérieur l’enfance, le mariage, la sexualité et la vieillesse.
 
 ## Économie
 
-Dès les années 1960, Richard Lee a quantifié le temps de travail et l’alimentation d’un groupe de chasseurs-cueilleurs ; Marshall Sahlins s’est appuyé sur ces premières données pour formuler l’idée d’une « société d’abondance originelle » (années 1960-1970). Lee en donne une présentation développée dans sa monographie de 1979. Cette lecture a été contestée dans le « débat du Kalahari » (révisionnistes soulignant l’histoire des contacts avec les éleveurs et le marché). TODO : référencer précisément les positions révisionnistes.
+Lee (1979) a mesuré que la cueillette (notamment des noix de mongongo) fournissait la majorité des calories, et que le temps consacré à la subsistance était relativement faible ; ces données ont nourri l’idée d’une « société d’abondance » formulée par Marshall Sahlins. Les échanges de dons à long terme entre partenaires dispersés constituent une assurance contre la pénurie. Aujourd’hui, l’économie combine aides publiques, petit élevage, artisanat, tourisme et chasse réglementée.
 
 ## Croyances et rites
 
-TODO
+La danse de guérison, au cours de laquelle des guérisseurs entrent en transe et soignent la communauté, est centrale. Megan Biesele (1993) analyse les contes et leur rapport à la vie des femmes et des hommes. TODO : source dédiée sur la danse de guérison.
 
 ## Culture matérielle
 
-TODO
+Arcs et flèches empoisonnées, bâtons à fouir, porte-bébé et sacs en peau, parures de perles en coquille d’œuf d’autruche. TODO : source.
 
 ## Langue
 
-TODO
+Le ju/’hoan appartient à la famille kx’a (anciennement classée dans un ensemble « khoisan ») et compte de nombreuses consonnes à clic. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO : sédentarisation, droits fonciers (conservancy de Nyae Nyae), à documenter.
+TODO : droits fonciers, scolarisation en langue maternelle, sources récentes.
 
 ## Bibliographie
 
