@@ -21,6 +21,10 @@ sources:
     titre: "Generosity and Jealousy : The Swat Pukhtun of Northern Pakistan"
     annee: 1982
     editeur: "New York, Columbia University Press"
+  - auteur: "Barth, Fredrik"
+    titre: "The Last Wali of Swat : An Autobiography as Told to Fredrik Barth"
+    annee: 1985
+    editeur: "New York, Columbia University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,15 +34,19 @@ Les Pachtounes de la vallée du Swat, dans le nord-ouest du Pakistan (province d
 
 ## Histoire
 
-Les tribus yousafzai s’installent dans le Swat au XVIe siècle et répartissent les terres entre lignages. Un système de redistribution périodique des terres (*wesh*) fait tourner les lignages entre les différentes parties de la vallée. Au XIXe siècle, la région échappe largement au contrôle britannique. En 1917, un État princier du Swat est fondé, dirigé par un *wali* ; il est intégré au Pakistan en 1969. Dans les années 2000, les talibans pakistanais prennent le contrôle de la vallée, avant une offensive de l’armée en 2009 ; Malala Yousafzai, originaire du Swat, est blessée par balle en 2012. TODO : sources historiques dédiées.
+Les tribus yousafzai conquièrent le Swat au XVIe siècle et répartissent les terres entre lignages. Un système de redistribution périodique des terres (*wesh*) fait tourner les lignages entre les différentes parties de la vallée, tous les dix ou vingt ans, pour éviter qu’un groupe ne garde les meilleures terres. Au XIXe siècle, la région échappe largement au contrôle britannique ; le saint Akhund de Swat y exerce une grande autorité. En 1917, un État princier du Swat est fondé par Miangul Abdul Wadud, petit-fils de l’Akhund, qui prend le titre de *wali* ; Barth (1985) a recueilli son autobiographie. Son fils Miangul Jahanzeb lui succède en 1949. L’État est intégré au Pakistan en 1969.
+
+Dans les années 2000, les talibans pakistanais prennent le contrôle de la vallée, avant une offensive de l’armée en 2009 qui provoque l’exode de centaines de milliers d’habitants ; Malala Yousafzai, originaire de Mingora, est blessée par balle en 2012. TODO : sources dédiées pour la période récente.
 
 ## Organisation sociale
 
-Barth (1959) distingue deux types de chefs : les *khan*, propriétaires terriens, qui rassemblent des partisans par les dons, l’hospitalité et la force, et les saints (*pir*, *mian*), qui servent de médiateurs. Les hommes choisissent leur chef et peuvent en changer : l’ordre politique résulte de ces choix individuels. Barth décrit des alliances en « blocs » opposés. Lindholm (1982) insiste sur la rivalité entre cousins (*tarburwali*) et sur la tension entre générosité et jalousie.
+Barth (1959) distingue deux types de chefs : les *khan*, propriétaires terriens pachtounes, qui rassemblent des partisans par les dons, l’hospitalité de leur maison des hommes et la force, et les saints (*pir*, *mian*, *sayyid*), qui n’ont pas le droit de combattre et servent de médiateurs grâce à leur prestige religieux. Les hommes choisissent leur chef et peuvent en changer : l’ordre politique résulte de ces choix individuels, ce qui fait de ce livre un texte fondateur de l’analyse « transactionnelle ». Les *khan* s’allient en deux grands « blocs » opposés, et Barth compare ce système à une théorie des jeux.
+
+Les non-Pachtounes (métayers, artisans, bergers) sont organisés en groupes professionnels héréditaires, que Barth décrit comme proches de castes. Lindholm (1982), qui a vécu dans un village du Swat dans les années 1970, insiste sur l’hostilité structurelle entre cousins (*tarburwali*), sur la méfiance générale et sur l’amitié comme valeur rare et précieuse.
 
 ## Parenté
 
-Patrilinéarité ; la rivalité entre cousins patrilatéraux, héritiers potentiels des mêmes terres, est structurelle. Le mariage avec la cousine parallèle patrilatérale est valorisé. TODO : source.
+Patrilinéarité ; seuls les Pachtounes propriétaires (*daftari*) avaient droit à une part de terre et à une voix dans le conseil (*jirga*). La rivalité entre cousins patrilatéraux, héritiers potentiels des mêmes terres, est structurelle : le mot pour « cousin » (*tarbur*) désigne aussi l’ennemi. Le mariage avec la cousine parallèle patrilatérale est valorisé. Les femmes vivent dans la réclusion (*purdah*). Lindholm (1982) analyse ces relations. TODO : source complémentaire.
 
 ## Économie
 
@@ -46,7 +54,7 @@ Agriculture irriguée (blé, riz, maïs), travail par des métayers et des artis
 
 ## Croyances et rites
 
-Islam sunnite ; importance des saints et de leurs sanctuaires. Le *Pashtunwali*, code d’honneur pachtoune, valorise l’hospitalité (*melmastia*), la vengeance et la protection des femmes (*purdah*). TODO : source.
+Islam sunnite ; les saints et leurs sanctuaires ont une grande importance, ainsi que les descendants de saints. Le *Pashtunwali*, code d’honneur pachtoune, valorise l’hospitalité (*melmastia*), l’asile accordé à ceux qui le demandent (*nanawatai*), la vengeance (*badal*) et la protection des femmes. TODO : source.
 
 ## Culture matérielle
 
