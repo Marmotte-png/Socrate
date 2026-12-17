@@ -21,6 +21,10 @@ sources:
     titre: "Arctic Mirrors : Russia and the Small Peoples of the North"
     annee: 1994
     editeur: "Ithaca, Cornell University Press"
+  - auteur: "Gray, Patty A."
+    titre: "The Predicament of Chukotka’s Indigenous Movement : Post-Soviet Activism in the Russian Far North"
+    annee: 2005
+    editeur: "Cambridge, Cambridge University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -34,7 +38,9 @@ Les Tchouktches résistent militairement à l’expansion russe au XVIIIe siècl
 
 ## Organisation sociale
 
-Campements d’éleveurs de rennes, sans chefs héréditaires ; les riches éleveurs avaient une influence importante. TODO : source.
+Les éleveurs de rennes vivaient en campements de quelques familles, sans chefs héréditaires ; les riches éleveurs, propriétaires de milliers de bêtes, avaient une influence importante et employaient des familles pauvres. Les chasseurs de la côte vivaient dans des villages plus stables, partagés parfois avec des Yupik. Bogoras (1904) décrit des alliances entre familles, scellées par l’échange de conjoints, qui permettaient de compter sur des partenaires éloignés.
+
+À l’époque soviétique, les éleveurs sont regroupés en « brigades » de sovkhozes, et les chasseurs côtiers déplacés vers des villages plus grands. Patty Gray (2005) étudie le mouvement autochtone de Tchoukotka après 1991, et les difficultés à se faire entendre dans le cadre politique russe.
 
 ## Parenté
 
