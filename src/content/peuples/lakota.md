@@ -17,6 +17,10 @@ sources:
     titre: "Oglala Religion"
     annee: 1977
     editeur: "Lincoln, University of Nebraska Press"
+  - auteur: "Ostler, Jeffrey"
+    titre: "The Plains Sioux and U.S. Colonialism from Lewis and Clark to Wounded Knee"
+    annee: 2004
+    editeur: "Cambridge, Cambridge University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -26,7 +30,7 @@ Les Lakota (Sioux de l’Ouest) forment la branche occidentale de la grande nati
 
 ## Histoire
 
-Venus des forêts du Minnesota, les Lakota s’installent dans les Plaines aux XVIIIe-XIXe siècles. Le traité de Fort Laramie (1868) leur reconnaît les Black Hills, prises en 1877 après la découverte d’or ; la Cour suprême a reconnu en 1980 que cette prise était illégale, mais les Lakota refusent l’indemnisation. Victoire de Little Bighorn (1876) ; massacre de Wounded Knee (1890) ; occupation de Wounded Knee par l’American Indian Movement (1973). TODO : sources dédiées.
+Venus des forêts du Minnesota, les Lakota s’installent dans les Plaines aux XVIIIe-XIXe siècles, adoptent le cheval et deviennent l’une des puissances de la région. Jeffrey Ostler (2004) a retracé leurs relations avec les États-Unis, de Lewis et Clark à Wounded Knee. Le traité de Fort Laramie (1868) leur reconnaît la Grande Réserve sioux, dont les Black Hills, prises en 1877 après la découverte d’or ; la Cour suprême a reconnu en 1980 que cette prise était illégale, mais les Lakota refusent l’indemnisation et réclament la restitution des terres. Victoire de Little Bighorn (1876) sous la conduite de Sitting Bull et Crazy Horse ; assassinat de Sitting Bull (1890) ; massacre de Wounded Knee (1890) ; occupation de Wounded Knee par l’American Indian Movement (1973).
 
 ## Organisation sociale
 
