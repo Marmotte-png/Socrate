@@ -17,45 +17,55 @@ sources:
     titre: "Political Systems of Highland Burma: A Study of Kachin Social Structure"
     annee: 1954
     editeur: "Londres, G. Bell & Sons"
-derniere_revision: 2026-12-16
+  - auteur: "Lévi-Strauss, Claude"
+    titre: "Les Structures élémentaires de la parenté"
+    annee: 1949
+    editeur: "Paris, Presses universitaires de France"
+  - auteur: "Leach, Edmund R."
+    titre: "Rethinking Anthropology"
+    annee: 1961
+    editeur: "Londres, Athlone Press"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-« Kachin » désigne un ensemble de groupes des hautes terres du nord du Myanmar et des régions voisines de Chine et d’Inde. Le plus nombreux est celui des Jinghpaw.
+« Kachin » désigne un ensemble de peuples des hautes terres du nord du Myanmar (État kachin et nord de l’État shan), avec des groupes apparentés en Chine (Yunnan, où les Jinghpaw sont appelés Jingpo) et en Inde (Assam, Arunachal Pradesh, où ils sont appelés Singpho). Cet ensemble réunit plusieurs groupes de langues différentes, liés par des mariages et des institutions communes : Jinghpaw (le plus nombreux), Lisu, Lhaovo (Maru), Lacid (Lashi), Zaiwa (Atsi) et Rawang.
 
 ## Histoire
 
-TODO
+Après l’annexion de la Haute-Birmanie par les Britanniques (1885), les collines kachin sont administrées séparément de la Birmanie centrale, comme zones frontalières. Des missionnaires baptistes américains, dont Ola Hanson, mettent au point une écriture latine du jinghpaw et traduisent la Bible ; la majorité des Kachin est aujourd’hui chrétienne. Pendant la Seconde Guerre mondiale, des unités kachin combattent l’armée japonaise aux côtés des Britanniques et des Américains.
+
+Les Kachin participent à l’accord de Panglong (1947), qui prévoit l’union des peuples des frontières avec la Birmanie indépendante, et l’État kachin est créé en 1948. L’Organisation pour l’indépendance kachin (KIO) et son armée (KIA), fondées en 1961, mènent une lutte armée contre l’armée birmane, interrompue par un cessez-le-feu de 1994 à 2011, puis reprise. Le conflit, lié notamment au contrôle des mines de jade et des ressources naturelles, a provoqué le déplacement de plus de cent mille personnes et s’est intensifié après le coup d’État de 2021. TODO : sources dédiées.
 
 ## Organisation sociale
 
-Edmund Leach (1954) montre que les communautés kachin oscillent entre deux modèles politiques, *gumsa* (hiérarchique, avec chefs) et *gumlao* (égalitaire), au lieu de former un système stable. Ce livre a été décisif pour introduire le changement et l’instabilité dans l’analyse des structures sociales.
+Edmund Leach (1954) montre que les communautés kachin oscillent entre deux modèles politiques : *gumsa*, hiérarchique, où des chefs de lignage aristocratique reçoivent tributs et une part du gibier, et *gumlao*, égalitaire, sans chefs héréditaires, issu de révoltes contre les chefs. Un troisième modèle, celui des principautés shan des vallées, sert d’idéal aux chefs *gumsa*. Selon Leach, aucun de ces modèles n’est stable : les communautés passent de l’un à l’autre au fil des générations. Ce livre a été décisif pour faire entrer l’instabilité et l’histoire dans l’analyse des structures sociales.
 
 ## Parenté
 
-Leach décrit aussi un système de mariage asymétrique entre lignages « donneurs » et « preneurs » de femmes, Lévi-Strauss avait déjà analysé le mariage kachin, à partir de sources antérieures, dans *Les Structures élémentaires de la parenté* (1949) ; Leach a discuté et critiqué cette analyse, d’abord dans un article de 1951, puis dans son livre. TODO : préciser.
+Les lignages patrilinéaires sont liés par un système de mariage asymétrique : un lignage reçoit ses épouses d’un lignage « donneur » (*mayu*) et donne ses filles à un lignage « preneur » (*dama*), sans réciprocité directe. Les donneurs ont un statut supérieur aux preneurs. Claude Lévi-Strauss (1949) a fait de ce système l’exemple type de l’« échange généralisé » ; Leach (1954, 1961) a discuté son interprétation en montrant ses liens avec la hiérarchie politique et les prestations matrimoniales.
 
 ## Économie
 
-TODO
+Culture du riz sur brûlis dans les collines, rizières en terrasses ou irriguées dans certaines vallées, élevage (buffles, porcs), et depuis longtemps commerce et exploitation de ressources comme le jade et l’ambre. L’exploitation industrielle du jade (région de Hpakant) est aujourd’hui au cœur de l’économie et des conflits. TODO : sources récentes.
 
 ## Croyances et rites
 
-TODO
+La religion ancienne repose sur des esprits (*nat*), dont des esprits célestes associés aux chefs, honorés par des sacrifices dirigés par des prêtres (*dumsa*). Les grandes fêtes *manau*, avec leurs poteaux décorés et leurs danses collectives, étaient organisées par les chefs pour célébrer et valider leur statut ; elles sont aujourd’hui des fêtes identitaires. La majorité des Kachin sont chrétiens (baptistes surtout, et catholiques).
 
 ## Culture matérielle
 
-TODO
+Maisons longues sur pilotis, tissages aux motifs propres à chaque groupe, épées (*dha*) portées par les hommes, ornements d’argent des femmes. TODO : source.
 
 ## Langue
 
-TODO
+Le jinghpaw appartient à la famille sino-tibétaine (branche sal) ; les autres groupes kachin parlent des langues lolo-birmanes (lisu, lhaovo, lacid, zaiwa) ou nungiques (rawang). Le jinghpaw sert de langue commune. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO : conflit armé au Kachin depuis des décennies ; sources récentes à ajouter.
+Voir Histoire : conflit armé, déplacements de population, exploitation des ressources. TODO : sources récentes.
 
 ## Bibliographie
 
