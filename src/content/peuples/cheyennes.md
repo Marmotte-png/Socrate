@@ -17,6 +17,14 @@ sources:
     titre: "The Cheyenne Way : Conflict and Case Law in Primitive Jurisprudence"
     annee: 1941
     editeur: "Norman, University of Oklahoma Press"
+  - auteur: "Grinnell, George Bird"
+    titre: "The Cheyenne Indians : Their History and Ways of Life"
+    annee: 1923
+    editeur: "New Haven, Yale University Press"
+  - auteur: "Moore, John H."
+    titre: "The Cheyenne Nation : A Social and Demographic History"
+    annee: 1987
+    editeur: "Lincoln, University of Nebraska Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,7 +38,7 @@ Venus de la région des Grands Lacs, les Cheyennes adoptent le cheval au XVIIIe 
 
 ## Organisation sociale
 
-Le Conseil des quarante-quatre chefs de paix et les sociétés militaires (Dog Soldiers notamment) assuraient l’ordre. Llewellyn et Hoebel (1941), un juriste et un anthropologue, analysent des « cas » de conflits pour montrer l’existence d’un droit cheyenne. TODO : source.
+Le Conseil des quarante-quatre chefs de paix, renouvelé tous les dix ans, réglait les affaires civiles et devait faire preuve de générosité et de calme. Les sociétés militaires (dont les Dog Soldiers, Kit Foxes, Elk Horn Scrapers) organisaient la chasse collective au bison et la police du camp. Llewellyn et Hoebel (1941), un juriste et un anthropologue, analysent des « cas » de conflits pour montrer l’existence d’un droit cheyenne, et la manière dont les sociétés militaires ont créé de nouvelles règles. George Bird Grinnell (1923) en a donné une description complète, à partir de séjours de plusieurs décennies. John Moore (1987) a réexaminé l’histoire politique et sociale des Cheyennes, en montrant la souplesse des bandes et leur organisation régionale.
 
 ## Parenté
 
@@ -42,7 +50,7 @@ Chasse au bison à cheval, commerce ; aujourd’hui élevage, salariat, revenus 
 
 ## Croyances et rites
 
-La danse du Soleil, les flèches sacrées (*Maahotse*) et le chapeau sacré, objets d’alliance des Cheyennes avec le Créateur. TODO : source.
+La danse du Soleil (*Oxheheom*), la cérémonie de renouvellement des flèches sacrées (*Maahotse*), apportées par le héros culturel Sweet Medicine, et le chapeau sacré en peau de bison (*Esevone*) sont les fondements de l’alliance des Cheyennes avec le Créateur. Grinnell (1923) en a décrit les rites. La quête de vision et la hutte de sudation sont aussi importantes. Aujourd’hui, l’Église amérindienne (peyotl) et le christianisme coexistent avec ces traditions.
 
 ## Culture matérielle
 
