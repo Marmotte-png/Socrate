@@ -1,0 +1,69 @@
+---
+nom: "Tlingit"
+endonyme: "Lingít"
+exonymes: []
+region: "Amérique du Nord"
+pays: ["États-Unis", "Canada"]
+coordonnees: { lat: 58.3, lon: -134.4 }
+langues: ["tlingit", "anglais"]
+famille_linguistique: "Na-dené"
+population:
+  estimation: "TODO"
+  source: "TODO : trouver une estimation récente et sourcée"
+tags: ["cote-nord-ouest", "potlatch", "matrilineaire"]
+peuples_voisins: ["kwakwakawakw"]
+sources:
+  - auteur: "de Laguna, Frederica"
+    titre: "Under Mount Saint Elias : The History and Culture of the Yakutat Tlingit"
+    annee: 1972
+    editeur: "Washington, Smithsonian Institution Press"
+  - auteur: "Kan, Sergei"
+    titre: "Symbolic Immortality : The Tlingit Potlatch of the Nineteenth Century"
+    annee: 1989
+    editeur: "Washington, Smithsonian Institution Press"
+  - auteur: "Dauenhauer, Nora Marks et Dauenhauer, Richard (dir.)"
+    titre: "Haa Shuká, Our Ancestors : Tlingit Oral Narratives"
+    annee: 1987
+    editeur: "Seattle, University of Washington Press"
+derniere_revision: 2026-12-17
+a_verifier: true
+---
+## Présentation
+
+Les Tlingit vivent sur la côte du sud-est de l’Alaska et dans le nord de la Colombie-Britannique et du Yukon. Ils font partie des sociétés de la Côte Nord-Ouest, connues pour leurs mâts sculptés et leurs potlatchs.
+
+## Histoire
+
+Les Tlingit résistent à la colonisation russe : ils détruisent le poste de Sitka en 1802, avant la reconquête russe de 1804. L’Alaska est vendu aux États-Unis en 1867. Les missions, les conserveries et la ruée vers l’or du Klondike (1896-1899) transforment la région. L’Alaska Native Brotherhood (1912) et la loi ANCSA (1971) créent des corporations autochtones. TODO : sources dédiées.
+
+## Organisation sociale
+
+Deux moitiés exogames (Corbeau et Aigle/Loup), divisées en clans et maisons. TODO : source.
+
+## Parenté
+
+Clans matrilinéaires ; un homme hérite de son oncle maternel. De Laguna (1972) décrit en détail l’organisation des Tlingit de Yakutat. TODO : source.
+
+## Économie
+
+Pêche au saumon, chasse, cueillette ; commerce entre la côte et l’intérieur. TODO : source.
+
+## Croyances et rites
+
+Les potlatchs commémoratifs pour les morts (*ku.éex’*) valident les titres et les biens sacrés des clans (*at.óow* : couvertures, chapeaux, récits, chants). Sergei Kan (1989) a montré comment ces rites funéraires assurent une « immortalité symbolique » aux défunts et au clan. Nora et Richard Dauenhauer (1987) ont publié, en tlingit et en anglais, les récits des ancêtres racontés par des aînés. Chamanisme ancien ; l’orthodoxie russe, adoptée au XIXe siècle, reste importante.
+
+## Culture matérielle
+
+Couvertures chilkat tissées, mâts, maisons de planches, canots. TODO : source.
+
+## Langue
+
+Le tlingit est une langue na-dené, apparentée de loin aux langues athapascanes. TODO : source.
+
+## Situation actuelle
+
+Revitalisation de la langue, corporations autochtones. TODO : source.
+
+## Bibliographie
+
+Voir la section Sources ci-dessous.

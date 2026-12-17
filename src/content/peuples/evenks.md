@@ -1,0 +1,65 @@
+---
+nom: "Évenks"
+endonyme: "Эвэнкил"
+exonymes: []
+region: "Russie et Sibérie"
+pays: ["Russie", "Chine", "Mongolie"]
+coordonnees: { lat: 60.0, lon: 105.0 }
+langues: ["évenk", "russe"]
+famille_linguistique: "Toungouse (mandchou-toungouse)"
+population:
+  estimation: "TODO"
+  source: "TODO : trouver une estimation récente et sourcée"
+tags: ["chasse-cueillette", "pastoralisme", "chamanisme", "nomadisme"]
+peuples_voisins: ["sakha", "bouriates"]
+sources:
+  - auteur: "Anderson, David G."
+    titre: "Identity and Ecology in Arctic Siberia : The Number One Reindeer Brigade"
+    annee: 2000
+    editeur: "Oxford, Oxford University Press"
+  - auteur: "Slezkine, Yuri"
+    titre: "Arctic Mirrors : Russia and the Small Peoples of the North"
+    annee: 1994
+    editeur: "Ithaca, Cornell University Press"
+derniere_revision: 2026-12-17
+a_verifier: true
+---
+## Présentation
+
+Les Évenks (autrefois appelés Toungouses) sont dispersés sur un immense territoire de la Sibérie orientale, de l’Ienisseï au Pacifique, avec des groupes en Chine du Nord-Est et en Mongolie. Le mot « chamane » vient de leur langue (*šaman*).
+
+## Histoire
+
+Soumis au tribut russe au XVIIe siècle. Au XXe siècle, le pouvoir soviétique impose la collectivisation (kolkhozes puis sovkhozes), la sédentarisation, la scolarisation en internat et la répression des chamanes ; Slezkine (1994) retrace la politique russe envers les « petits peuples du Nord ». Anderson (2000) étudie une brigade d’éleveurs de rennes du Taïmyr dans les années 1990, et la manière dont les identités ethniques se sont construites dans le cadre soviétique. TODO : sources complémentaires.
+
+## Organisation sociale
+
+Les Évenks vivaient en petits groupes nomades de quelques familles, membres de clans patrilinéaires dispersés sur de grandes distances. Le chamane du clan avait un rôle central. La période soviétique a créé des villages, des brigades d’élevage et des internats ; Anderson (2000) montre que les éleveurs du Taïmyr ont construit leur identité à la fois dans les catégories ethniques soviétiques et dans leur relation à la terre et aux rennes (« savoir vivre bien » sur la terre).
+
+## Parenté
+
+Clans patrilinéaires exogames. TODO : source.
+
+## Économie
+
+Chasse (élan, renne sauvage, animaux à fourrure, en particulier la zibeline pour le tribut puis le commerce), élevage de rennes de taille réduite servant de monture et d’animal de bât plutôt qu’à la viande, pêche. Les troupeaux ont fortement diminué après la fin des sovkhozes dans les années 1990. TODO : sources récentes.
+
+## Croyances et rites
+
+Chamanisme : le chamane voyage dans les mondes supérieur et inférieur avec l’aide d’esprits auxiliaires. TODO : source.
+
+## Culture matérielle
+
+Tente conique, rennes de selle, vêtements de peau. TODO : source.
+
+## Langue
+
+L’évenk appartient à la famille toungouse (mandchou-toungouse). TODO : source.
+
+## Situation actuelle
+
+Langue en danger, dispersion, impact des industries extractives. TODO : source.
+
+## Bibliographie
+
+Voir la section Sources ci-dessous.
