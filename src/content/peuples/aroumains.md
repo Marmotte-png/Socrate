@@ -20,45 +20,48 @@ sources:
     titre: "The Nomads of the Balkans: An Account of Life and Customs among the Vlachs of Northern Pindus"
     annee: 1914
     editeur: "Londres, Methuen"
-derniere_revision: 2026-12-16
+  - auteur: "Winnifrith, Tom J."
+    titre: "The Vlachs : The History of a Balkan People"
+    annee: 1987
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Aroumains parlent une langue romane apparentée au roumain et vivent dispersés dans le sud des Balkans, notamment dans le Pinde en Grèce et en Albanie.
+Les Aroumains (ou Valaques, Vlachs) sont une population de langue romane des Balkans du Sud, présente en Grèce, en Albanie, en Macédoine du Nord, en Bulgarie et en Roumanie. Beaucoup étaient traditionnellement bergers transhumants ou marchands.
 
 ## Histoire
 
-TODO
+Leur langue descend du latin parlé dans les Balkans à l’époque romaine. Les sources byzantines mentionnent des « Vlachs » à partir du Xe-XIe siècle. Sous l’Empire ottoman, des centres aroumains comme Moschopolis (actuelle Voskopojë, en Albanie) deviennent prospères au XVIIIe siècle grâce au commerce, avant d’être détruits. Au XIXe siècle, la Roumanie soutient des écoles aroumaines pour les rattacher à la nation roumaine, tandis que la Grèce les considère comme des Grecs de langue latine ; un *millet* valaque est reconnu par les Ottomans en 1905. Après les guerres balkaniques, les Aroumains se retrouvent dans plusieurs États ; une partie émigre en Roumanie (Dobroudja) dans l’entre-deux-guerres. Winnifrith (1987) en a retracé l’histoire. TODO : sources complémentaires.
 
 ## Organisation sociale
 
-TODO
+Wace et Thompson (1914) décrivent, dans le nord du Pinde au début du XXe siècle, des villages de montagne occupés l’été, et des familles qui descendent l’hiver vers les plaines. Les groupes s’organisaient autour de chefs de transhumance. TODO : source.
 
 ## Parenté
 
-TODO
+Famille patrilocale étendue. TODO : source.
 
 ## Économie
 
-Wace et Thompson (1914) décrivent, avant les guerres balkaniques, la transhumance entre villages de montagne et plaines d’hivernage, ainsi que le rôle des Aroumains dans le commerce et le transport muletier. TODO : sources plus récentes.
+Pastoralisme transhumant (moutons, chèvres), transport par caravanes de mules, commerce, artisanat (tissage, orfèvrerie). Ces activités ont pratiquement disparu au XXe siècle. TODO : sources.
 
 ## Croyances et rites
 
-TODO
+Christianisme orthodoxe ; la langue liturgique est le plus souvent le grec ou la langue de l’État. TODO : source.
 
 ## Culture matérielle
 
-TODO
+Villages de montagne en pierre comme Metsovo (Grèce) ; costumes et tissages. TODO : source.
 
 ## Langue
 
-TODO : rapport avec le roumain (langue distincte ou dialecte : débat aussi politique) ; source.
+L’aroumain est une langue romane orientale, apparentée au roumain (certains linguistes la considèrent comme un dialecte du roumain). Il n’a pas de norme commune et la plupart des locuteurs sont âgés ; elle est classée en danger par l’UNESCO. TODO : source.
 
 ## Situation actuelle
 
-TODO
+L’identité aroumaine est disputée entre une identification grecque, roumaine ou spécifique. La Macédoine du Nord les reconnaît comme minorité. TODO : sources récentes.
 
 ## Bibliographie
 
