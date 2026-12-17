@@ -17,6 +17,14 @@ sources:
     titre: "Sex and Temperament in Three Primitive Societies"
     annee: 1935
     editeur: "New York, William Morrow"
+  - auteur: "Mead, Margaret"
+    titre: "The Mountain Arapesh"
+    annee: 1938
+    editeur: "New York, American Museum of Natural History"
+  - auteur: "Tuzin, Donald F."
+    titre: "The Ilahita Arapesh : Dimensions of Unity"
+    annee: 1976
+    editeur: "Berkeley, University of California Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,7 +38,7 @@ Contacts avec les recruteurs de main-d’œuvre allemands (Nouvelle-Guinée alle
 
 ## Organisation sociale
 
-Petits hameaux sans chefs, autorité de *big men* chargés d’organiser les échanges. TODO : source.
+Les Arapesh des montagnes, étudiés par Mead, vivent en petits hameaux sans chefs, avec des *big men* chargés d’organiser les échanges et les fêtes ; Mead (1938) a décrit leur économie et leur vie quotidienne en détail. Les Arapesh d’Ilahita, plus à l’ouest, étudiés par Donald Tuzin (1976), forment au contraire un grand village de plusieurs centaines d’habitants, organisé par un système complexe de moitiés et de classes rituelles qui maintient la cohésion.
 
 ## Parenté
 
@@ -42,7 +50,9 @@ Horticulture (ignames, taro), élevage de porcs, chasse ; échanges avec les voi
 
 ## Croyances et rites
 
-Mead (1935) présente les Arapesh comme un peuple où hommes et femmes ont un tempérament « maternel », doux et coopératif, en contraste avec les Mundugumor et les Tchambuli, pour montrer que les rôles de genre sont culturels. Reo Fortune a contesté cette image en soulignant la guerre et la violence. Culte masculin du *tambaran*. TODO : source.
+Mead (1935) présente les Arapesh comme un peuple où hommes et femmes ont un tempérament « maternel », doux et coopératif, en contraste avec les Mundugumor, agressifs, et les Tchambuli, chez qui les rôles seraient inversés ; elle veut montrer que les rôles de genre sont culturels. Reo Fortune, son mari, a contesté cette image en soulignant la guerre et la violence chez les Arapesh.
+
+Les hommes organisent un culte secret du *tambaran*, esprit dont la voix est celle des flûtes sacrées, cachées aux femmes et aux enfants. Tuzin (1976) en décrit l’organisation à Ilahita, avec ses grandes maisons cérémonielles et ses initiations successives.
 
 ## Culture matérielle
 
