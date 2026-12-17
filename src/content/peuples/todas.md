@@ -17,6 +17,10 @@ sources:
     titre: "The Todas"
     annee: 1906
     editeur: "Londres, Macmillan"
+  - auteur: "Emeneau, Murray B."
+    titre: "Toda Grammar and Texts"
+    annee: 1984
+    editeur: "Philadelphie, American Philosophical Society"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,7 +34,7 @@ Les Todas vivent depuis longtemps dans les Nilgiri, en relation d’échange ave
 
 ## Organisation sociale
 
-Deux sections endogames (Tartharol et Teivaliol), divisées en clans patrilinéaires ; les clans possèdent des villages et des troupeaux sacrés. TODO : source.
+La société est divisée en deux sections endogames : les Tartharol et les Teivaliol, qui ont des droits rituels différents (seuls les Teivaliol pouvaient être prêtres de certaines laiteries). Chaque section est divisée en clans patrilinéaires, qui possèdent des villages (*mad*), des pâturages et des troupeaux de buffles, ordinaires ou sacrés. Les Todas vivaient en relation d’échange avec les Badagas, agriculteurs qui leur fournissaient du grain, et les Kotas, artisans et musiciens.
 
 ## Parenté
 
@@ -50,7 +54,7 @@ Huttes en forme de demi-tonneau, châles brodés (*poothkuly*) aux motifs rouges
 
 ## Langue
 
-Le toda est une langue dravidienne. TODO : source.
+Le toda est une langue dravidienne du Sud, proche du kota. Murray Emeneau, qui l’a étudiée à partir des années 1930, en a publié une grammaire et des textes (1984), notamment des chants composés pour les cérémonies. Elle n’a pas d’écriture propre et compte très peu de locuteurs.
 
 ## Situation actuelle
 
