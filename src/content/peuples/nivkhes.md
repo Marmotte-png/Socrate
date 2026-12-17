@@ -42,7 +42,7 @@ Pêche au saumon, chasse aux mammifères marins, chiens de traîneau. TODO : sou
 
 ## Croyances et rites
 
-La fête de l’ours, où un ours élevé en captivité était sacrifié, est le rite central. TODO : source.
+La fête de l’ours était le rite central : un ourson capturé était élevé pendant plusieurs années dans le village, puis tué rituellement lors d’une grande fête qui réunissait les clans alliés, afin de le renvoyer à son « maître » des montagnes avec des offrandes. Les Nivkhes entretenaient des relations avec les « maîtres » de la mer, de la forêt et des montagnes, dont dépendaient la pêche et la chasse. TODO : source.
 
 ## Culture matérielle
 
