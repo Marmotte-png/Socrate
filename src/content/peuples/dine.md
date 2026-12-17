@@ -14,7 +14,7 @@ population:
   nombre: 427414
   source: "Navajo Nation, citoyens inscrits (enrolled) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["matrilineaire","pastoralisme","terrain-classique"]
-peuples_voisins: []
+peuples_voisins: ["hopi"]
 sources:
   - auteur: "Kluckhohn, Clyde et Leighton, Dorothea"
     titre: "The Navaho"

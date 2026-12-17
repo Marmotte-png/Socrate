@@ -1,0 +1,61 @@
+---
+nom: "Hopi"
+endonyme: "Hopituh Sinom"
+exonymes: []
+region: "Amérique du Nord"
+pays: ["États-Unis"]
+coordonnees: { lat: 35.85, lon: -110.5 }
+langues: ["hopi", "anglais"]
+famille_linguistique: "Uto-aztèque"
+population:
+  estimation: "TODO"
+  source: "TODO : trouver une estimation récente et sourcée"
+tags: ["matrilineaire", "agriculture", "cosmologie", "terrain-classique"]
+peuples_voisins: ["dine"]
+sources:
+  - auteur: "Titiev, Mischa"
+    titre: "Old Oraibi : A Study of the Hopi Indians of Third Mesa"
+    annee: 1944
+    editeur: "Cambridge (Mass.), Peabody Museum"
+derniere_revision: 2026-12-17
+a_verifier: true
+---
+## Présentation
+
+Les Hopi vivent dans le nord-est de l’Arizona, dans des villages perchés sur trois mesas, au milieu de la réserve navajo (Diné). Ils font partie des peuples « pueblo » du Sud-Ouest américain.
+
+## Histoire
+
+Les Hopi descendent des populations ancestrales pueblo (autrefois appelées Anasazi). Oraibi, occupé depuis le XIIe siècle environ, est l’un des plus anciens villages habités en continu d’Amérique du Nord. Les Espagnols arrivent en 1540 ; les Hopi participent à la révolte pueblo de 1680 et ne seront plus jamais soumis à des missions durables. La réserve hopi est créée en 1882. En 1906, une scission à Oraibi entre « hostiles » et « amicaux » envers le gouvernement américain conduit à la fondation de nouveaux villages ; Titiev (1944) en analyse les causes. Le conflit territorial avec les Navajos aboutit à des déplacements forcés de populations à partir de 1974. TODO : sources dédiées.
+
+## Organisation sociale
+
+Les villages sont autonomes, dirigés par un chef de village et des chefs de cérémonies issus de clans déterminés. Les sociétés cérémonielles, auxquelles on accède par initiation, organisent les rites. Titiev (1944) montre la fragilité de ce système, fondé sur des clans de tailles inégales.
+
+## Parenté
+
+Clans matrilinéaires exogames, groupés en phratries ; résidence matrilocale ; la maison et les champs appartiennent aux femmes du clan. TODO : source complémentaire.
+
+## Économie
+
+Agriculture en terrain aride (maïs de multiples couleurs, haricots, courges), sans irrigation, grâce à des techniques adaptées ; élevage de moutons introduit par les Espagnols ; aujourd’hui salariat, artisanat, revenus miniers (charbon de Black Mesa, mine fermée en 2019). TODO : sources.
+
+## Croyances et rites
+
+Le calendrier rituel est dominé par les *katsinam* (kachinas), esprits qui viennent dans les villages une partie de l’année, incarnés par des danseurs masqués ; les figurines de katsina servent à l’éducation des enfants. La danse du serpent est l’un des rites les plus connus. Les Hopi restreignent l’accès des étrangers à leurs cérémonies. TODO : sources.
+
+## Culture matérielle
+
+Villages de maisons en pierre à plusieurs étages, *kivas* (salles cérémonielles souterraines), poterie (renouveau autour de la potière Nampeyo au début du XXe siècle), vannerie, orfèvrerie en argent. TODO : source.
+
+## Langue
+
+Le hopi est une langue uto-aztèque. Benjamin Lee Whorf l’a utilisée pour soutenir l’hypothèse que la langue structure la pensée du temps ; ses analyses ont été contestées. TODO : source.
+
+## Situation actuelle
+
+La tribu hopi a un gouvernement depuis 1936, que certains villages traditionalistes ne reconnaissent pas. Questions d’accès à l’eau, de chômage et de préservation de la langue. TODO : sources récentes.
+
+## Bibliographie
+
+Voir la section Sources ci-dessous.
