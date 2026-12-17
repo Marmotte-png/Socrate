@@ -17,6 +17,10 @@ sources:
     titre: "Patterns of Culture"
     annee: 1934
     editeur: "Boston, Houghton Mifflin"
+  - auteur: "Tedlock, Dennis"
+    titre: "Finding the Center : Narrative Poetry of the Zuni Indians"
+    annee: 1972
+    editeur: "New York, Dial Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -50,7 +54,7 @@ Pueblo en terrasses, orfèvrerie en argent incrusté de turquoise, fétiches scu
 
 ## Langue
 
-Le zuñi est un isolat linguistique. TODO : source.
+Le zuñi est un isolat linguistique, sans parenté démontrée avec les langues voisines. Dennis Tedlock (1972) a traduit des récits zuñis en essayant de rendre leur forme orale (pauses, volume, intonation), une démarche fondatrice de l’« ethnopoétique ». La langue reste parlée par une grande partie de la population.
 
 ## Situation actuelle
 
