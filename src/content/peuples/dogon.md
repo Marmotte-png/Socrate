@@ -61,7 +61,7 @@ Il n’existe pas « une » langue dogon mais un ensemble de langues parfois mut
 
 ## Situation actuelle
 
-TODO — la région est touchée par les violences armées depuis les années 2010 ; à documenter avec des sources récentes.
+TODO : la région est touchée par les violences armées depuis les années 2010 ; à documenter avec des sources récentes.
 
 ## Bibliographie
 

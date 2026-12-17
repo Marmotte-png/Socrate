@@ -58,7 +58,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — Nunavut (1999), autonomie du Groenland, Conseil circumpolaire inuit ; sources à ajouter. Cette fiche devrait à terme être découpée en fiches régionales.
+TODO : Nunavut (1999), autonomie du Groenland, Conseil circumpolaire inuit ; sources à ajouter. Cette fiche devrait à terme être découpée en fiches régionales.
 
 ## Bibliographie
 

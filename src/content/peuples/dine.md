@@ -30,7 +30,7 @@ Les Diné vivent principalement dans le sud-ouest des États-Unis (Arizona, Nouv
 
 ## Histoire
 
-TODO — la « Longue Marche » (1864) et la détention à Bosque Redondo, puis le traité de 1868 ; ajouter une source.
+TODO : la « Longue Marche » (1864) et la détention à Bosque Redondo, puis le traité de 1868 ; ajouter une source.
 
 ## Organisation sociale
 

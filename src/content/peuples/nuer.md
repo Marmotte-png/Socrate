@@ -59,7 +59,7 @@ rapports avec l’introduction de la monnaie, la guerre civile et l’État.
 
 ## Croyances et rites
 
-TODO (voir Evans-Pritchard, *Nuer Religion*, 1956 — référence à vérifier avant ajout aux sources).
+TODO (voir Evans-Pritchard, *Nuer Religion*, 1956 ; référence à vérifier avant ajout aux sources).
 
 ## Culture matérielle
 
@@ -71,7 +71,7 @@ Le nuer appartient au groupe nilotique occidental, comme le dinka. TODO : préci
 
 ## Situation actuelle
 
-TODO — les descriptions ci-dessus datent en grande partie du XXᵉ siècle et ne décrivent pas la
+TODO : les descriptions ci-dessus datent en grande partie du XXᵉ siècle et ne décrivent pas la
 situation actuelle.
 
 ## Bibliographie

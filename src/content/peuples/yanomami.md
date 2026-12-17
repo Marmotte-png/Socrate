@@ -56,7 +56,7 @@ TODO
 
 ## Situation actuelle
 
-TODO — orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
+TODO : orpaillage illégal, épidémies, territoire indigène yanomami au Brésil (1992) ; sources récentes à ajouter. Mentionner aussi la controverse autour des travaux de Napoleon Chagnon et du livre de Patrick Tierney (*Darkness in El Dorado*, 2000), avec sources.
 
 ## Bibliographie
 

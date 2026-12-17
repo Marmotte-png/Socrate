@@ -62,7 +62,7 @@ Les langues sames forment une branche de la famille ouralienne ; plusieurs sont 
 
 ## Situation actuelle
 
-TODO — parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
+TODO : parlements sames (Norvège, Suède, Finlande), conflits fonciers (mines, éoliennes), commissions vérité ; sources à ajouter.
 
 ## Bibliographie
 

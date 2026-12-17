@@ -30,7 +30,7 @@ Les Basques vivent de part et d’autre des Pyrénées occidentales, en Espagne 
 
 ## Histoire
 
-TODO — fueros, guerres carlistes, répression franquiste, autonomie ; sources à ajouter.
+TODO : fueros, guerres carlistes, répression franquiste, autonomie ; sources à ajouter.
 
 ## Organisation sociale
 

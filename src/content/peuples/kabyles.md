@@ -27,7 +27,7 @@ Les Kabyles sont un peuple de langue berbère (amazighe) de Kabylie, dans le nor
 
 ## Histoire
 
-TODO — histoire longue (berbère, ottomane, coloniale), révoltes, « Printemps berbère » de 1980 ; sources à ajouter.
+TODO : histoire longue (berbère, ottomane, coloniale), révoltes, « Printemps berbère » de 1980 ; sources à ajouter.
 
 ## Organisation sociale
 

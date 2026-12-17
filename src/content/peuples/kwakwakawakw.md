@@ -51,7 +51,7 @@ TODO
 
 ## Culture matérielle
 
-TODO — mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
+TODO : mâts, masques, maisons ; mentionner les restitutions d’objets saisis.
 
 ## Langue
 

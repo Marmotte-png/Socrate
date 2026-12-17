@@ -50,7 +50,7 @@ TODO
 
 ## Croyances et rites
 
-Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 — référence à ajouter aux sources après vérification).
+Ces travaux sont à l’origine de la redéfinition de l’« animisme » proposée par Descola (*Par-delà nature et culture*, 2005 ; référence à ajouter aux sources après vérification).
 
 ## Culture matérielle
 
