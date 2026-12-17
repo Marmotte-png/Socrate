@@ -23,45 +23,61 @@ sources:
     annee: 1991
     editeur: "Current Anthropology, vol. 32, n° 2"
     doi: "10.1086/203932"
-derniere_revision: 2026-12-16
+  - auteur: "Griaule, Marcel"
+    titre: "Masques dogons"
+    annee: 1938
+    editeur: "Paris, Institut d’ethnologie"
+  - auteur: "Griaule, Marcel et Dieterlen, Germaine"
+    titre: "Le Renard pâle"
+    annee: 1965
+    editeur: "Paris, Institut d’ethnologie"
+  - auteur: "Calame-Griaule, Geneviève"
+    titre: "Ethnologie et langage. La parole chez les Dogon"
+    annee: 1965
+    editeur: "Paris, Gallimard"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Dogon vivent principalement au Mali, autour de la falaise de Bandiagara, et au nord du Burkina Faso. Ils sont devenus célèbres en France par les travaux de Marcel Griaule et de ses collaborateurs.
+Les Dogon vivent principalement au centre-est du Mali, sur le plateau et au pied de la falaise de Bandiagara ainsi que dans la plaine du Séno, et dans le nord du Burkina Faso. La falaise de Bandiagara (pays dogon) est inscrite au patrimoine mondial de l’UNESCO depuis 1989. Les Dogon sont devenus célèbres en France grâce aux travaux de Marcel Griaule et de son équipe, à partir de la mission Dakar-Djibouti (1931), travaux dont une partie est aujourd’hui fortement contestée.
 
 ## Histoire
 
-TODO
+Selon les traditions orales, les ancêtres des Dogon seraient venus de l’ouest (pays mandé) et se seraient installés dans la falaise vers le XIVᵉ-XVᵉ siècle, où vivaient avant eux d’autres populations, désignées sous le nom de Tellem, connues par leurs greniers et sépultures troglodytes. La région, refuge face aux États sahéliens et aux razzias, passe sous domination française à la fin du XIXᵉ siècle. TODO : source archéologique et historique dédiée.
+
+Depuis le milieu des années 2010, le centre du Mali est touché par des violences entre groupes armés jihadistes, milices dogon d’autodéfense et populations peules, avec des massacres de civils de part et d’autre (Ogossagou, Sobane-Da en 2019). TODO : sources (rapports ONU, ONG).
 
 ## Organisation sociale
 
-TODO
+Les villages sont organisés autour des lignages patrilinéaires, du conseil des anciens, et d’un prêtre, le *hogon*, chargé du culte de Lébé. L’abri des hommes (*togu na*), au toit très bas, sert de lieu de discussion. La société masculine des masques (*awa*) organise les rites funéraires. TODO : préciser avec sources.
 
 ## Parenté
 
-TODO
+Filiation patrilinéaire. TODO : règles de mariage et de résidence, avec source.
 
 ## Économie
 
-TODO
+Agriculture de mil et de sorgho sur des terres souvent pauvres, cultures maraîchères irriguées (oignons notamment, sur le plateau), élevage de petit bétail. Le tourisme culturel, important à partir des années 1970, s’est effondré avec l’insécurité. TODO : sources.
 
 ## Croyances et rites
 
-Dans *Dieu d’eau* (1948), Griaule restitue ses entretiens avec Ogotemmêli et présente une cosmologie dogon très élaborée. Walter van Beek (1991), après un long terrain, conteste une grande partie de ces descriptions, qu’il juge co-construites par l’enquêteur et ses interlocuteurs. Les deux positions doivent être présentées ensemble ; TODO : résumer le débat et les réponses.
+Griaule décrit d’abord les masques (*Masques dogons*, 1938) et les rites funéraires, en particulier la levée de deuil (*dama*). Le *Sigi*, cérémonie célébrée environ tous les soixante ans, a été organisé pour la dernière fois entre 1967 et 1973. Dans *Dieu d’eau* (1948), puis dans *Le Renard pâle* (avec Germaine Dieterlen, 1965), Griaule présente une cosmologie très élaborée, incluant des connaissances astronomiques sur l’étoile Sirius qui ont alimenté des spéculations hors du champ scientifique.
+
+Walter van Beek (1991), après un long terrain, n’a pas retrouvé cette cosmologie chez ses interlocuteurs ; il conclut qu’elle a été largement co-construite par Griaule et un petit nombre d’informateurs, ce que contestent ses défenseurs, parmi lesquels Geneviève Calame-Griaule, dont les réponses sont publiées dans le même numéro de *Current Anthropology*. L’islam et, dans une moindre mesure, le christianisme sont aujourd’hui majoritaires.
 
 ## Culture matérielle
 
-TODO
+Architecture de banco, greniers à toit de paille, *togu na* aux piliers sculptés, masques (kanaga, sirige…) et statuaire, très présents dans les collections occidentales, ce qui pose des questions de pillage et de restitution. TODO : source.
 
 ## Langue
 
-Il n’existe pas « une » langue dogon mais un ensemble de langues parfois mutuellement inintelligibles. Leur rattachement à une grande famille est discuté. TODO : source linguistique.
+Il n’existe pas « une » langue dogon mais une quinzaine de langues, parfois mutuellement inintelligibles ; leur rattachement à une grande famille reste discuté. Geneviève Calame-Griaule (1965) a étudié la conception dogon de la parole. TODO : source linguistique récente.
 
 ## Situation actuelle
 
-TODO : la région est touchée par les violences armées depuis les années 2010 ; à documenter avec des sources récentes.
+Voir Histoire : l’insécurité et les violences intercommunautaires dominent la situation depuis les années 2010. TODO : sources récentes.
 
 ## Bibliographie
 
