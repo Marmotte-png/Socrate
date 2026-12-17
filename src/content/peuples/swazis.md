@@ -17,6 +17,10 @@ sources:
     titre: "An African Aristocracy : Rank among the Swazi"
     annee: 1947
     editeur: "Londres, Oxford University Press (International African Institute)"
+  - auteur: "Kuper, Hilda"
+    titre: "Sobhuza II, Ngwenyama and King of Swaziland"
+    annee: 1978
+    editeur: "Londres, Duckworth"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -26,11 +30,13 @@ Les Swazis vivent en Eswatini (ancien Swaziland), l’une des dernières monarch
 
 ## Histoire
 
-Le royaume se forme au début du XIXe siècle sous Sobhuza Ier, dans le contexte des guerres liées à l’expansion zouloue. Au XIXe siècle, une grande partie des terres est cédée à des concessionnaires européens. Le pays devient protectorat britannique, puis indépendant en 1968 sous le roi Sobhuza II (règne 1899-1982), qui abolit la constitution en 1973. Le roi Mswati III règne depuis 1986 ; le pays est renommé Eswatini en 2018. TODO : sources historiques dédiées.
+Le royaume se forme au début du XIXe siècle sous Sobhuza Ier, puis Mswati II, qui lui donne son nom, dans le contexte des guerres liées à l’expansion zouloue. Dans les années 1880, le roi Mbandzeni accorde de nombreuses concessions à des Européens (terres, mines, droits commerciaux), qui privent le royaume d’une grande partie de son territoire. Le pays passe sous administration du Transvaal, puis devient protectorat britannique en 1903.
+
+Sobhuza II, roi de 1899 à 1982 (sous régence jusqu’en 1921), mène la reconquête des terres concédées et conduit le pays à l’indépendance en 1968 ; Hilda Kuper (1978), qui le connaissait bien, a écrit sa biographie. En 1973, il abolit la constitution et interdit les partis politiques. Mswati III règne depuis 1986 ; le pays est renommé Eswatini en 2018.
 
 ## Organisation sociale
 
-Le roi (*Ngwenyama*, « lion ») partage le pouvoir rituel avec sa mère (*Ndlovukati*, « éléphante »). Kuper (1947) décrit une aristocratie fondée sur le clan royal Dlamini, des régiments d’âge (*emabutfo*) et un système de rangs.
+Le roi (*Ngwenyama*, « lion ») partage le pouvoir rituel avec sa mère (*Ndlovukati*, « éléphante »), qui a sa propre résidence et son propre rôle. Kuper (1947) décrit une aristocratie fondée sur le clan royal Dlamini, des chefs territoriaux, et des régiments d’âge (*emabutfo*) qui servaient à la guerre et aux travaux pour le roi. Le pays combine encore aujourd’hui une administration moderne et des institutions traditionnelles (conseils, chefs de district).
 
 ## Parenté
 
@@ -42,7 +48,7 @@ Agriculture (maïs), élevage bovin, travail migrant dans les mines d’Afrique 
 
 ## Croyances et rites
 
-L’*Incwala*, grande cérémonie annuelle de la royauté, renouvelle le pouvoir du roi et la fertilité du pays ; Kuper en a donné une description classique. L’*Umhlanga* (danse des roseaux) réunit les jeunes filles. Christianisme majoritaire, avec des Églises sionistes. TODO : source.
+L’*Incwala*, grande cérémonie annuelle de la royauté autour du solstice d’été, renouvelle le pouvoir du roi et la fertilité du pays ; le roi y goûte les premiers fruits de la récolte. Kuper (1947) en a donné une description classique. L’*Umhlanga* (danse des roseaux) réunit chaque année des milliers de jeunes filles qui apportent des roseaux à la reine mère. Le christianisme est majoritaire, souvent sous la forme d’Églises sionistes, qui mêlent christianisme et culte des ancêtres.
 
 ## Culture matérielle
 
