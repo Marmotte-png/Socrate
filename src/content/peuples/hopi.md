@@ -17,6 +17,14 @@ sources:
     titre: "Old Oraibi : A Study of the Hopi Indians of Third Mesa"
     annee: 1944
     editeur: "Cambridge (Mass.), Peabody Museum"
+  - auteur: "Eggan, Fred"
+    titre: "Social Organization of the Western Pueblos"
+    annee: 1950
+    editeur: "Chicago, University of Chicago Press"
+  - auteur: "Whiteley, Peter M."
+    titre: "Deliberate Acts : Changing Hopi Culture through the Oraibi Split"
+    annee: 1988
+    editeur: "Tucson, University of Arizona Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,11 +38,11 @@ Les Hopi descendent des populations ancestrales pueblo (autrefois appelées Anas
 
 ## Organisation sociale
 
-Les villages sont autonomes, dirigés par un chef de village et des chefs de cérémonies issus de clans déterminés. Les sociétés cérémonielles, auxquelles on accède par initiation, organisent les rites. Titiev (1944) montre la fragilité de ce système, fondé sur des clans de tailles inégales.
+Les villages sont autonomes : chaque village a son chef (*kikmongwi*), et les cérémonies sont dirigées par des chefs issus de clans déterminés, qui « possèdent » chacun une cérémonie et ses objets sacrés. Les sociétés cérémonielles, auxquelles on accède par initiation, organisent les rites. Titiev (1944) montre la fragilité de ce système, fondé sur des clans de tailles inégales : quand un clan s’éteint, sa cérémonie risque de disparaître, ce qui a contribué à la scission d’Oraibi en 1906. Whiteley (1988) a réexaminé cette scission comme un acte délibéré de chefs qui voulaient transformer la société, et non comme le simple effet de tensions structurelles.
 
 ## Parenté
 
-Clans matrilinéaires exogames, groupés en phratries ; résidence matrilocale ; la maison et les champs appartiennent aux femmes du clan. TODO : source complémentaire.
+Clans matrilinéaires exogames, regroupés en phratries ; résidence matrilocale : le mari vient vivre dans la maison de sa femme. La maison, les réserves de maïs et les champs appartiennent aux femmes du clan, tandis que les hommes gèrent les rites de leur propre clan. Fred Eggan (1950) a comparé l’organisation sociale des pueblos de l’Ouest (Hopi, Zuñi, Acoma, Laguna) et montré l’importance du groupe de la maison matrilinéaire.
 
 ## Économie
 
@@ -42,7 +50,7 @@ Agriculture en terrain aride (maïs de multiples couleurs, haricots, courges), s
 
 ## Croyances et rites
 
-Le calendrier rituel est dominé par les *katsinam* (kachinas), esprits qui viennent dans les villages une partie de l’année, incarnés par des danseurs masqués ; les figurines de katsina servent à l’éducation des enfants. La danse du serpent est l’un des rites les plus connus. Les Hopi restreignent l’accès des étrangers à leurs cérémonies. TODO : sources.
+Le calendrier rituel est dominé par les *katsinam* (kachinas), esprits liés à la pluie et aux ancêtres, qui viennent dans les villages de la fin de l’hiver au milieu de l’été, incarnés par des danseurs masqués ; la cérémonie Niman marque leur départ. Les figurines de katsina (*tihu*) sculptées dans la racine de peuplier sont données aux enfants pour leur enseigner les esprits. La danse du serpent, où les danseurs tiennent des serpents vivants dans leur bouche, est l’un des rites les plus connus. Les cérémonies d’hiver (Soyal, Wuwtsim) sont réservées aux initiés. Les Hopi restreignent l’accès des étrangers à leurs cérémonies depuis les années 1990. TODO : sources.
 
 ## Culture matérielle
 
