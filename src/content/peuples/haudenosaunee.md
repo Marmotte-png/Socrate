@@ -20,45 +20,61 @@ sources:
     titre: "League of the Ho-dé-no-sau-nee, or Iroquois"
     annee: 1851
     editeur: "Rochester, Sage & Brother"
-derniere_revision: 2026-12-16
+  - auteur: "Fenton, William N."
+    titre: "The Great Law and the Longhouse: A Political History of the Iroquois Confederacy"
+    annee: 1998
+    editeur: "Norman, University of Oklahoma Press"
+  - auteur: "Richter, Daniel K."
+    titre: "The Ordeal of the Longhouse: The Peoples of the Iroquois League in the Era of European Colonization"
+    annee: 1992
+    editeur: "Chapel Hill, University of North Carolina Press"
+  - auteur: "Wallace, Anthony F. C."
+    titre: "The Death and Rebirth of the Seneca"
+    annee: 1970
+    editeur: "New York, Alfred A. Knopf"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Haudenosaunee (« peuple de la maison longue ») forment une confédération de nations (Mohawk, Oneida, Onondaga, Cayuga, Seneca, puis Tuscarora) entre l’État de New York, l’Ontario et le Québec.
+Les Haudenosaunee (« peuple de la maison longue ») forment une confédération de six nations de langues iroquoiennes : Mohawk (Kanien’kehá:ka), Oneida, Onondaga, Cayuga, Seneca, puis Tuscarora. Leurs territoires historiques se trouvent dans l’actuel État de New York ; leurs communautés actuelles se répartissent entre les États-Unis (New York, Wisconsin, Oklahoma) et le Canada (Ontario, Québec). En français, on les appelle souvent Iroquois, exonyme d’origine discutée.
 
 ## Histoire
 
-TODO
+Selon la tradition, la Ligue a été fondée par le Pacificateur (Deganawida) et Hiawatha (Hayenwatha), qui ont fait accepter aux cinq nations la Grande Loi de la paix (*Gayanashagowa*) et mis fin à leurs guerres mutuelles ; la date de cette fondation est très discutée, la plupart des historiens la situant entre le XVᵉ et le XVIᵉ siècle (Fenton, 1998).
+
+Au XVIIᵉ siècle, les Haudenosaunee sont au cœur de la rivalité entre Néerlandais, Anglais et Français. Les épidémies et les guerres liées au commerce des fourrures déciment les populations ; les « guerres de deuil », destinées à capturer des prisonniers pour remplacer les morts, s’intensifient et aboutissent notamment à la dispersion des Wendat (Hurons) en 1649 (Richter, 1992). Les Tuscarora, venus de Caroline, rejoignent la Ligue au début du XVIIIᵉ siècle. La Grande Paix de Montréal (1701) établit une neutralité relative entre puissances coloniales.
+
+La Révolution américaine divise la Ligue : la majorité soutient les Britanniques, Oneida et Tuscarora en partie les insurgés. L’expédition Sullivan (1779) détruit des dizaines de villages. Après la guerre, une partie des Haudenosaunee, menée par Joseph Brant, s’installe sur la rivière Grand (Ontario), tandis que les communautés restées aux États-Unis perdent la plupart de leurs terres par des traités souvent contestés. La crise d’Oka (1990), au Québec, a remis au premier plan les revendications territoriales mohawk. TODO : source dédiée sur la période contemporaine.
 
 ## Organisation sociale
 
-Lewis Henry Morgan (1851) décrit la Ligue et ses institutions ; ses travaux sur la parenté iroquoise ont été fondateurs pour l’anthropologie de la parenté. Les clans y sont matrilinéaires et les mères de clan jouent un rôle dans la désignation des chefs. TODO : source moderne et, de préférence, autochtone.
+La Grande Loi organise un conseil de cinquante chefs (*hoyaneh*), répartis entre les nations, qui se réunit à Onondaga ; les décisions se prennent par consensus. Les chefs sont désignés, et peuvent être destitués, par les mères de clan, qui jouent ainsi un rôle politique majeur (Fenton, 1998). Les gouvernements élus imposés par le Canada et les États-Unis coexistent aujourd’hui, souvent de manière conflictuelle, avec ce système traditionnel.
 
 ## Parenté
 
-TODO
+Les clans (Tortue, Loup, Ours, et d’autres selon les nations) sont matrilinéaires et exogames. Les maisons longues abritaient plusieurs familles apparentées par les femmes, sous l’autorité d’une matrone. Lewis Henry Morgan (1851) a tiré de la terminologie de parenté iroquoise l’un des modèles de sa classification des systèmes de parenté.
 
 ## Économie
 
-TODO
+L’agriculture des « trois sœurs » (maïs, haricots, courges), pratiquée par les femmes, assurait l’essentiel de l’alimentation ; les hommes chassaient, pêchaient et se consacraient à la guerre, au commerce et à la diplomatie. Les villages, fortifiés, se déplaçaient lorsque les sols et le bois s’épuisaient.
 
 ## Croyances et rites
 
-TODO
+Le cycle des cérémonies suit les saisons agricoles (fête des semailles, du maïs vert, des récoltes, du milieu de l’hiver). Au début du XIXᵉ siècle, le prophète seneca Handsome Lake (Ganioda’yo) fonde un mouvement de revitalisation religieuse, le *Gaiwiio* (« Bonne parole »), qui mêle traditions et préceptes nouveaux et reste aujourd’hui la religion de la maison longue (Wallace, 1970). Certaines sociétés de guérison et leurs masques relèvent de savoirs que les Haudenosaunee demandent de ne pas exposer ni publier : Socrate n’en donne pas le détail.
 
 ## Culture matérielle
 
-TODO
+Maisons longues en écorce, poterie, objets en bois et en écorce, ceintures de wampum (perles de coquillage) servant à consigner traités et accords, comme le wampum « à deux rangs » (*Two Row*), qui figure la coexistence de deux peuples. La crosse (*lacrosse*) est d’origine haudenosaunee. TODO : source.
 
 ## Langue
 
-TODO
+Les six langues appartiennent à la famille iroquoienne du Nord. Toutes sont menacées ; le mohawk fait l’objet de programmes de revitalisation importants, notamment par des écoles en immersion. TODO : source.
 
 ## Situation actuelle
 
-TODO.
+TODO : démographie, souveraineté (passeports haudenosaunee, équipe nationale de crosse), revendications territoriales ; sources récentes.
 
 ## Bibliographie
 

@@ -23,45 +23,57 @@ sources:
     annee: 1936
     editeur: "Journal de la Société des Américanistes, vol. 28, n° 2"
     doi: "10.3406/jsa.1936.1942"
-derniere_revision: 2026-12-16
+  - auteur: "Albisetti, César et Venturelli, Angelo Jayme"
+    titre: "Enciclopédia Bororo, vol. 1"
+    annee: 1962
+    editeur: "Campo Grande, Faculdade Dom Aquino de Filosofia, Ciências e Letras, Instituto de Pesquisas Etnográficas"
+  - auteur: "Crocker, Jon Christopher"
+    titre: "Vital Souls: Bororo Cosmology, Natural Symbolism, and Shamanism"
+    annee: 1985
+    editeur: "Tucson, University of Arizona Press"
+  - auteur: "Lévi-Strauss, Claude"
+    titre: "Le Cru et le cuit (Mythologiques, 1)"
+    annee: 1964
+    editeur: "Paris, Plon"
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Boe, appelés Bororo, vivent dans le Mato Grosso, au Brésil. Ils ont été visités par Claude Lévi-Strauss en 1935.
+Les Boe, connus sous le nom de Bororo, vivent dans le Mato Grosso (Brésil), dans plusieurs terres indigènes (Meruri, Sangradouro, Tadarimana, Perigara…), sur une petite partie de leur ancien territoire. Ils sont célèbres en anthropologie pour leurs villages circulaires et leur organisation dualiste, décrits par Claude Lévi-Strauss (1936, 1955), ainsi que pour l’*Enciclopédia Bororo* des missionnaires salésiens (Albisetti et Venturelli, 1962).
 
 ## Histoire
 
-TODO
+Les Bororo affrontent dès le XVIIIᵉ siècle les expéditions des *bandeirantes* et les colons attirés par l’or du Mato Grosso. Au XIXᵉ siècle, des campagnes militaires aboutissent à la « pacification » d’une partie des groupes. Les missionnaires salésiens s’installent au début du XXᵉ siècle (Meruri, Sangradouro) ; Lévi-Strauss (1955) affirme qu’ils cherchent à remplacer le village circulaire par des rangées de maisons, ce qui, selon lui, désorganise la vie sociale. En 1976, à Meruri, le père Rodolfo Lunkenbein et un Bororo, Simão, sont tués par des fermiers lors d’un conflit foncier. TODO : sources historiques dédiées.
 
 ## Organisation sociale
 
-Dans *Tristes Tropiques* (1955), Lévi-Strauss décrit le village circulaire divisé en deux moitiés et en clans matrilinéaires, et le rôle de cette disposition spatiale dans l’organisation sociale. Les missionnaires salésiens auraient selon lui cherché à défaire ce plan. TODO : sources ethnographiques plus complètes (Encyclopédie bororo des salésiens, etc., à vérifier).
+Le village est idéalement un cercle de maisons autour d’une grande maison des hommes (*baito*) et d’une place de danse. Il est divisé en deux moitiés exogames, Ecerae et Tugarege, elles-mêmes composées de clans matrilinéaires, chacun ayant sa place sur le cercle (Lévi-Strauss, 1936). Ces clans possèdent des noms, des ornements et des privilèges rituels. Lévi-Strauss y a vu l’exemple d’une société qui pense son ordre social à travers l’espace.
 
 ## Parenté
 
-TODO
+Les clans et les moitiés se transmettent par les femmes ; un homme épouse une femme de l’autre moitié et va résider dans la maison de son épouse, tout en gardant des obligations rituelles envers son propre clan. TODO : préciser avec Crocker (1985).
 
 ## Économie
 
-TODO
+Chasse, pêche, cueillette et horticulture ; les grandes expéditions collectives de chasse et de pêche sont liées aux rites funéraires. Aujourd’hui, l’économie dépend aussi de l’agriculture, de l’élevage et des emplois salariés. TODO : sources récentes.
 
 ## Croyances et rites
 
-TODO
+Jon Christopher Crocker (1985) analyse la distinction entre les *aroe*, âmes et principes d’ordre associés aux clans, et le *bope*, principe de transformation, de vie et de mort. Les funérailles, qui durent plusieurs semaines, sont le rite central : après une première inhumation, les os du défunt sont nettoyés, peints et ornés de plumes, puis déposés dans une corbeille finalement immergée. Un représentant du mort doit chasser un grand fauve pour venger le défunt. Le premier mythe analysé par Lévi-Strauss dans *Le Cru et le cuit* (1964), le « dénicheur d’oiseaux », est un mythe bororo.
 
 ## Culture matérielle
 
-TODO
+Ornements de plumes (diadèmes, labrets), peintures corporelles au roucou et au charbon, arcs et flèches décorés selon les clans. TODO : source.
 
 ## Langue
 
-TODO
+Le bororo appartient au tronc macro-jê. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+TODO : terres indigènes, démographie, sources récentes.
 
 ## Bibliographie
 

@@ -23,45 +23,45 @@ sources:
     titre: "Tristes Tropiques"
     annee: 1955
     editeur: "Paris, Plon (Terre humaine)"
-derniere_revision: 2026-12-16
+derniere_revision: 2026-12-17
 a_verifier: true
 ---
 
 ## Présentation
 
-Les Nambikwara vivent dans l’ouest du Mato Grosso et au Rondônia, au Brésil. Claude Lévi-Strauss les a rencontrés en 1938, ce qui en fait l’un des peuples les plus cités de l’anthropologie française.
+Les Nambikwara vivent dans l’ouest du Mato Grosso et le sud du Rondônia, au Brésil, entre le plateau des Parecis et la vallée du Guaporé. Le nom désigne un ensemble de groupes (Mamaindê, Negarotê, Halotesu, Wakalitesu, Sararé, et d’autres) parlant des langues apparentées. Claude Lévi-Strauss les a rencontrés en 1938, et les pages qu’il leur consacre dans *Tristes Tropiques* (1955) en ont fait l’un des peuples les plus cités de l’anthropologie française.
 
 ## Histoire
 
-TODO
+Les premiers contacts durables datent de la construction de la ligne télégraphique du Mato Grosso par la commission Rondon (1907-1910), qui apporte aussi des épidémies dévastatrices. Lévi-Strauss (1955) décrit des groupes déjà profondément affectés. À partir des années 1960, l’ouverture de la route BR-364, l’arrivée d’éleveurs et de compagnies agricoles et l’exploitation forestière réduisent leurs territoires et provoquent une nouvelle chute démographique, suivie d’une reprise à la fin du XXᵉ siècle avec la démarcation de plusieurs terres indigènes. TODO : sources dédiées.
 
 ## Organisation sociale
 
-Lévi-Strauss s’intéresse notamment à la chefferie, fondée sur le consentement et la générosité du chef plutôt que sur la contrainte. TODO : situer ces observations (brèves, en 1938) et ajouter des travaux récents.
+Lévi-Strauss (1948) décrit des bandes qui se dispersent en saison sèche et se regroupent en villages en saison des pluies. Le chef y tient son autorité du consentement du groupe, qu’il doit nourrir et satisfaire par sa générosité ; s’il échoue, les familles le quittent pour rejoindre un autre chef. Cette analyse a inspiré les réflexions ultérieures sur le pouvoir dans les sociétés amazoniennes, notamment celles de Pierre Clastres.
 
 ## Parenté
 
-TODO
+Le mariage préférentiel unit des cousins croisés ; un homme appelle « beau-frère » ses cousins croisés, et cette relation sert de modèle à l’alliance entre groupes (Lévi-Strauss, 1948). Le chef pouvait avoir plusieurs épouses. TODO : sources plus récentes.
 
 ## Économie
 
-Lévi-Strauss décrit une alternance saisonnière : villages et jardins en saison des pluies, nomadisme en petites bandes de chasseurs-cueilleurs en saison sèche.
+Alternance saisonnière : jardins de manioc et de maïs pendant la saison des pluies, nomadisme et chasse-cueillette en petites bandes pendant la saison sèche (Lévi-Strauss, 1948 et 1955).
 
 ## Croyances et rites
 
-TODO
+TODO : sources dédiées (chamanisme, initiation féminine, rites funéraires).
 
 ## Culture matérielle
 
-TODO
+Dans le chapitre « Leçon d’écriture » de *Tristes Tropiques*, Lévi-Strauss raconte comment un chef imite l’écriture pour accroître son prestige, et en tire une réflexion sur l’écriture comme instrument de domination, critiquée par Jacques Derrida (*De la grammatologie*, 1967). TODO : objets, habitat, parure.
 
 ## Langue
 
-TODO
+Les langues nambikwara forment une petite famille (nambikwara du Nord, du Sud, et le sabanê, plus éloigné), sans parenté démontrée avec d’autres familles. TODO : source linguistique.
 
 ## Situation actuelle
 
-TODO
+TODO : terres indigènes, pressions agricoles et minières ; sources récentes.
 
 ## Bibliographie
 
