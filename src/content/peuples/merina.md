@@ -17,6 +17,14 @@ sources:
     titre: "Placing the Dead : Tombs, Ancestral Villages and Kinship Organization in Madagascar"
     annee: 1971
     editeur: "Londres, Seminar Press"
+  - auteur: "Bloch, Maurice"
+    titre: "From Blessing to Violence : History and Ideology in the Circumcision Ritual of the Merina of Madagascar"
+    annee: 1986
+    editeur: "Cambridge, Cambridge University Press"
+  - auteur: "Graeber, David"
+    titre: "Lost People : Magic and the Legacy of Slavery in Madagascar"
+    annee: 2007
+    editeur: "Bloomington, Indiana University Press"
 derniere_revision: 2026-12-17
 a_verifier: true
 ---
@@ -30,7 +38,9 @@ Madagascar a été peuplée en partie par des populations venues d’Asie du Sud
 
 ## Organisation sociale
 
-La société ancienne était divisée en nobles (*andriana*), hommes libres (*hova*) et descendants d’esclaves (*andevo*) ; cette distinction pèse encore aujourd’hui, notamment dans le mariage. Bloch (1971) montre que l’appartenance à un groupe de descendance (*foko*) se définit par le tombeau où l’on sera enterré, et par le village ancestral, même pour ceux qui vivent ailleurs.
+La société ancienne était divisée en nobles (*andriana*), hommes libres (*hova*) et esclaves (*andevo*) ; l’esclavage a été aboli par la France en 1896, mais la distinction pèse encore aujourd’hui, notamment dans le mariage, où l’on évite d’épouser un descendant d’esclaves. David Graeber (2007) a étudié ces divisions dans un village de l’Imerina, et la mémoire de l’esclavage et de la sorcellerie qui les entoure.
+
+Bloch (1971) montre que l’appartenance à un groupe de descendance (*foko*) se définit par le tombeau où l’on sera enterré et par le village ancestral (*tanindrazana*), même pour ceux qui vivent loin, en ville ou dans d’autres régions.
 
 ## Parenté
 
@@ -42,7 +52,7 @@ Riziculture irriguée en terrasses et rizières ; capitale administrative et éc
 
 ## Croyances et rites
 
-La majorité des Merina est chrétienne (protestante et catholique), avec le culte des ancêtres. Le *famadihana*, « retournement des morts », consiste à sortir les corps du tombeau familial, à les envelopper de nouveaux linceuls et à danser avec eux ; Bloch (1971) en a fait l’analyse. La circoncision est un rite important. TODO : source.
+La majorité des Merina est chrétienne (protestante et catholique), et le culte des ancêtres (*razana*) y reste central. Le *famadihana*, « retournement des morts », consiste à sortir les corps du tombeau familial, à les envelopper de nouveaux linceuls de soie et à danser avec eux avant de les replacer ; Bloch (1971) y voit la manière dont les morts sont rassemblés dans un groupe unique. La circoncision, analysée par Bloch (1986) sur deux siècles, est un rite qui associe bénédiction des ancêtres et violence symbolique, et qui a été utilisé par la monarchie pour asseoir son autorité.
 
 ## Culture matérielle
 
