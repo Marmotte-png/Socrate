@@ -13,6 +13,14 @@ population:
   source: "Rosstat, recensement de la population de Russie 2020-2021, tome 5 ; Russie seulement ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["pastoralisme", "chamanisme", "nomadisme"]
 peuples_voisins: ["evenks"]
+objets:
+  - nom: "Yourte"
+    description: "Tente démontable à armature de bois couverte de feutre, de forme mongole."
+  - nom: "Thangka et objets de culte bouddhique"
+    description: "Peintures religieuses et statues des monastères, cachées ou détruites à l’époque stalinienne puis restaurées."
+    source: "Humphrey 1983"
+  - nom: "Arbre et bandes de tissu sacrés"
+    description: "Lieux sacrés chamaniques où l’on attache des rubans de couleur en offrande."
 sources:
   - auteur: "Humphrey, Caroline"
     titre: "Karl Marx Collective : Economy, Society and Religion in a Siberian Collective Farm"

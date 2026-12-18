@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["horticulture", "grands-hommes", "terrain-classique", "controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Flûtes sacrées du tambaran"
+    description: "Flûtes jouées dans le secret par les hommes ; leur son est la voix de l’esprit tambaran, caché aux femmes et aux enfants."
+    source: "Tuzin 1976"
+  - nom: "Maison du tambaran"
+    description: "Grande maison cérémonielle à pignon peint, centre des initiations à Ilahita."
+    source: "Tuzin 1976"
+  - nom: "Filets de portage"
+    nom_local: "bilum"
+    description: "Filets tressés par les femmes pour porter les récoltes et les enfants."
 sources:
   - auteur: "Mead, Margaret"
     titre: "Sex and Temperament in Three Primitive Societies"

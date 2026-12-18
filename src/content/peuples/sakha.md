@@ -13,6 +13,16 @@ population:
   source: "Rosstat, recensement de la population de Russie 2020-2021, tome 5 ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["pastoralisme", "chamanisme"]
 peuples_voisins: ["evenks"]
+objets:
+  - nom: "Coupe à koumis"
+    nom_local: "choron"
+    description: "Coupe de bois sculptée à pied, utilisée pour boire le koumis lors de la fête de l’Yhyakh."
+  - nom: "Guimbarde"
+    nom_local: "khomus"
+    description: "Guimbarde de métal, instrument emblématique des Sakha."
+  - nom: "Poteau d’attache des chevaux"
+    nom_local: "serge"
+    description: "Poteau sculpté, dressé lors des rites et des fêtes, symbole de lien avec les esprits."
 sources:
   - auteur: "Jochelson, Waldemar"
     titre: "The Yakut"

@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette", "pastoralisme", "chamanisme", "nomadisme"]
 peuples_voisins: ["sakha", "bouriates"]
+objets:
+  - nom: "Selle de renne"
+    description: "Petite selle posée sur les épaules du renne, monté par les éleveurs et les chasseurs."
+    source: "Anderson 2000"
+  - nom: "Costume de chamane"
+    description: "Costume orné de pendeloques de fer et de représentations d’os et d’oiseaux, qui aidait le chamane dans son voyage."
+  - nom: "Tente conique"
+    description: "Tente de perches couverte d’écorce de bouleau ou de peaux."
 sources:
   - auteur: "Anderson, David G."
     titre: "Identity and Ecology in Arctic Siberia : The Number One Reindeer Brigade"

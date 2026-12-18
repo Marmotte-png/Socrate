@@ -13,6 +13,16 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Tlingit-Haida », qui inclut les Haida, États-Unis seulement"
 tags: ["cote-nord-ouest", "potlatch", "matrilineaire"]
 peuples_voisins: ["kwakwakawakw"]
+objets:
+  - nom: "Couverture chilkat"
+    description: "Couverture tissée en laine de chèvre de montagne et écorce de cèdre, aux motifs d’emblèmes ; un bien sacré de clan (at.óow)."
+    source: "Kan 1989"
+  - nom: "Chapeau de clan"
+    description: "Chapeau de bois sculpté représentant l’animal emblème du clan, sorti lors des potlatchs commémoratifs."
+    source: "Kan 1989"
+  - nom: "Hochet de chaman"
+    description: "Hochet de bois en forme d’oiseau ou d’huîtrier, utilisé par les chamans."
+    source: "de Laguna 1972"
 sources:
   - auteur: "de Laguna, Frederica"
     titre: "Under Mount Saint Elias : The History and Culture of the Yakutat Tlingit"

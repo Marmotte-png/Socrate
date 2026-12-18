@@ -15,6 +15,16 @@ population:
   source: "CIA World Factbook (Soudan du Sud) et Central Statistical Agency d’Éthiopie, recensement 2007 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; pas de recensement récent au Soudan du Sud"
 tags: ["pastoralisme", "lignages-segmentaires", "nilotiques", "societe-sans-etat", "patrilineaire", "terrain-classique"]
 peuples_voisins: ["dinka"]
+objets:
+  - nom: "Lance de pêche et de guerre"
+    description: "Arme et outil de l’homme adulte ; on invoque son « nom de lance » (celui d’un ancêtre du clan) lors des sacrifices et des combats."
+    source: "Evans-Pritchard 1956"
+  - nom: "Bracelets et ornements de perles"
+    description: "Portés par les jeunes gens pour les danses ; ils marquent l’âge et la séduction."
+    source: "Evans-Pritchard 1940"
+  - nom: "Appui-tête"
+    nom_local: "Gaat"
+    description: "Petit tabouret de bois sur lequel les hommes posent la tête pour dormir sans abîmer leur coiffure."
 sources:
   - auteur: "Evans-Pritchard, E. E."
     titre: "The Nuer: A Description of the Modes of Livelihood and Political Institutions of a Nilotic People"

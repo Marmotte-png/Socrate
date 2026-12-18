@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chefferie","patrilineaire","langues-austronesiennes","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Pirogue sacrée"
+    description: "Pirogues des clans, liées aux dieux, réparées et consacrées lors du cycle rituel du « travail des dieux »."
+    source: "Firth 1940"
+  - nom: "Étoffe d’écorce"
+    description: "Étoffe battue servant de vêtement et de présent cérémoniel."
+    source: "Firth 1936"
+  - nom: "Natte"
+    description: "Nattes tressées par les femmes, offertes lors des mariages et des funérailles."
 sources:
   - auteur: "Firth, Raymond"
     titre: "We, the Tikopia: A Sociological Study of Kinship in Primitive Polynesia"

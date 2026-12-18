@@ -15,6 +15,16 @@ population:
   source: "site « Los Achuar de la Amazonía Peruana » (achuarperu.org, consulté 2011) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["amazonie","horticulture","animisme","cosmologie","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Sarbacane"
+    description: "Longue sarbacane et fléchettes enduites de curare pour la chasse aux oiseaux et aux singes."
+    source: "Descola 1986"
+  - nom: "Bière de manioc"
+    nom_local: "nijiamanch"
+    description: "Boisson préparée par les femmes, servie dans des bols de céramique ; partagée lors des visites."
+    source: "Descola 1986"
+  - nom: "Couronne de plumes"
+    description: "Coiffe de plumes de toucan portée par les hommes lors des visites et des fêtes."
 sources:
   - auteur: "Descola, Philippe"
     titre: "La Nature domestique. Symbolisme et praxis dans l’écologie des Achuar"

@@ -12,6 +12,13 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["honneur","societes-paysannes","terrain-classique","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Couverture de laine de Grazalema"
+    description: "Couverture tissée dans les ateliers de laine du village, artisanat ancien de la sierra."
+  - nom: "Image de la Vierge des confréries"
+    description: "Statue portée sur un trône (paso) lors des processions de la Semaine sainte."
+  - nom: "Moulin à huile"
+    description: "Pressoir à olives, au cœur de l’économie agricole."
 sources:
   - auteur: "Pitt-Rivers, Julian"
     titre: "The People of the Sierra"

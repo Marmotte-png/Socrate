@@ -13,6 +13,15 @@ population:
   source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; source exacte non identifiée"
 tags: ["amazonie","chasse-cueillette","horticulture","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Arc et flèches"
+    description: "Seules armes de chasse, que Lévi-Strauss a observées lors de ses séjours en 1938."
+    source: "Lévi-Strauss 1948"
+  - nom: "Hotte"
+    description: "Hotte tressée portée par les femmes lors des déplacements de saison sèche, contenant tous les biens de la famille."
+    source: "Lévi-Strauss 1955"
+  - nom: "Parures de plumes et de coquillages"
+    description: "Ornements de nez, de lèvres et de bras portés par les hommes."
 sources:
   - auteur: "Lévi-Strauss, Claude"
     titre: "La vie familiale et sociale des Indiens Nambikwara"

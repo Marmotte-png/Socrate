@@ -13,6 +13,15 @@ population:
   source: "recensement du Mali (chiffres incohérents entre deux champs de l’article) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["agriculture","cosmologie","terrain-classique","controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Masque kanaga"
+    description: "Masque surmonté d’une double croix, porté lors des danses funéraires (dama) ; l’un des masques africains les plus connus."
+    source: "Griaule 1938"
+  - nom: "Grand masque sirige"
+    description: "Masque en forme de mât de plusieurs mètres, représentant la « maison à étages »."
+    source: "Griaule 1938"
+  - nom: "Togu na"
+    description: "Abri à palabres au toit bas en tiges de mil, où les hommes se réunissent."
 sources:
   - auteur: "Griaule, Marcel"
     titre: "Dieu d’eau. Entretiens avec Ogotemmêli"

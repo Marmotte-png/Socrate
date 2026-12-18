@@ -15,6 +15,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme", "nilotiques", "cosmologie", "terrain-classique", "auteurs-autochtones"]
 peuples_voisins: ["nuer"]
+objets:
+  - nom: "Lance de pêche sacrée"
+    description: "Insigne des « maîtres de la lance de pêche », lignages de prêtres qui invoquent la Divinité pour leur communauté."
+    source: "Lienhardt 1961"
+  - nom: "Corset de perles"
+    description: "Corset de perles de couleur porté par les jeunes hommes ; les couleurs indiquent la classe d’âge."
+  - nom: "Piquet d’attache du bétail"
+    description: "Chaque bœuf est attaché à son piquet dans le camp de bétail ; le bœuf de chant (« bœuf de nom ») d’un homme fait l’objet de poèmes."
+    source: "Lienhardt 1961"
 sources:
   - auteur: "Lienhardt, Godfrey"
     titre: "Divinity and Experience: The Religion of the Dinka"

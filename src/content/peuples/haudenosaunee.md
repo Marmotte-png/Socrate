@@ -16,6 +16,16 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Iroquois », États-Unis seulement, sans le Canada"
 tags: ["matrilineaire","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Ceinture de wampum"
+    description: "Ceinture de perles de coquillage blanches et violettes qui consigne les traités et les lois ; la ceinture Hiawatha représente l’union des Cinq Nations."
+    source: "Fenton 1998"
+  - nom: "Masques de la Société des faux visages"
+    description: "Masques de bois sculptés dans un arbre vivant, utilisés pour soigner ; les Haudenosaunee demandent qu’ils ne soient ni exposés ni vendus."
+    source: "Fenton 1998"
+  - nom: "Maison longue"
+    description: "Grande maison d’écorce abritant plusieurs familles d’un même lignage maternel, devenue le symbole de la confédération."
+    source: "Morgan 1851"
 sources:
   - auteur: "Morgan, Lewis Henry"
     titre: "League of the Ho-dé-no-sau-nee, or Iroquois"

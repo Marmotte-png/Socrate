@@ -12,6 +12,17 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["agriculture", "chamanisme", "patrilineaire"]
 peuples_voisins: []
+objets:
+  - nom: "Tambour de la machi"
+    nom_local: "kultrun"
+    description: "Tambour hémisphérique dont la peau est peinte d’un schéma du monde ; il accompagne les rites de la machi."
+    source: "Bacigalupo 2007"
+  - nom: "Poteau rituel"
+    nom_local: "rewe"
+    description: "Tronc sculpté en marches, sur lequel la machi monte pendant ses rites."
+    source: "Bacigalupo 2007"
+  - nom: "Bijoux en argent"
+    description: "Pectoraux, épingles (tupu) et parures d’argent martelé portés par les femmes."
 sources:
   - auteur: "Faron, Louis C."
     titre: "Mapuche Social Structure : Institutional Reintegration in a Patrilineal Society of Central Chile"

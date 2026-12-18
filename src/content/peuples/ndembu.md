@@ -12,6 +12,17 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire","rites-de-passage","initiation","bantous","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Arbre à lait"
+    description: "L’arbre mudyi, dont la sève blanche évoque le lait maternel, est le symbole central de l’initiation des filles (Nkang’a)."
+    source: "Turner 1967"
+  - nom: "Masques des initiations masculines"
+    nom_local: "makishi"
+    description: "Masques et costumes portés lors de la circoncision des garçons (Mukanda), qui représentent les ancêtres."
+    source: "Turner 1967"
+  - nom: "Corbeille de divination"
+    description: "Corbeille contenant une vingtaine d’objets symboliques ; le devin la secoue et interprète ceux qui remontent en surface."
+    source: "Turner 1968"
 sources:
   - auteur: "Turner, Victor W."
     titre: "Schism and Continuity in an African Society: A Study of Ndembu Village Life"

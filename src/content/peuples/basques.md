@@ -12,6 +12,13 @@ population:
   source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; total non sourcé"
 tags: ["minorite-linguistique","societes-paysannes","europe"]
 peuples_voisins: ["bearnais"]
+objets:
+  - nom: "Stèle discoïdale"
+    description: "Stèle funéraire en forme de disque sur un pied, gravée de croix et de motifs solaires."
+  - nom: "Makila"
+    description: "Bâton de marche en néflier, gravé et à pommeau métallique, qui contient souvent une pointe cachée ; objet d’honneur offert en cadeau."
+  - nom: "Chistera"
+    description: "Gant d’osier allongé utilisé pour lancer la pelote à grande vitesse."
 sources:
   - auteur: "Caro Baroja, Julio"
     titre: "Los Vascos"

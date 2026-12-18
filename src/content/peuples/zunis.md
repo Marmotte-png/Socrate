@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire", "agriculture", "cosmologie", "terrain-classique"]
 peuples_voisins: ["hopi", "dine"]
+objets:
+  - nom: "Fétiches sculptés"
+    description: "Petites figures animales en pierre (ours, blaireau, aigle) liées aux directions et aux pouvoirs de guérison."
+  - nom: "Bijoux en argent et turquoise"
+    description: "Bijoux en argent sertis de turquoises disposées en motifs fins (petit point, needlepoint), spécialité zuñie."
+  - nom: "Masques du Shalako"
+    description: "Grands masques des messagers des dieux, qui visitent les maisons lors de la cérémonie du Shalako en hiver."
+    source: "Benedict 1934"
 sources:
   - auteur: "Benedict, Ruth"
     titre: "Patterns of Culture"

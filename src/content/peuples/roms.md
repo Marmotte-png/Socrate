@@ -15,6 +15,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["minorite-linguistique","nomadisme","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Roulotte"
+    description: "Voiture à cheval des familles itinérantes, remplacée par la caravane au XXe siècle."
+    source: "Okely 1983"
+  - nom: "Chaudrons de cuivre"
+    description: "Récipients fabriqués et réparés par les Kalderash, dont le nom vient de ce métier de chaudronnier."
+    source: "Williams 1984"
+  - nom: "Drapeau rom"
+    description: "Drapeau bleu et vert à roue rouge, adopté au premier Congrès mondial rom en 1971."
 sources:
   - auteur: "Stewart, Michael"
     titre: "The Time of the Gypsies"

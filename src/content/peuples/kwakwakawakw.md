@@ -16,6 +16,16 @@ population:
   source: "Recensement du Canada 2016 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["potlatch","echange","cote-nord-ouest","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Plaque de cuivre"
+    nom_local: "tlakwa"
+    description: "Plaque de cuivre en forme de bouclier, d’une grande valeur ; elle était vendue, offerte ou brisée lors des potlatchs pour affirmer le rang."
+    source: "Boas 1897"
+  - nom: "Masques à transformation"
+    description: "Masques articulés qui s’ouvrent pendant la danse pour révéler un second visage, humain ou animal."
+    source: "Boas 1897"
+  - nom: "Mâts sculptés"
+    description: "Poteaux de bois de cèdre sculptés des emblèmes du numaym, devant les maisons ou à l’intérieur."
 sources:
   - auteur: "Boas, Franz"
     titre: "The Social Organization and the Secret Societies of the Kwakiutl Indians"

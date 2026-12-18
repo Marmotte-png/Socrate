@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["bantous", "chefferie", "agriculture", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Barque royale"
+    nom_local: "Nalikwanda"
+    description: "Grande barque peinte de rayures noires et blanches, avec un éléphant sur le pont, qui transporte le roi lors du Kuomboka."
+  - nom: "Tambours royaux"
+    description: "Les tambours maoma annoncent le départ du Kuomboka et symbolisent la royauté."
+  - nom: "Vannerie"
+    description: "Paniers et plateaux tressés, artisanat réputé de la plaine du Zambèze."
 sources:
   - auteur: "Gluckman, Max"
     titre: "The Judicial Process among the Barotse of Northern Rhodesia"

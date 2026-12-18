@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["initiation","grands-hommes","horticulture","patrilineaire","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Barres de sel végétal"
+    description: "Barres de sel tirées de la cendre d’une plante cultivée, qui servaient de monnaie dans les échanges avec les voisins."
+    source: "Godelier 1982"
+  - nom: "Maison cérémonielle"
+    nom_local: "tsimia"
+    description: "Grande maison construite par toute la tribu pour les initiations masculines."
+    source: "Godelier 1982"
+  - nom: "Herminette de pierre"
+    description: "Lame de pierre emmanchée, remplacée par les outils d’acier après le contact."
 sources:
   - auteur: "Godelier, Maurice"
     titre: "La Production des grands hommes. Pouvoir et domination masculine chez les Baruya de Nouvelle-Guinée"

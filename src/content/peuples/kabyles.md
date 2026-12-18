@@ -12,6 +12,14 @@ population:
   source: "estimations linguistiques (Encyclopédie Wiley Blackwell ; rapport du Comité consultatif pour la promotion des langues régionales, 2013, pour la France) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; chiffres débattus, pas de recensement ethnique en Algérie"
 tags: ["agriculture","patrilineaire","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Poterie peinte"
+    description: "Poterie modelée à la main par les femmes et peinte de motifs géométriques rouges et noirs."
+  - nom: "Bijoux en argent émaillé"
+    description: "Fibules, bracelets et diadèmes d’argent ornés d’émaux et de corail, notamment des Aït Yenni."
+  - nom: "Métier à tisser vertical"
+    description: "Bourdieu (1980) en analyse la place dans la maison kabyle : il est associé au mur de la lumière et à l’honneur."
+    source: "Bourdieu 1980"
 sources:
   - auteur: "Bourdieu, Pierre"
     titre: "Esquisse d’une théorie de la pratique, précédé de Trois études d’ethnologie kabyle"

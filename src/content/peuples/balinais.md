@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["agriculture", "cosmologie", "langues-austronesiennes", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Kriss"
+    description: "Poignard à lame ondulée, objet de pouvoir hérité, utilisé dans certaines danses rituelles."
+  - nom: "Gamelan"
+    description: "Orchestre de gongs, de métallophones et de tambours qui accompagne les rites et les danses."
+    source: "Bateson et Mead 1942"
+  - nom: "Offrande en feuilles de palmier"
+    nom_local: "canang sari"
+    description: "Petit panier de feuilles garni de fleurs et de riz, déposé chaque jour pour les dieux et les esprits."
 sources:
   - auteur: "Geertz, Clifford"
     titre: "Negara : The Theatre State in Nineteenth-Century Bali"

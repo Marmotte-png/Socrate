@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","societe-sans-etat","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Autel des ancêtres"
+    description: "Petits autels de terre ou de pierre dans l’enclos familial, où l’on fait des sacrifices aux ancêtres de la lignée."
+    source: "Fortes 1959"
+  - nom: "Autel de la Terre"
+    description: "Bosquets et lieux sacrés liés à la Terre, gardés par des prêtres (tendaana) issus des lignages autochtones."
+    source: "Fortes 1945"
+  - nom: "Greniers"
+    description: "Greniers de terre crue où l’on conserve le mil ; leur contrôle par le chef de famille exprime son autorité."
 sources:
   - auteur: "Fortes, Meyer"
     titre: "The Dynamics of Clanship among the Tallensi"

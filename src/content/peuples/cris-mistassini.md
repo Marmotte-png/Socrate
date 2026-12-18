@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette", "animisme", "cosmologie"]
 peuples_voisins: ["inuit"]
+objets:
+  - nom: "Omoplate de divination"
+    description: "Omoplate de caribou ou de porc-épic posée sur les braises : les fissures indiquent où trouver le gibier."
+    source: "Tanner 1979"
+  - nom: "Raquettes"
+    description: "Raquettes à neige de bois et de babiche, indispensables aux déplacements d’hiver dans la forêt boréale."
+  - nom: "Tente tremblante"
+    description: "Petite tente rituelle où le chamane communique avec les esprits ; elle tremble quand ils arrivent."
+    source: "Tanner 1979"
 sources:
   - auteur: "Tanner, Adrian"
     titre: "Bringing Home Animals : Religious Ideology and Mode of Production of the Mistassini Cree Hunters"

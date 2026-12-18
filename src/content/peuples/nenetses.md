@@ -12,6 +12,17 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme", "nomadisme", "chamanisme"]
 peuples_voisins: ["sames"]
+objets:
+  - nom: "Tente conique"
+    nom_local: "tchoum"
+    description: "Tente de perches et de peaux de renne, démontée et transportée à chaque déplacement."
+    source: "Stammler 2005"
+  - nom: "Traîneau"
+    description: "Traîneaux tirés par des rennes ; un traîneau sacré transporte les objets religieux de la famille."
+    source: "Golovnev et Osherenko 1999"
+  - nom: "Manteau de peau de renne"
+    nom_local: "malitsa"
+    description: "Vêtement d’hiver porté fourrure à l’intérieur, avec capuche et moufles intégrées."
 sources:
   - auteur: "Golovnev, Andrei V. et Osherenko, Gail"
     titre: "Siberian Survival : The Nenets and Their Story"

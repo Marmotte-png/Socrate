@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme", "cosmologie", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Laiterie sacrée"
+    description: "Bâtiment à toit en demi-tonneau, à la fois laiterie et temple, où le laitier-prêtre traite le lait des buffles sacrés."
+    source: "Rivers 1906"
+  - nom: "Arc et flèche du rite de paternité"
+    description: "En donnant un arc et une flèche symboliques à une femme enceinte, un homme devient le père social de l’enfant."
+    source: "Rivers 1906"
+  - nom: "Châle brodé"
+    nom_local: "poothkuly"
+    description: "Châle blanc brodé de motifs rouges et noirs par les femmes."
 sources:
   - auteur: "Rivers, W. H. R."
     titre: "The Todas"

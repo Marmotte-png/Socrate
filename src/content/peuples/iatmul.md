@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["initiation", "rites-de-passage", "terrain-classique"]
 peuples_voisins: ["arapesh"]
+objets:
+  - nom: "Maison cérémonielle"
+    description: "Grande maison des hommes à pignons élevés, ornés de visages sculptés."
+    source: "Bateson 1936"
+  - nom: "Tambour à fente"
+    description: "Tambour géant creusé dans un tronc, dont les rythmes appellent les ancêtres et annoncent les événements."
+    source: "Bateson 1936"
+  - nom: "Crochet à suspendre"
+    description: "Crochet de bois sculpté pour suspendre la nourriture hors de portée des rats, souvent orné d’une figure d’ancêtre."
 sources:
   - auteur: "Bateson, Gregory"
     titre: "Naven"

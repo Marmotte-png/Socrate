@@ -15,6 +15,15 @@ population:
   source: "Encyclopædia Britannica, article « Zande » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["sorcellerie","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Oracle du poison"
+    description: "Poison (benge) donné à des poulets : leur mort ou leur survie répond par oui ou par non aux questions sur la sorcellerie. C’est l’oracle le plus autorisé."
+    source: "Evans-Pritchard 1937"
+  - nom: "Planche à frotter"
+    description: "Petit oracle portatif en bois : une partie mobile glisse ou colle sur la planche selon la réponse ; moins fiable que le poison."
+    source: "Evans-Pritchard 1937"
+  - nom: "Harpe arquée"
+    description: "Harpe à cinq cordes dont le manche est souvent sculpté d’une tête humaine, très présente dans les collections des musées."
 sources:
   - auteur: "Evans-Pritchard, E. E."
     titre: "Witchcraft, Oracles and Magic among the Azande"

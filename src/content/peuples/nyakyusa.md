@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["bantous", "rites-de-passage", "chefferie", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Maisons décorées"
+    description: "Maisons à murs de bambou et d’argile, aux façades ornées, dans les villages de classe d’âge."
+    source: "Wilson 1951"
+  - nom: "Houe"
+    description: "Outil essentiel de l’agriculture intensive des bananeraies et des champs de millet."
+  - nom: "Bétail de la compensation matrimoniale"
+    description: "Les vaches données pour une épouse circulent entre générations et sont au cœur des tensions entre pères et fils."
+    source: "Wilson 1951"
 sources:
   - auteur: "Wilson, Monica"
     titre: "Good Company : A Study of Nyakyusa Age-Villages"

@@ -15,6 +15,17 @@ population:
   source: "Statistique Canada (recensement 2021) et autres statistiques nationales ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["chasse-cueillette","chamanisme","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Kayak"
+    description: "Embarcation individuelle de peau tendue sur une armature, pour la chasse aux phoques et au caribou dans l’eau."
+    source: "Boas 1888"
+  - nom: "Harpon à tête détachable"
+    description: "La tête se détache et reste dans l’animal, retenue par une ligne ; invention clé de la chasse aux mammifères marins."
+    source: "Boas 1888"
+  - nom: "Lampe à huile"
+    nom_local: "qulliq"
+    description: "Lampe en pierre ollaire brûlant de la graisse de phoque, qui chauffe, éclaire et sert à cuire ; tenue par les femmes."
+    source: "Boas 1888"
 sources:
   - auteur: "Mauss, Marcel (avec Beuchat, Henri)"
     titre: "Essai sur les variations saisonnières des sociétés eskimos. Étude de morphologie sociale"

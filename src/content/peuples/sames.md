@@ -15,6 +15,16 @@ population:
   source: "Samiskt informationscentrum, « Sámi in Sweden » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; pas de définition statistique commune entre pays"
 tags: ["pastoralisme","minorite-linguistique","nomadisme","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Tambour du noaidi"
+    description: "Tambour peint de figures (dieux, animaux, humains), utilisé par le chamane ; beaucoup ont été confisqués par les missionnaires."
+  - nom: "Vêtement traditionnel"
+    nom_local: "gákti"
+    description: "Tunique dont les couleurs et la coupe indiquent la région et la famille."
+    source: "Lehtola 2002"
+  - nom: "Tente"
+    nom_local: "lavvu"
+    description: "Tente conique démontable des éleveurs de rennes."
 sources:
   - auteur: "Ingold, Tim"
     titre: "The Skolt Lapps Today"

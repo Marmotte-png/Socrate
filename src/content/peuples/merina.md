@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["agriculture", "rites-de-passage", "langues-austronesiennes", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Linceul de soie"
+    nom_local: "lambamena"
+    description: "Étoffe de soie sauvage enveloppant les morts ; on la renouvelle lors du famadihana."
+    source: "Bloch 1971"
+  - nom: "Tombeau familial"
+    description: "Tombeau collectif en pierre, souvent plus solide que les maisons, qui définit l’appartenance au groupe de descendance."
+    source: "Bloch 1971"
+  - nom: "Lamba"
+    description: "Grande étoffe drapée sur les épaules, vêtement traditionnel des hautes terres."
 sources:
   - auteur: "Bloch, Maurice"
     titre: "Placing the Dead : Tombs, Ancestral Villages and Kinship Organization in Madagascar"

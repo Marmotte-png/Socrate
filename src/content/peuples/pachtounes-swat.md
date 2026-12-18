@@ -12,6 +12,17 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["honneur", "agriculture", "patrilineaire", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Maison des hommes"
+    nom_local: "hujra"
+    description: "Salle de réception où le khan reçoit et nourrit ses partisans ; c’est l’instrument même de son pouvoir."
+    source: "Barth 1959"
+  - nom: "Fusil"
+    description: "Symbole de l’honneur et de l’autonomie de l’homme pachtoune ; il accompagne la vengeance et la défense de la maison."
+    source: "Lindholm 1982"
+  - nom: "Natte et lit de corde"
+    nom_local: "charpai"
+    description: "Lit de bois tressé de cordes, mobilier essentiel de la maison et de la hujra."
 sources:
   - auteur: "Barth, Fredrik"
     titre: "Political Leadership among Swat Pathans"

@@ -12,6 +12,15 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["horticulture", "chasse-cueillette", "langues-austronesiennes", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Parure de bec de calao"
+    description: "Ornement porté par les hommes qui ont pris une tête, signe de leur passage à l’âge adulte."
+    source: "Rosaldo 1980"
+  - nom: "Couteau à lame large"
+    description: "Couteau de chasse et de débroussaillage, porté à la ceinture."
+  - nom: "Maison sur pilotis"
+    description: "Maison de bois et de bambou surélevée, abritant plusieurs familles apparentées."
+    source: "Rosaldo 1980"
 sources:
   - auteur: "Rosaldo, Michelle Z."
     titre: "Knowledge and Passion : Ilongot Notions of Self and Social Life"

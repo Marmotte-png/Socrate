@@ -13,6 +13,14 @@ population:
   source: "INSEE, populations légales des régions 2017 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; nombre d’habitants, pas une mesure d’identité bretonne"
 tags: ["minorite-linguistique","societes-paysannes","auteurs-autochtones","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Coiffe bigoudène"
+    description: "Haute coiffe de dentelle des femmes du pays bigouden, qui a grandi jusqu’à plus de 30 cm au XXe siècle."
+    source: "Hélias 1975"
+  - nom: "Biniou et bombarde"
+    description: "Couple d’instruments (cornemuse et hautbois) qui accompagne les danses."
+  - nom: "Calvaire"
+    description: "Croix monumentale de granite sculptée de scènes de la Passion, dans les enclos paroissiaux."
 sources:
   - auteur: "Hélias, Pierre-Jakez"
     titre: "Le Cheval d’orgueil. Mémoires d’un Breton du pays bigouden"

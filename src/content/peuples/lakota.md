@@ -13,6 +13,17 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Sioux », qui inclut aussi Dakota et Nakota, États-Unis seulement"
 tags: ["chasse-cueillette", "nomadisme", "cosmologie"]
 peuples_voisins: ["cheyennes"]
+objets:
+  - nom: "Pipe sacrée"
+    nom_local: "čhaŋnúŋpa"
+    description: "Pipe au fourneau de catlinite, apportée selon la tradition par la Femme Bison Blanc ; elle accompagne toutes les prières."
+    source: "Powers 1977"
+  - nom: "Calendrier d’hiver"
+    nom_local: "waníyetu wówapi"
+    description: "Peau peinte où chaque hiver est représenté par une image rappelant l’événement marquant de l’année."
+  - nom: "Chemise de la Ghost Dance"
+    description: "Chemise peinte censée protéger des balles, portée en 1890 lors du mouvement de la danse des Esprits."
+    source: "Ostler 2004"
 sources:
   - auteur: "Powers, William K."
     titre: "Oglala Religion"
