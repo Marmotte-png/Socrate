@@ -50,6 +50,14 @@ sources:
     editeur: "New York, Pantheon Books (Bollingen Series)"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "dine-mere-enfant.jpg"
+    alt: "Femme navajo portant son enfant dans un porte-bébé sur le dos"
+    legende: "Femme navajo et son enfant, vers 1890"
+    auteur: "Ben Wittick, Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/2089107"
 ---
 
 ## Présentation

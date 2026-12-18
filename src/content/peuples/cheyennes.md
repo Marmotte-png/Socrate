@@ -61,6 +61,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/chey1247"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "cheyennes-wolf-robe.jpg"
+    alt: "Portrait en pied du chef cheyenne Wolf Robe, médaille de paix au cou"
+    legende: "Le chef cheyenne du Sud Wolf Robe (Ho’néhevotoomáhe), 1898"
+    auteur: "Frank A. Rinehart, Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/3918623"
 ---
 ## Présentation
 

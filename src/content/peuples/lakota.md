@@ -67,6 +67,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/lako1247"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "lakota-femme-kasebier.jpg"
+    alt: "Portrait en buste d’une femme sioux"
+    legende: "« Une Sioux », héliogravure parue en 1901"
+    auteur: "Gertrude Käsebier, Museum für Kunst und Gewerbe Hamburg"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "http://sammlungonline.mkg-hamburg.de/de/object/Eine+Sioux-Indianerin/P1988.H.185/mkg-e00128763"
 ---
 ## Présentation
 

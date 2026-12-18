@@ -76,6 +76,14 @@ sources:
     editeur: "Paris, Seuil"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "kabyles-femme.jpg"
+    alt: "Portrait d’une femme kabyle, un voile sur la tête"
+    legende: "« Femme kabyle », photographie ancienne"
+    auteur: "Vänersborgs museum"
+    licence: "CC BY-SA 4.0"
+    licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+    source: "http://digitaltmuseum.se/011015260592"
 ---
 
 ## Présentation

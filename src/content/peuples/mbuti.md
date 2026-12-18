@@ -39,6 +39,14 @@ sources:
     editeur: "Berkeley, University of California Press"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "mbuti-efe-1935.jpg"
+    alt: "Groupe d’Efe de l’Ituri posant en lisière de forêt"
+    legende: "Efe de l’Ituri (voisins des Mbuti, autre groupe de chasseurs-cueilleurs de la forêt) avec l’ethnologue Martin Gusinde, 1935"
+    auteur: "Världskulturmuseet (Göteborg)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-vkm/web/object/1935259"
 ---
 
 ## Présentation

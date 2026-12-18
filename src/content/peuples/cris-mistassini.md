@@ -41,6 +41,14 @@ sources:
     editeur: "Boston, Allyn and Bacon"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "cris-tente.jpg"
+    alt: "Carte postale ancienne : personne crie debout devant une tente conique"
+    legende: "« Cree-indian med tält », carte postale ancienne (Cris, pas forcément de Mistissini)"
+    auteur: "Montreal Import Co, Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/2876057"
 ---
 ## Présentation
 

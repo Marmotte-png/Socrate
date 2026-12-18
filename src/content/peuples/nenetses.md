@@ -43,6 +43,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/nene1249"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "nenetses-gravure-1776.jpg"
+    alt: "Gravure colorée d’une femme samoyède en manteau de fourrure"
+    legende: "« Femme samoyède », gravure vers 1776"
+    auteur: "Christoph Melchior Roth, Estonian History Museum"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://www.muis.ee/museaalView/2563812"
 ---
 ## Présentation
 

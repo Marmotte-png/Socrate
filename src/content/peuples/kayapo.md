@@ -36,6 +36,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/kaya1330"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "kayapo-danseurs.jpg"
+    alt: "Deux hommes kayapo parés pour la danse"
+    legende: "Deux Kayapo parés pour la danse, vers 1908"
+    auteur: "Wilhelm Kissenberth, Världskulturmuseet (Göteborg)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-vkm/web/object/112428"
 ---
 ## Présentation
 

@@ -45,6 +45,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/achu1248"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "achuar-karsten-1917.jpg"
+    alt: "Groupe d’Achuar posant en tenue quotidienne devant la forêt"
+    legende: "Achuar photographiés par l’expédition de Rafael Karsten, 1917"
+    auteur: "Rafael Karsten, Finnish Heritage Agency"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "http://museovirasto.finna.fi/Record/museovirasto.E3146AC1AF020B70831AF304BDE74300"
 ---
 
 ## Présentation
