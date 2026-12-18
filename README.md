@@ -1,7 +1,7 @@
 # Socrate
 
 **Socrate** est une encyclopédie ethnologique libre, en français, écrite collectivement.
-Chaque peuple a sa fiche en Markdown, sourcée et relue.
+Chaque peuple a sa fiche en Markdown, sourcée et ouverte à la relecture.
 
 🌍 Site : https://marmotte-png.github.io/Socrate/
 
