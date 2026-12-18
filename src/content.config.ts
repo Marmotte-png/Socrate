@@ -21,6 +21,13 @@ const source = z
     note: z.string().optional(),
   });
 
+const objet = z.object({
+  nom: z.string().min(1),
+  nom_local: z.string().optional(),
+  description: z.string().min(1),
+  source: z.string().optional(),
+});
+
 const population = z
   .object({
     nombre: z.number().int().positive().optional(),
@@ -49,6 +56,7 @@ const peuples = defineCollection({
     population,
     tags: z.array(z.string().regex(/^[a-z0-9-]+$/, 'tag : minuscules, chiffres et tirets uniquement')).default([]),
     peuples_voisins: z.array(z.string()).default([]),
+    objets: z.array(objet).default([]),
     sources: z.array(source).min(1, 'au moins une source est obligatoire'),
     derniere_revision: z.coerce.date(),
     a_verifier: z.boolean().default(false),

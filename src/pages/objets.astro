@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import { tousLesPeuples } from '../lib/peuples';
+import { REGIONS } from '../lib/regions';
+import { lien } from '../lib/url';
+
+const fiches = (await tousLesPeuples()).filter((f) => f.data.objets.length > 0);
+const parRegion = REGIONS.map((r) => ({
+  region: r,
+  fiches: fiches.filter((f) => f.data.region === r).sort((a, b) => a.data.nom.localeCompare(b.data.nom, 'fr')),
+})).filter((g) => g.fiches.length > 0);
+const total = fiches.reduce((n, f) => n + f.data.objets.length, 0);
+---
+<Base titre="Objets" description="Les objets associés aux peuples décrits dans Socrate.">
+  <h1>Objets</h1>
+  <p class="prose">
+    {total} objets liés à la vie, aux rites ou à l’histoire des peuples décrits, classés par région.
+    Chaque objet renvoie à sa fiche, où se trouvent les sources.
+  </p>
+  {parRegion.map((g) => (
+    <section>
+      <h2>{g.region}</h2>
+      {g.fiches.map((f) => (
+        <div class="objets-peuple">
+          <h3><a href={lien(`/peuples/${f.id}/`)}>{f.data.nom}</a></h3>
+          <ul>
+            {f.data.objets.map((o) => (
+              <li><strong>{o.nom}</strong>{o.nom_local && <> (<i lang="und">{o.nom_local}</i>)</>} : {o.description}</li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </section>
+  ))}
+</Base>
