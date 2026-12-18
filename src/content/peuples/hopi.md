@@ -17,6 +17,13 @@ objets:
   - nom: "Figurine de katsina"
     nom_local: "tihu"
     description: "Figurine sculptée dans la racine de peuplier et peinte, donnée aux enfants pour leur apprendre à reconnaître les katsinam."
+    image:
+      fichier: "hopi-figurine-de-katsina.jpg"
+      alt: "Figurine de katsina peinte"
+      legende: "Tihu de l’Ogre blanc, Hopi, vers 1900, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/717591"
   - nom: "Poterie de Sikyatki"
     description: "Poterie jaune décorée de motifs rouges et noirs, renouvelée vers 1900 par la potière Nampeyo à partir d’anciens tessons."
   - nom: "Plateau de vannerie"

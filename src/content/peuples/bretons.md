@@ -21,6 +21,15 @@ objets:
     description: "Couple d’instruments (cornemuse et hautbois) qui accompagne les danses."
   - nom: "Calvaire"
     description: "Croix monumentale de granite sculptée de scènes de la Passion, dans les enclos paroissiaux."
+  - nom: "Coiffe de dentelle"
+    description: "Coiffe féminine de dentelle blanche ; chaque « pays » de Bretagne avait la sienne."
+    image:
+      fichier: "bretons-coiffe-de-dentelle.jpg"
+      alt: "Coiffe bretonne de dentelle blanche"
+      legende: "Coiffe de femme bretonne, vers 1890-1910, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/157189"
 sources:
   - auteur: "Hélias, Pierre-Jakez"
     titre: "Le Cheval d’orgueil. Mémoires d’un Breton du pays bigouden"

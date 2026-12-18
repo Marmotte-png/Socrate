@@ -26,6 +26,15 @@ objets:
     nom_local: "qulliq"
     description: "Lampe en pierre ollaire brûlant de la graisse de phoque, qui chauffe, éclaire et sert à cuire ; tenue par les femmes."
     source: "Boas 1888"
+  - nom: "Figurine d’ivoire"
+    description: "Petite figure de plongeon (oiseau aquatique) en ivoire de morse, de la culture de Thulé, ancêtre des Inuit."
+    image:
+      fichier: "inuit-figurine-divoire.jpg"
+      alt: "Figurine d’oiseau en ivoire jauni"
+      legende: "Plongeon en ivoire, Inuit (Thulé), Xe-XVIe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/309551"
 sources:
   - auteur: "Mauss, Marcel (avec Beuchat, Henri)"
     titre: "Essai sur les variations saisonnières des sociétés eskimos. Étude de morphologie sociale"

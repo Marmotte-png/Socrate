@@ -22,6 +22,13 @@ objets:
     source: "Bloch 1971"
   - nom: "Lamba"
     description: "Grande étoffe drapée sur les épaules, vêtement traditionnel des hautes terres."
+    image:
+      fichier: "merina-lamba.jpg"
+      alt: "Étoffe tissée à rayures et motifs"
+      legende: "Lamba akotifahana, royaume merina, XIXe siècle, Cleveland Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://clevelandart.org/art/2025.272"
 sources:
   - auteur: "Bloch, Maurice"
     titre: "Placing the Dead : Tombs, Ancestral Villages and Kinship Organization in Madagascar"

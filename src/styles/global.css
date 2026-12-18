@@ -157,3 +157,5 @@ html { scroll-behavior: smooth; }
 .image-objet.petite { width: 8rem; }
 .objets dd::after, .objets-peuple li::after { content: ""; display: block; clear: both; }
 @media (max-width: 40rem) { .image-objet, .image-objet.petite { float: none; width: 100%; max-width: 20rem; margin: 0.5rem 0; } }
+.image-objet.petite img { max-height: 8rem; object-fit: contain; background: var(--fond); }
+.image-objet img { max-height: 20rem; object-fit: contain; }

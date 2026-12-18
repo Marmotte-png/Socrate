@@ -24,6 +24,13 @@ objets:
   - nom: "Masques à transformation"
     description: "Masques articulés qui s’ouvrent pendant la danse pour révéler un second visage, humain ou animal."
     source: "Boas 1897"
+    image:
+      fichier: "kwakwakawakw-masques-a-transformation.jpg"
+      alt: "Masque à transformation en forme de baleine"
+      legende: "Masque à transformation (baleine), XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/312626"
   - nom: "Mâts sculptés"
     description: "Poteaux de bois de cèdre sculptés des emblèmes du numaym, devant les maisons ou à l’intérieur."
 sources:

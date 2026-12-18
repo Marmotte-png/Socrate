@@ -14,13 +14,15 @@ interface Props {
   petite?: boolean;
 }
 const { image, petite = false } = Astro.props;
+const hote = new URL(image.source).hostname;
+const origine = hote.includes('wikimedia') ? 'Wikimedia Commons' : 'notice du musée';
 ---
 <figure class:list={['image-objet', { petite }]}>
   <img src={lien(`/images/objets/${image.fichier}`)} alt={image.alt} loading="lazy" decoding="async" />
   <figcaption>
     {image.legende && <>{image.legende}. </>}
     {image.auteur && <>{image.auteur}, </>}
-    {image.licence_url ? <a href={image.licence_url}>{image.licence}</a> : image.licence},
-    via <a href={image.source}>Wikimedia Commons</a>.
+    {image.licence_url ? <a href={image.licence_url}>{image.licence}</a> : image.licence},{' '}
+    <a href={image.source}>{origine}</a>.
   </figcaption>
 </figure>

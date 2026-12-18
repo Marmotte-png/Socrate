@@ -20,6 +20,15 @@ objets:
   - nom: "Métier à tisser vertical"
     description: "Bourdieu (1980) en analyse la place dans la maison kabyle : il est associé au mur de la lumière et à l’honneur."
     source: "Bourdieu 1980"
+  - nom: "Flissa"
+    description: "Long poignard ou sabre droit à lame fine, arme traditionnelle des Kabyles (Iflissen)."
+    image:
+      fichier: "kabyles-flissa.jpg"
+      alt: "Long poignard droit et son fourreau"
+      legende: "Flissa et fourreau, Kabylie, XVIIIe-XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/24982"
 sources:
   - auteur: "Bourdieu, Pierre"
     titre: "Esquisse d’une théorie de la pratique, précédé de Trois études d’ethnologie kabyle"

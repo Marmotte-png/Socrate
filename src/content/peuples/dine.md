@@ -22,6 +22,13 @@ objets:
   - nom: "Tapis tissé"
     description: "Tapis de laine tissés par les femmes sur un métier vertical ; l’art du tissage est associé à la Femme Araignée."
     source: "Witherspoon 1977"
+    image:
+      fichier: "dine-tapis-tisse.jpg"
+      alt: "Couverture navajo à rayures noires, blanches et rouges"
+      legende: "Couverture de chef, Diné, 1855-1860, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/823659"
   - nom: "Hogan"
     description: "Maison octogonale ou conique en rondins et terre, dont la porte s’ouvre à l’est ; elle sert aussi aux cérémonies."
 sources:

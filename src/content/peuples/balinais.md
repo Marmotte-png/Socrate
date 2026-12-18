@@ -15,6 +15,13 @@ peuples_voisins: []
 objets:
   - nom: "Kriss"
     description: "Poignard à lame ondulée, objet de pouvoir hérité, utilisé dans certaines danses rituelles."
+    image:
+      fichier: "balinais-kriss.jpg"
+      alt: "Kriss balinais à poignée dorée sculptée"
+      legende: "Kriss et fourreau, poignée figurant Batara Bayu, Bali, XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/23017"
   - nom: "Gamelan"
     description: "Orchestre de gongs, de métallophones et de tambours qui accompagne les rites et les danses."
     source: "Bateson et Mead 1942"

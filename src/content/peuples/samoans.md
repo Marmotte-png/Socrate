@@ -21,6 +21,13 @@ objets:
     nom_local: "tanoa"
     description: "Grand bol de bois à pieds où l’on prépare le kava servi aux chefs."
     source: "Shore 1982"
+    image:
+      fichier: "samoans-bol-a-kava.jpg"
+      alt: "Grand bol de bois à pieds"
+      legende: "Bol à kava, Samoa ou Fidji, XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/313657"
   - nom: "Étoffe d’écorce"
     nom_local: "siapo"
     description: "Étoffe battue, peinte de motifs géométriques."

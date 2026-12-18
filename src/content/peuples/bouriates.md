@@ -21,6 +21,15 @@ objets:
     source: "Humphrey 1983"
   - nom: "Arbre et bandes de tissu sacrés"
     description: "Lieux sacrés chamaniques où l’on attache des rubans de couleur en offrande."
+  - nom: "Bishkhur"
+    description: "Hautbois à pavillon évasé, utilisé dans la musique rituelle des monastères bouddhistes."
+    image:
+      fichier: "bouriates-bishkhur.jpg"
+      alt: "Paire de hautbois à pavillon évasé"
+      legende: "Bishkhur, Bouriatie, fin XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/500940"
 sources:
   - auteur: "Humphrey, Caroline"
     titre: "Karl Marx Collective : Economy, Society and Religion in a Siberian Collective Farm"
