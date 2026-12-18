@@ -22,6 +22,15 @@ objets:
   - nom: "Costume de l’Incwala"
     description: "Costume de plumes et de peaux que le roi porte lors de la cérémonie annuelle de la royauté."
     source: "Kuper 1947"
+  - nom: "Massue"
+    description: "Massue à tête ronde (knobkerrie), arme et canne portée par les hommes."
+    image:
+      fichier: "swazis-massue.jpg"
+      alt: "Massue de bois à tête ronde"
+      legende: "Massue, Eswatini, XIXe-XXe siècle, Cleveland Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://clevelandart.org/art/2010.203"
 sources:
   - auteur: "Kuper, Hilda"
     titre: "An African Aristocracy : Rank among the Swazi"

@@ -26,6 +26,17 @@ const objet = z.object({
   nom_local: z.string().optional(),
   description: z.string().min(1),
   source: z.string().optional(),
+  image: z
+    .object({
+      fichier: z.string().regex(/^[a-z0-9-]+\.(jpg|png|webp)$/),
+      alt: z.string().min(1),
+      legende: z.string().optional(),
+      auteur: z.string().optional(),
+      licence: z.string().min(1),
+      licence_url: z.url().optional(),
+      source: z.url(),
+    })
+    .optional(),
 });
 
 const population = z

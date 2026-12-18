@@ -31,7 +31,7 @@ Merci ! Socrate vit de ses contributeurs et contributrices. Voici les règles du
 | `population` | oui | `nombre` **ou** `estimation` (ex. « 20 000–30 000 »), + `annee`, `source` |
 | `tags` | non | minuscules et tirets : `matrilineaire`, `nomade`… |
 | `peuples_voisins` | non | slugs d'autres fiches |
-| `objets` | non | `{nom, nom_local?, description, source?}` ; `source` renvoie à une source de la fiche (« Auteur année ») |
+| `objets` | non | `{nom, nom_local?, description, source?}` ; `source` renvoie à une source de la fiche (« Auteur année ») ; `image?` : `{fichier, alt, legende?, auteur?, licence, licence_url?, source}`, fichier dans `public/images/objets/`, **licence libre obligatoire** (domaine public, CC0, CC BY, CC BY-SA) |
 | `sources` | oui (≥ 1) | `{auteur, titre, annee, editeur?, url?, isbn?, doi?, note?}` |
 | `derniere_revision` | oui | `AAAA-MM-JJ` |
 | `a_verifier` | non | `true` affiche un bandeau « À VÉRIFIER » |

@@ -27,6 +27,15 @@ objets:
   - nom: "Maison à ignames"
     description: "Grenier décoré où l’on expose les ignames offertes par les frères des épouses."
     source: "Malinowski 1935"
+  - nom: "Planche de proue de pirogue"
+    description: "Planche sculptée et peinte placée à l’avant des pirogues ; celles des pirogues de la kula devaient impressionner les partenaires."
+    image:
+      fichier: "trobriandais-planche-de-proue-de-pirogue.jpg"
+      alt: "Planche de proue sculptée en volutes"
+      legende: "Planche de proue, îles Trobriand, XIXe siècle, Cleveland Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://clevelandart.org/art/1966.130"
 sources:
   - auteur: "Malinowski, Bronisław"
     titre: "Argonauts of the Western Pacific"

@@ -151,3 +151,11 @@ html { scroll-behavior: smooth; }
 .objet-source { font-size: 0.9em; opacity: 0.8; }
 .objets-peuple h3 { margin-bottom: 0.25rem; }
 .objets-peuple ul { margin-top: 0; }
+.image-objet { float: right; width: 14rem; margin: 0 0 0.75rem 1rem; }
+.image-objet img { width: 100%; height: auto; border: 1px solid var(--bordure); border-radius: 4px; }
+.image-objet figcaption { font-size: 0.75rem; opacity: 0.85; line-height: 1.3; margin-top: 0.25rem; }
+.image-objet.petite { width: 8rem; }
+.objets dd::after, .objets-peuple li::after { content: ""; display: block; clear: both; }
+@media (max-width: 40rem) { .image-objet, .image-objet.petite { float: none; width: 100%; max-width: 20rem; margin: 0.5rem 0; } }
+.image-objet.petite img { max-height: 8rem; object-fit: contain; background: var(--fond); }
+.image-objet img { max-height: 20rem; object-fit: contain; }

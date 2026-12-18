@@ -23,6 +23,15 @@ objets:
     source: "Bacigalupo 2007"
   - nom: "Bijoux en argent"
     description: "Pectoraux, épingles (tupu) et parures d’argent martelé portés par les femmes."
+  - nom: "Étriers"
+    description: "Étriers de bois et d’argent, témoins de l’adoption du cheval par les Mapuche dès le XVIe siècle."
+    image:
+      fichier: "mapuche-etriers.jpg"
+      alt: "Paire d’étriers de bois et de métal"
+      legende: "Étriers, Mapuche, XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/29313"
 sources:
   - auteur: "Faron, Louis C."
     titre: "Mapuche Social Structure : Institutional Reintegration in a Patrilineal Society of Central Chile"

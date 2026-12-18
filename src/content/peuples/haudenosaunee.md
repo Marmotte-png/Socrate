@@ -26,6 +26,15 @@ objets:
   - nom: "Maison longue"
     description: "Grande maison d’écorce abritant plusieurs familles d’un même lignage maternel, devenue le symbole de la confédération."
     source: "Morgan 1851"
+  - nom: "Hochet tortue"
+    description: "Hochet fait d’une carapace de tortue serpentine, utilisé dans les cérémonies, notamment par la Société des faux visages."
+    image:
+      fichier: "haudenosaunee-hochet-tortue.jpg"
+      alt: "Hochet fait d’une carapace de tortue"
+      legende: "Hochet tortue (gus-da-wa-sa), XIXe siècle, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/504408"
 sources:
   - auteur: "Morgan, Lewis Henry"
     titre: "League of the Ho-dé-no-sau-nee, or Iroquois"

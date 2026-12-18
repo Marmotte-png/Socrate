@@ -22,6 +22,13 @@ objets:
     source: "Densmore 1929"
   - nom: "Sac à bandoulière perlé"
     description: "Grand sac brodé de perles à motifs floraux, porté lors des fêtes."
+    image:
+      fichier: "ojibwes-sac-a-bandouliere-perle.jpg"
+      alt: "Sac à bandoulière perlé"
+      legende: "Sac à bandoulière, Ojibwé, vers 1870, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/319186"
 sources:
   - auteur: "Landes, Ruth"
     titre: "Ojibwa Sociology"

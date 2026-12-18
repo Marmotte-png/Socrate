@@ -21,6 +21,15 @@ objets:
   - nom: "Tente tremblante"
     description: "Petite tente rituelle où le chamane communique avec les esprits ; elle tremble quand ils arrivent."
     source: "Tanner 1979"
+  - nom: "Capuchon de femme"
+    description: "Capuchon de laine richement brodé de perles, porté par les femmes cries de la baie James au XIXe siècle."
+    image:
+      fichier: "cris-mistassini-capuchon-de-femme.jpg"
+      alt: "Capuchon de laine brodé de perles"
+      legende: "Capuchon, Cris de la baie James, 1840-1850, Metropolitan Museum of Art"
+      licence: "CC0"
+      licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+      source: "https://www.metmuseum.org/art/collection/search/319125"
 sources:
   - auteur: "Tanner, Adrian"
     titre: "Bringing Home Animals : Religious Ideology and Mode of Production of the Mistassini Cree Hunters"
