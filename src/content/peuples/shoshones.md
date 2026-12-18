@@ -13,6 +13,15 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["chasse-cueillette", "nomadisme", "terrain-classique"]
 peuples_voisins: ["lakota"]
+objets:
+  - nom: "Filet à lapins"
+    description: "Long filet tendu par plusieurs familles lors des battues collectives d’automne."
+    source: "Steward 1938"
+  - nom: "Hotte et vanneries"
+    description: "Paniers tressés (hottes, vans à graines, gourdes imperméabilisées à la résine) pour la cueillette."
+    source: "Steward 1938"
+  - nom: "Hutte de branchages"
+    description: "Abri léger de saules et d’herbes, facile à abandonner au gré des déplacements."
 sources:
   - auteur: "Steward, Julian H."
     titre: "Basin-Plateau Aboriginal Sociopolitical Groups"

@@ -12,6 +12,15 @@ population:
   source: "Minority Rights Group International, fiche « Tiv » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["echange","lignages-segmentaires","patrilineaire","agriculture","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Tissu en coton rayé"
+    description: "Étoffe tissée en bandes, considérée comme un bien de prestige, de la sphère des biens de valeur avec le bétail et les barres de cuivre."
+    source: "Bohannan 1955"
+  - nom: "Barres de laiton"
+    description: "Barres de métal servant de monnaie dans la sphère des biens de prestige, avant la monnaie coloniale."
+    source: "Bohannan 1955"
+  - nom: "Tambour à fente"
+    description: "Grand tambour de bois servant à transmettre des messages entre les fermes."
 sources:
   - auteur: "Bohannan, Paul"
     titre: "Some Principles of Exchange and Investment among the Tiv"

@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["societes-paysannes","mariage-et-alliance","terrain-classique","controverse","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Bêche à tourbe"
+    nom_local: "sleán"
+    description: "Bêche étroite à aileron pour découper la tourbe, combustible des maisons rurales."
+  - nom: "Croix de sainte Brigitte"
+    description: "Croix tressée en joncs, placée dans la maison le 1er février pour la protéger."
+  - nom: "Currach"
+    description: "Barque légère de toile goudronnée sur armature de bois, utilisée sur la côte ouest et aux îles d’Aran."
 sources:
   - auteur: "Arensberg, Conrad M. et Kimball, Solon T."
     titre: "Family and Community in Ireland"

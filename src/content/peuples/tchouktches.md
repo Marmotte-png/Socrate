@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme", "chamanisme", "terrain-classique"]
 peuples_voisins: ["inuit"]
+objets:
+  - nom: "Tente de peaux"
+    nom_local: "yaranga"
+    description: "Tente ronde de peaux de renne, avec une chambre intérieure chauffée."
+    source: "Bogoras 1904"
+  - nom: "Sculpture sur ivoire de morse"
+    description: "Gravure et sculpture sur défenses de morse, artisanat réputé des villages côtiers."
+  - nom: "Tambour de chamane"
+    description: "Tambour plat à une seule peau, utilisé dans les rites familiaux et chamaniques."
+    source: "Bogoras 1904"
 sources:
   - auteur: "Bogoras, Waldemar"
     titre: "The Chukchee"

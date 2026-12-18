@@ -16,6 +16,7 @@ population:
   source: "TODO"
 tags: []
 peuples_voisins: [] # slugs d'autres fiches
+objets: [] # ex. - { nom: "…", description: "…", source: "Auteur année" }
 sources:
   - auteur: "TODO"
     titre: "TODO"

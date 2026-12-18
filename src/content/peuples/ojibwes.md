@@ -13,6 +13,15 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026 ; groupe « Chippewa », États-Unis seulement, les Ojibwés du Canada ne sont pas comptés"
 tags: ["chasse-cueillette", "animisme", "chamanisme"]
 peuples_voisins: ["haudenosaunee", "cris-mistassini"]
+objets:
+  - nom: "Rouleaux d’écorce de bouleau"
+    description: "Rouleaux gravés de figures mnémotechniques qui conservent les chants et les rites de la Midewiwin."
+    source: "Densmore 1929"
+  - nom: "Canot d’écorce de bouleau"
+    description: "Canot léger cousu de racines et calfaté de résine, essentiel à la récolte du riz sauvage."
+    source: "Densmore 1929"
+  - nom: "Sac à bandoulière perlé"
+    description: "Grand sac brodé de perles à motifs floraux, porté lors des fêtes."
 sources:
   - auteur: "Landes, Ruth"
     titre: "Ojibwa Sociology"

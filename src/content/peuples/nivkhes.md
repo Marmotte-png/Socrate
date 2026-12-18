@@ -12,6 +12,13 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette", "cosmologie"]
 peuples_voisins: []
+objets:
+  - nom: "Cage de l’ours"
+    description: "Cage de rondins où l’ourson était élevé pendant plusieurs années avant la fête de l’ours."
+  - nom: "Vêtement de peau de poisson"
+    description: "Vêtements cousus en peau de saumon, imperméables et légers."
+  - nom: "Traîneau à chiens"
+    description: "Traîneau tiré par des chiens, principal moyen de transport en hiver."
 sources:
   - auteur: "Grant, Bruce"
     titre: "In the Soviet House of Culture : A Century of Perestroikas"

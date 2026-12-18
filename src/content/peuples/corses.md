@@ -13,6 +13,14 @@ population:
   source: "INSEE, estimation de population au 1er janvier 2013 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; nombre d’habitants, toutes origines confondues"
 tags: ["minorite-linguistique","honneur","europe"]
 peuples_voisins: []
+objets:
+  - nom: "Couteau de berger"
+    description: "Couteau pliant à manche de corne, outil du berger et objet d’honneur."
+  - nom: "Chaînes du Catenacciu"
+    description: "Lourdes chaînes que traîne le pénitent rouge pieds nus lors de la procession du Vendredi saint à Sartène."
+  - nom: "Pistolet et fusil du bandit"
+    description: "Armes associées au bandit d’honneur réfugié dans le maquis après une vendetta."
+    source: "Wilson 1988"
 sources:
   - auteur: "Carrington, Dorothy"
     titre: "Granite Island: A Portrait of Corsica"

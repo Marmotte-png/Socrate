@@ -12,6 +12,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["bantous", "chefferie", "rites-de-passage", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Bouclier de peau"
+    nom_local: "sihlangu"
+    description: "Bouclier ovale en peau de bœuf, porté avec le costume cérémoniel, dont les couleurs varient selon le régiment."
+    source: "Kuper 1947"
+  - nom: "Roseaux de l’Umhlanga"
+    description: "Longs roseaux coupés par les jeunes filles et apportés à la reine mère pour réparer l’enclos royal."
+  - nom: "Costume de l’Incwala"
+    description: "Costume de plumes et de peaux que le roi porte lors de la cérémonie annuelle de la royauté."
+    source: "Kuper 1947"
 sources:
   - auteur: "Kuper, Hilda"
     titre: "An African Aristocracy : Rank among the Swazi"

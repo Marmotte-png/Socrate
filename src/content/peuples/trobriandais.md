@@ -12,6 +12,21 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire", "kula", "horticulture", "echange", "chefferie", "langues-austronesiennes", "terrain-classique", "controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Colliers de coquillages"
+    nom_local: "soulava"
+    description: "Colliers de coquillages rouges qui circulent dans le sens des aiguilles d’une montre dans l’anneau de la kula."
+    source: "Malinowski 1922"
+  - nom: "Brassards de coquillages"
+    nom_local: "mwali"
+    description: "Brassards de coquillages blancs qui circulent en sens inverse des colliers."
+    source: "Malinowski 1922"
+  - nom: "Paquets de feuilles de bananier"
+    description: "Richesse des femmes, distribuée lors des cérémonies funéraires ; leur rôle a été mis en évidence par Annette Weiner."
+    source: "Weiner 1976"
+  - nom: "Maison à ignames"
+    description: "Grenier décoré où l’on expose les ignames offertes par les frères des épouses."
+    source: "Malinowski 1935"
 sources:
   - auteur: "Malinowski, Bronisław"
     titre: "Argonauts of the Western Pacific"

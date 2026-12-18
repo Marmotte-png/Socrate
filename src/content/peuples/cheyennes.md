@@ -13,6 +13,16 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["chasse-cueillette", "nomadisme", "terrain-classique"]
 peuples_voisins: ["lakota"]
+objets:
+  - nom: "Flèches sacrées"
+    nom_local: "Maahotse"
+    description: "Quatre flèches confiées par Sweet Medicine, conservées par un gardien et renouvelées lors d’une cérémonie."
+    source: "Grinnell 1923"
+  - nom: "Tipi"
+    description: "Tente conique de peaux de bison, montée par les femmes, à laquelle on accède par l’est."
+    source: "Grinnell 1923"
+  - nom: "Bouclier"
+    description: "Bouclier de peau de bison peint de motifs reçus en vision, qui protège autant par son pouvoir que par sa résistance."
 sources:
   - auteur: "Llewellyn, Karl N. et Hoebel, E. Adamson"
     titre: "The Cheyenne Way : Conflict and Case Law in Primitive Jurisprudence"

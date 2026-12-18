@@ -12,6 +12,18 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["matrilineaire", "mariage-et-alliance", "terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Collier de mariage rituel"
+    nom_local: "tali"
+    description: "Collier noué au cou des filles lors du talikettu, avant la puberté."
+    source: "Schneider et Gough 1961"
+  - nom: "Maison du taravad"
+    nom_local: "nalukettu"
+    description: "Grande maison organisée autour d’une cour ouverte, résidence de la maisonnée matrilinéaire."
+    source: "Fuller 1976"
+  - nom: "Lampe à huile"
+    nom_local: "nilavilakku"
+    description: "Lampe de laiton allumée matin et soir dans les maisons hindoues du Kerala."
 sources:
   - auteur: "Schneider, David M. et Gough, Kathleen (dir.)"
     titre: "Matrilineal Kinship"

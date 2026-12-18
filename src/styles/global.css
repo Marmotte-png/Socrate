@@ -144,3 +144,10 @@ html { scroll-behavior: smooth; }
 .liste-themes dt { font-family: system-ui, sans-serif; font-weight: 600; }
 .liste-themes dd { margin: .2rem 0 0; }
 .compte { font-weight: 400; color: var(--texte-2); font-size: .85rem; }
+
+/* Objets */
+.objets dt { font-weight: 600; margin-top: 0.75rem; }
+.objets dd { margin: 0.2rem 0 0 0; }
+.objet-source { font-size: 0.9em; opacity: 0.8; }
+.objets-peuple h3 { margin-bottom: 0.25rem; }
+.objets-peuple ul { margin-top: 0; }

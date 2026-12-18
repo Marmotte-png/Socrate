@@ -18,6 +18,16 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["chasse-cueillette","langues-khoe-san","terrain-classique","controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Arc et flèches empoisonnées"
+    description: "Petit arc ; les flèches sont enduites d’un poison tiré de larves de coléoptère. Les flèches circulent : la viande appartient au propriétaire de la flèche, pas au tireur."
+    source: "Lee 1979"
+  - nom: "Bâton à fouir"
+    description: "Outil des femmes pour déterrer les racines et tubercules, qui forment l’essentiel de l’alimentation."
+    source: "Lee 1979"
+  - nom: "Coquilles d’œuf d’autruche"
+    description: "Utilisées comme gourdes, enterrées pleines d’eau pour la saison sèche ; leurs fragments servent à faire des perles échangées dans le système hxaro."
+    source: "Marshall 1976"
 sources:
   - auteur: "Lee, Richard B."
     titre: "The !Kung San: Men, Women, and Work in a Foraging Society"

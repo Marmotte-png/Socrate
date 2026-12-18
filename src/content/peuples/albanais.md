@@ -15,6 +15,17 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","honneur","europe"]
 peuples_voisins: ["aroumains"]
+objets:
+  - nom: "Tour fortifiée"
+    nom_local: "kulla"
+    description: "Maison-tour de pierre où les hommes menacés de vengeance de sang pouvaient se réfugier."
+    source: "Hasluck 1954"
+  - nom: "Lahuta"
+    description: "Vièle à une corde qui accompagne le chant des épopées des montagnes du nord."
+  - nom: "Bonnet blanc"
+    nom_local: "qeleshe"
+    description: "Bonnet de feutre blanc porté par les hommes du nord."
+    source: "Durham 1909"
 sources:
   - auteur: "Hasluck, Margaret"
     titre: "The Unwritten Law in Albania"

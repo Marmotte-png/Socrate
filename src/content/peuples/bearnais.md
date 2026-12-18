@@ -12,6 +12,13 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["societes-paysannes","mariage-et-alliance","minorite-linguistique","europe"]
 peuples_voisins: ["basques"]
+objets:
+  - nom: "Béret"
+    description: "Coiffe de laine feutrée, originaire du Béarn et des Pyrénées, devenue un symbole national."
+  - nom: "Cloches de troupeau"
+    description: "Sonnailles accrochées au cou des brebis pendant la transhumance."
+  - nom: "Galets du gave"
+    description: "Galets roulés de rivière utilisés pour construire les murs des maisons béarnaises."
 sources:
   - auteur: "Bourdieu, Pierre"
     titre: "Le Bal des célibataires. Crise de la société paysanne en Béarn"

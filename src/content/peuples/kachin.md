@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["patrilineaire","mariage-et-alliance","chefferie","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Poteaux du manau"
+    description: "Poteaux peints de motifs, dressés au centre de la fête manau, autour desquels les danseurs suivent un chemin sinueux."
+  - nom: "Épée"
+    nom_local: "dha"
+    description: "Épée à lame droite portée par les hommes dans un fourreau de bois."
+  - nom: "Sac tissé"
+    description: "Sac à bandoulière tissé aux motifs propres à chaque groupe."
 sources:
   - auteur: "Leach, Edmund R."
     titre: "Political Systems of Highland Burma: A Study of Kachin Social Structure"

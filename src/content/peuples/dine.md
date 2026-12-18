@@ -15,6 +15,15 @@ population:
   source: "Navajo Nation, citoyens inscrits (enrolled) ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["matrilineaire","pastoralisme","terrain-classique"]
 peuples_voisins: ["hopi"]
+objets:
+  - nom: "Peinture de sable"
+    description: "Image rituelle faite de sables colorés lors des cérémonies de guérison (chantways), effacée à la fin du rite."
+    source: "Reichard 1950"
+  - nom: "Tapis tissé"
+    description: "Tapis de laine tissés par les femmes sur un métier vertical ; l’art du tissage est associé à la Femme Araignée."
+    source: "Witherspoon 1977"
+  - nom: "Hogan"
+    description: "Maison octogonale ou conique en rondins et terre, dont la porte s’ouvre à l’est ; elle sert aussi aux cérémonies."
 sources:
   - auteur: "Kluckhohn, Clyde et Leighton, Dorothea"
     titre: "The Navaho"

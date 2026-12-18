@@ -13,6 +13,13 @@ population:
   source: "Instituto Socioambiental, Povos Indígenas no Brasil ; relevé via Wikidata le 17/12/2026, source primaire non consultée"
 tags: ["amazonie", "horticulture", "rites-de-passage"]
 peuples_voisins: []
+objets:
+  - nom: "Coiffe de plumes"
+    description: "Grandes coiffes rayonnantes de plumes d’ara, portées lors des cérémonies de nomination."
+  - nom: "Teinture de genipa"
+    description: "Teinture noire tirée du fruit du genipa, utilisée pour les peintures corporelles géométriques réalisées par les femmes."
+  - nom: "Massue de guerre"
+    description: "Massue de bois aux arêtes tranchantes, arme et objet cérémoniel."
 sources:
   - auteur: "Fisher, William H."
     titre: "Rain Forest Exchanges : Industry and Community on an Amazonian Frontier"

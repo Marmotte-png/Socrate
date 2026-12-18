@@ -13,6 +13,14 @@ population:
   source: "U.S. Census Bureau, « The American Indian and Alaska Native Population: 2010 » (2010 Census Briefs C2010BR-10, 2012), tableau 7, population se déclarant de ce groupe seul ou en combinaison ; consulté le 17/12/2026"
 tags: ["matrilineaire", "agriculture", "cosmologie", "terrain-classique"]
 peuples_voisins: ["dine"]
+objets:
+  - nom: "Figurine de katsina"
+    nom_local: "tihu"
+    description: "Figurine sculptée dans la racine de peuplier et peinte, donnée aux enfants pour leur apprendre à reconnaître les katsinam."
+  - nom: "Poterie de Sikyatki"
+    description: "Poterie jaune décorée de motifs rouges et noirs, renouvelée vers 1900 par la potière Nampeyo à partir d’anciens tessons."
+  - nom: "Plateau de vannerie"
+    description: "Plateaux tressés en spirale ou en lattes, faits par les femmes de la deuxième et de la troisième mesa."
 sources:
   - auteur: "Titiev, Mischa"
     titre: "Old Oraibi : A Study of the Hopi Indians of Third Mesa"

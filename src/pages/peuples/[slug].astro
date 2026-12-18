@@ -39,6 +39,20 @@ const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'num
         <Content />
       </div>
 
+      {d.objets.length > 0 && (
+        <section aria-labelledby="objets-titre" class="objets">
+          <h2 id="objets-titre">Objets</h2>
+          <dl>
+            {d.objets.map((o) => (
+              <>
+                <dt>{o.nom}{o.nom_local && <> (<i lang="und">{o.nom_local}</i>)</>}</dt>
+                <dd>{o.description}{o.source && <> <span class="objet-source">({o.source})</span></>}</dd>
+              </>
+            ))}
+          </dl>
+        </section>
+      )}
+
       <section aria-labelledby="sources-titre">
         <h2 id="sources-titre">Sources</h2>
         <ol>
@@ -63,6 +77,7 @@ const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'num
           <h2 id="sommaire-titre">Sommaire</h2>
           <ol>
             {sommaire.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            {d.objets.length > 0 && <li><a href="#objets-titre">Objets</a></li>}
             <li><a href="#sources-titre">Sources</a></li>
           </ol>
         </nav>

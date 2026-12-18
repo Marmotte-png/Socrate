@@ -12,6 +12,18 @@ population:
   source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; total non sourcé, somme de chiffres nationaux"
 tags: ["chefferie","langues-austronesiennes","terrain-classique","controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Natte fine"
+    nom_local: "ie toga"
+    description: "Natte très fine tressée en pandanus, richesse cérémonielle échangée lors des mariages, des funérailles et des remises de titres."
+    source: "Shore 1982"
+  - nom: "Bol à kava"
+    nom_local: "tanoa"
+    description: "Grand bol de bois à pieds où l’on prépare le kava servi aux chefs."
+    source: "Shore 1982"
+  - nom: "Étoffe d’écorce"
+    nom_local: "siapo"
+    description: "Étoffe battue, peinte de motifs géométriques."
 sources:
   - auteur: "Mead, Margaret"
     titre: "Coming of Age in Samoa"

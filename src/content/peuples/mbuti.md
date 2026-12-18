@@ -15,6 +15,15 @@ population:
   source: "article de presse cité par Wikipédia ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; estimation peu fiable, à remplacer par une source scientifique"
 tags: ["chasse-cueillette","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Filets de chasse"
+    description: "Longs filets tendus en arc dans la forêt ; les femmes et les enfants rabattent le gibier vers eux."
+    source: "Turnbull 1961"
+  - nom: "Trompe du molimo"
+    description: "Longue trompe, autrefois en bois, parfois en tuyau métallique, qui fait entendre la voix de la forêt lors du rite molimo."
+    source: "Turnbull 1961"
+  - nom: "Étoffe d’écorce battue"
+    description: "Étoffe fabriquée par les hommes et peinte par les femmes de motifs géométriques au jus de gardénia."
 sources:
   - auteur: "Turnbull, Colin M."
     titre: "The Forest People"

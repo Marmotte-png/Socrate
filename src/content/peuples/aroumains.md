@@ -15,6 +15,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme","nomadisme","minorite-linguistique","europe"]
 peuples_voisins: ["sarakatsanes","albanais"]
+objets:
+  - nom: "Selle de bât"
+    description: "Selle pour les mules des caravanes qui transportaient les biens des familles et les marchandises."
+    source: "Wace et Thompson 1914"
+  - nom: "Tapis tissés"
+    description: "Tapis de laine aux couleurs vives tissés par les femmes."
+  - nom: "Cloches de troupeau"
+    description: "Sonnailles de bronze qui permettent de suivre les troupeaux dans la montagne."
 sources:
   - auteur: "Wace, A. J. B. et Thompson, M. S."
     titre: "The Nomads of the Balkans: An Account of Life and Customs among the Vlachs of Northern Pindus"

@@ -12,6 +12,14 @@ population:
   source: "TODO : trouver une estimation récente et sourcée"
 tags: ["pastoralisme","nomadisme","honneur","terrain-classique","europe"]
 peuples_voisins: ["aroumains"]
+objets:
+  - nom: "Hutte de branchages"
+    description: "Hutte conique ou à deux pentes en branchages et chaume, construite pour la saison au pâturage d’été."
+    source: "Campbell 1964"
+  - nom: "Houlette"
+    description: "Bâton recourbé du berger, qui sert à attraper les moutons par la patte."
+  - nom: "Costume brodé"
+    description: "Vêtements féminins de laine noire richement brodés."
 sources:
   - auteur: "Campbell, J. K."
     titre: "Honour, Family and Patronage: A Study of Institutions and Moral Values in a Greek Mountain Community"

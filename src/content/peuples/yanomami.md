@@ -13,6 +13,18 @@ population:
   source: "chiffres nationaux de 2009 et 2011 ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["chamanisme","amazonie","cosmologie","auteurs-autochtones","terrain-classique","controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Arc et longues flèches"
+    description: "Arc de palmier et flèches de près de deux mètres, avec des pointes différentes pour la chasse et la guerre."
+    source: "Chagnon 1968"
+  - nom: "Poudre hallucinogène"
+    nom_local: "yãkoana"
+    description: "Poudre insufflée dans les narines par les chamans pour entrer en contact avec les esprits xapiri."
+    source: "Kopenawa et Albert 2010"
+  - nom: "Maison collective"
+    nom_local: "yano"
+    description: "Grande maison circulaire au centre ouvert, où vit toute la communauté."
+    source: "Chagnon 1968"
 sources:
   - auteur: "Kopenawa, Davi et Albert, Bruce"
     titre: "La Chute du ciel. Paroles d’un chaman yanomami"

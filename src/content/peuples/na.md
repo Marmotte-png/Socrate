@@ -15,6 +15,15 @@ population:
   source: "relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée ; source non indiquée par l’article"
 tags: ["matrilineaire","mariage-et-alliance","agriculture","controverse"]
 peuples_voisins: []
+objets:
+  - nom: "Foyer de la maison principale"
+    description: "Le foyer est le centre de la maisonnée matrilinéaire ; on y fait les offrandes aux ancêtres."
+    source: "Cai Hua 1997"
+  - nom: "Jupe et pantalon du rite de passage"
+    description: "Vers 13 ans, les filles reçoivent la jupe et les garçons le pantalon, marquant l’entrée dans l’âge adulte."
+    source: "Cai Hua 1997"
+  - nom: "Pirogue du lac Lugu"
+    description: "Pirogue creusée dans un tronc, utilisée pour la pêche et aujourd’hui pour les touristes."
 sources:
   - auteur: "Cai Hua"
     titre: "Une société sans père ni mari. Les Na de Chine"

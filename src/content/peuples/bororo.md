@@ -13,6 +13,16 @@ population:
   source: "Instituto Socioambiental, Povos Indígenas no Brasil, « Bororo » ; relevé via Wikipédia anglophone le 16/12/2026, source primaire non consultée"
 tags: ["matrilineaire","amazonie","cosmologie","terrain-classique"]
 peuples_voisins: []
+objets:
+  - nom: "Coiffes de plumes"
+    description: "Grandes coiffes de plumes d’ara et de harpie, dont le droit de porter chaque type appartient à un clan."
+    source: "Crocker 1985"
+  - nom: "Rhombe"
+    description: "Planchette qu’on fait tournoyer au bout d’une corde ; sa voix est celle des esprits, cachée aux femmes."
+  - nom: "Maison des hommes"
+    nom_local: "baito"
+    description: "Maison au centre du village circulaire, lieu des rites et des hommes célibataires."
+    source: "Lévi-Strauss 1955"
 sources:
   - auteur: "Lévi-Strauss, Claude"
     titre: "Tristes Tropiques"
