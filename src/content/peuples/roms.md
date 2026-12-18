@@ -61,6 +61,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/roma1329"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "roms-famille-girona.jpg"
+    alt: "Famille gitane devant des roulottes, enfants au premier plan"
+    legende: "Famille gitane, Gérone, années 1930-1940"
+    auteur: "Photographe inconnu, Ajuntament de Girona"
+    licence: "Domaine public"
+    licence_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+    source: "https://sgdap.girona.cat/fotoweb/archives/5002-Fotografia/FOTOGRAFIA/Col-leccio_Abans/342547.jpg.info"
 ---
 
 ## Présentation

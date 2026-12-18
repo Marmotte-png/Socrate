@@ -43,6 +43,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/nort2646"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "pachtounes-turbans.jpg"
+    alt: "Trois hommes pachtounes en turban, photographiés en pied"
+    legende: "Trois Pachtounes d’Inde du Nord (pas de Swat), vers 1858-1868"
+    auteur: "Rijksmuseum (Amsterdam)"
+    licence: "Domaine public"
+    licence_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+    source: "http://hdl.handle.net/10934/RM0001.COLLECT.602975"
 ---
 ## Présentation
 

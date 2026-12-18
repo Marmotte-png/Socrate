@@ -44,6 +44,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/kach1280"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "kachin-guerisseurs.jpg"
+    alt: "Deux hommes kachin en costume de cérémonie avec coiffes à plumes"
+    legende: "« Kachin medicine men » (guérisseurs kachin), photographie ancienne"
+    auteur: "Wellcome Collection"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://wellcomecollection.org/works/u3j8yys7"
 ---
 
 ## Présentation

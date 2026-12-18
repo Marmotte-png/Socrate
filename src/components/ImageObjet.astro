@@ -12,13 +12,14 @@ interface Props {
     source: string;
   };
   petite?: boolean;
+  dossier?: 'objets' | 'photos';
 }
-const { image, petite = false } = Astro.props;
+const { image, petite = false, dossier = 'objets' } = Astro.props;
 const hote = new URL(image.source).hostname;
-const origine = hote.includes('wikimedia') ? 'Wikimedia Commons' : 'notice du musée';
+const origine = hote.includes('wikimedia') ? 'Wikimedia Commons' : dossier === 'photos' ? 'notice d’origine' : 'notice du musée';
 ---
 <figure class:list={['image-objet', { petite }]}>
-  <img src={lien(`/images/objets/${image.fichier}`)} alt={image.alt} loading="lazy" decoding="async" />
+  <img src={lien(`/images/${dossier}/${image.fichier}`)} alt={image.alt} loading="lazy" decoding="async" />
   <figcaption>
     {image.legende && <>{image.legende}. </>}
     {image.auteur && <>{image.auteur}, </>}

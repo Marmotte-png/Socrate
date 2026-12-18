@@ -16,7 +16,9 @@ Chaque peuple a sa fiche en Markdown, sourcée et ouverte à la relecture.
   présentés sur chaque fiche et regroupés par région ; certains sont illustrés.
 - **Photos** : uniquement des images sous licence libre (CC0 ou domaine public), venant des
   collections ouvertes de musées (Metropolitan Museum of Art, Cleveland Museum of Art…), avec
-  légende, licence et lien vers la notice du musée.
+  légende, licence et lien vers la notice du musée. Quelques fiches ont aussi des **photos
+  d'archives** (Europeana : musée Náprstek, Wellcome Collection, Rijksmuseum…, sous CC BY 4.0 ou
+  domaine public), présentées comme un regard d'époque.
 - **Populations et langues** : chiffres tirés de recensements quand c’est possible (US Census 2010,
   recensement russe 2021…), classification des langues d’après [Glottolog](https://glottolog.org).
 
@@ -66,6 +68,7 @@ src/lib/tags.ts           thèmes et leurs explications
 src/pages/                pages du site (peuples, carte, thèmes, objets, recherche…)
 src/components/           composants (infobox, carte, ImageObjet…)
 public/images/objets/     photos d’objets (licences libres uniquement)
+public/images/photos/     photos d’archives (licences libres uniquement)
 gabarits/fiche.md         gabarit d'une fiche vide
 scripts/                  nouvelle-fiche, vérification des liens
 ```
@@ -77,5 +80,5 @@ Tous les liens internes passent par `lien()` (`src/lib/url.ts`) pour respecter l
 
 - Code : [MIT](LICENSE)
 - Contenu : [CC BY-SA 4.0](LICENSE-CONTENU.md)
-- Photos d’objets : licence propre à chaque image (CC0 ou domaine public), indiquée sous l’image
+- Photos d’objets et d’archives : licence propre à chaque image (CC0, CC BY 4.0 ou domaine public), indiquée sous l’image
   et dans le champ `image` de la fiche

@@ -42,6 +42,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/alba1267"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "albanais-costume.jpg"
+    alt: "Gravure colorée d’un homme albanais en fustanelle, fusil sur l’épaule"
+    legende: "« An Albanian », gravure ancienne"
+    auteur: "Wellcome Collection"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://wellcomecollection.org/works/cdt9tbu4"
 ---
 
 ## Présentation
