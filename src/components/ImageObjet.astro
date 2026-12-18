@@ -1,0 +1,26 @@
+---
+import { lien } from '../lib/url';
+
+interface Props {
+  image: {
+    fichier: string;
+    alt: string;
+    legende?: string;
+    auteur?: string;
+    licence: string;
+    licence_url?: string;
+    source: string;
+  };
+  petite?: boolean;
+}
+const { image, petite = false } = Astro.props;
+---
+<figure class:list={['image-objet', { petite }]}>
+  <img src={lien(`/images/objets/${image.fichier}`)} alt={image.alt} loading="lazy" decoding="async" />
+  <figcaption>
+    {image.legende && <>{image.legende}. </>}
+    {image.auteur && <>{image.auteur}, </>}
+    {image.licence_url ? <a href={image.licence_url}>{image.licence}</a> : image.licence},
+    via <a href={image.source}>Wikimedia Commons</a>.
+  </figcaption>
+</figure>

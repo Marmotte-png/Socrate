@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { tousLesPeuples } from '../lib/peuples';
 import { REGIONS } from '../lib/regions';
 import { lien } from '../lib/url';
+import ImageObjet from '../components/ImageObjet.astro';
 
 const fiches = (await tousLesPeuples()).filter((f) => f.data.objets.length > 0);
 const parRegion = REGIONS.map((r) => ({
@@ -25,7 +26,7 @@ const total = fiches.reduce((n, f) => n + f.data.objets.length, 0);
           <h3><a href={lien(`/peuples/${f.id}/`)}>{f.data.nom}</a></h3>
           <ul>
             {f.data.objets.map((o) => (
-              <li><strong>{o.nom}</strong>{o.nom_local && <> (<i lang="und">{o.nom_local}</i>)</>} : {o.description}</li>
+              <li>{o.image && <ImageObjet image={o.image} petite />}<strong>{o.nom}</strong>{o.nom_local && <> (<i lang="und">{o.nom_local}</i>)</>} : {o.description}</li>
             ))}
           </ul>
         </div>

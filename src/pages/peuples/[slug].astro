@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Infobox from '../../components/Infobox.astro';
 import ListeTags from '../../components/ListeTags.astro';
 import { tousLesPeuples, type Peuple } from '../../lib/peuples';
+import ImageObjet from '../../components/ImageObjet.astro';
 
 export async function getStaticPaths() {
   const fiches = await tousLesPeuples();
@@ -46,7 +47,10 @@ const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'num
             {d.objets.map((o) => (
               <>
                 <dt>{o.nom}{o.nom_local && <> (<i lang="und">{o.nom_local}</i>)</>}</dt>
-                <dd>{o.description}{o.source && <> <span class="objet-source">({o.source})</span></>}</dd>
+                <dd>
+                  {o.image && <ImageObjet image={o.image} />}
+                  {o.description}{o.source && <> <span class="objet-source">({o.source})</span></>}
+                </dd>
               </>
             ))}
           </dl>
