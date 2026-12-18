@@ -73,6 +73,14 @@ sources:
     editeur: "Paris, Gallimard"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "dogon-toguna.jpg"
+    alt: "Abri à palabres dogon au toit épais de branchages posé sur des piliers"
+    legende: "Abri à palabres (toguna) à Bankass, Soudan français"
+    auteur: "Tor Engeström, Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/3648576"
 ---
 
 ## Présentation

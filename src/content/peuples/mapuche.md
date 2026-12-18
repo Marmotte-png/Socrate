@@ -52,6 +52,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/mapu1245"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "mapuche-machi.jpg"
+    alt: "Carte postale : guérisseuse mapuche tenant un tambour"
+    legende: "Guérisseur·se mapuche (machi) avec son tambour, carte postale ancienne"
+    auteur: "Finnish Heritage Agency"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "http://museovirasto.finna.fi/Record/museovirasto.0044722AE1FBDBBE2754A569ADB6EB2D"
 ---
 ## Présentation
 

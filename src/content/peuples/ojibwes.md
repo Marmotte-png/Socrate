@@ -44,6 +44,14 @@ sources:
     editeur: "Washington, Government Printing Office (Bureau of American Ethnology)"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "ojibwes-caa-tou-see.jpg"
+    alt: "Lithographie colorée d’un chef ojibwé en manteau, coiffe à plumes"
+    legende: "Caa-Tou-See, chef ojibwé, lithographie de 1836 d’après Charles Bird King"
+    auteur: "Charles Bird King, Lehman & Duval, Wellcome Collection"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://wellcomecollection.org/works/ssm7c877"
 ---
 ## Présentation
 

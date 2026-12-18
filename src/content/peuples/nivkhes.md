@@ -31,6 +31,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/gily1242"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "nivkhes-homme-1880.jpg"
+    alt: "Homme nivkhe assis, vêtu d’habits de peau"
+    legende: "Homme nivkhe (« Giliak »), vers 1880"
+    auteur: "Estonian Rural Museum"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://www.muis.ee/museaalView/4035796"
 ---
 ## Présentation
 

@@ -57,6 +57,14 @@ const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'num
         </section>
       )}
 
+      {d.photos.length > 0 && (
+        <section aria-labelledby="photos-titre" class="photos">
+          <h2 id="photos-titre">Photos d'archives</h2>
+          <p class="photos-note">Clichés anciens conservés dans des musées et bibliothèques, pris le plus souvent par des voyageurs ou des administrations étrangères : ils montrent un regard d'époque, pas la vie d'aujourd'hui.</p>
+          {d.photos.map((ph) => <ImageObjet image={ph} dossier="photos" />)}
+        </section>
+      )}
+
       <section aria-labelledby="sources-titre">
         <h2 id="sources-titre">Sources</h2>
         <ol>
@@ -82,6 +90,7 @@ const dateRevision = d.derniere_revision.toLocaleDateString('fr-FR', { day: 'num
           <ol>
             {sommaire.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
             {d.objets.length > 0 && <li><a href="#objets-titre">Objets</a></li>}
+            {d.photos.length > 0 && <li><a href="#photos-titre">Photos d'archives</a></li>}
             <li><a href="#sources-titre">Sources</a></li>
           </ol>
         </nav>

@@ -21,22 +21,22 @@ const source = z
     note: z.string().optional(),
   });
 
+const image = z.object({
+  fichier: z.string().regex(/^[a-z0-9-]+\.(jpg|png|webp)$/),
+  alt: z.string().min(1),
+  legende: z.string().optional(),
+  auteur: z.string().optional(),
+  licence: z.string().min(1),
+  licence_url: z.url().optional(),
+  source: z.url(),
+});
+
 const objet = z.object({
   nom: z.string().min(1),
   nom_local: z.string().optional(),
   description: z.string().min(1),
   source: z.string().optional(),
-  image: z
-    .object({
-      fichier: z.string().regex(/^[a-z0-9-]+\.(jpg|png|webp)$/),
-      alt: z.string().min(1),
-      legende: z.string().optional(),
-      auteur: z.string().optional(),
-      licence: z.string().min(1),
-      licence_url: z.url().optional(),
-      source: z.url(),
-    })
-    .optional(),
+  image: image.optional(),
 });
 
 const population = z
@@ -68,6 +68,7 @@ const peuples = defineCollection({
     tags: z.array(z.string().regex(/^[a-z0-9-]+$/, 'tag : minuscules, chiffres et tirets uniquement')).default([]),
     peuples_voisins: z.array(z.string()).default([]),
     objets: z.array(objet).default([]),
+    photos: z.array(image).default([]),
     sources: z.array(source).min(1, 'au moins une source est obligatoire'),
     derniere_revision: z.coerce.date(),
     a_verifier: z.boolean().default(false),

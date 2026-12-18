@@ -27,6 +27,14 @@ sources:
     editeur: "Oxford, Clarendon Press"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "sarakatsanes-1957.jpg"
+    alt: "Bergers sarakatsanes chargeant des mulets dans une forêt de conifères"
+    legende: "Sarakatsanes en transhumance, 1957"
+    auteur: "Petros Brousalis, ELIA (Athènes)"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "http://eliaserver.elia.org.gr/lselia/rec.aspx?id=539747"
 ---
 
 ## Présentation

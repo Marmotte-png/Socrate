@@ -36,6 +36,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/even1259"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "evenks-cavalier.jpg"
+    alt: "Jeune homme évenk en bonnet de fourrure tenant un cheval dans la neige"
+    legende: "Jeune Évenk (« Tungus ») et son cheval, Mandchourie, 1931-1932"
+    auteur: "Oscar Mamen, expédition E. J. Lindgren, Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/2112532"
 ---
 ## Présentation
 

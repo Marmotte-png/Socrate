@@ -49,6 +49,14 @@ sources:
     editeur: "New York, Dial Press"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "zunis-cheminees.jpg"
+    alt: "Vue du pueblo de Zuñi, maisons en terrasses et cheminées"
+    legende: "Cheminées de Zuñi, planche de Victor Mindeleff (1891)"
+    auteur: "Victor Mindeleff, Världskulturmuseet (Göteborg)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-vkm/web/object/114025"
 ---
 ## Présentation
 

@@ -42,6 +42,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/basq1248"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "basques-pecheur.jpg"
+    alt: "Pêcheur basque pieds nus, médailles sur la poitrine, devant un décor de port"
+    legende: "Pêcheur basque, vers 1900"
+    auteur: "Wellcome Collection"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://wellcomecollection.org/works/my4vhu2f"
 ---
 
 ## Présentation

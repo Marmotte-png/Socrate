@@ -159,3 +159,8 @@ html { scroll-behavior: smooth; }
 @media (max-width: 40rem) { .image-objet, .image-objet.petite { float: none; width: 100%; max-width: 20rem; margin: 0.5rem 0; } }
 .image-objet.petite img { max-height: 8rem; object-fit: contain; background: var(--fond); }
 .image-objet img { max-height: 20rem; object-fit: contain; }
+
+.photos { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; }
+.photos h2, .photos .photos-note { flex-basis: 100%; margin-bottom: 0; }
+.photos-note { font-size: 0.9rem; font-style: italic; }
+.photos .image-objet { float: none; margin: 0; }

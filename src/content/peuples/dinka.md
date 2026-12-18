@@ -52,6 +52,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/dink1262"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "dinka-guerriers.jpg"
+    alt: "Trois jeunes hommes dinka en tenue de cérémonie, coiffés de plumes"
+    legende: "Trois jeunes guerriers dinka en tenue de cérémonie, vers 1901"
+    auteur: "Náprstek Museum (Prague)"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://www.esbirky.cz/detail/273488"
 ---
 
 ## Présentation

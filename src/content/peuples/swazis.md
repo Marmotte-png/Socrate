@@ -47,6 +47,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/swat1243"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "swazis-coiffe-plumes.jpg"
+    alt: "Portrait d’un homme swazi portant une grande coiffe de plumes"
+    legende: "Homme swazi en coiffe de plumes, 1884-1899"
+    auteur: "Mission trappiste de Mariannhill, Wereldmuseum (Pays-Bas)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://hdl.handle.net/20.500.11840/883441"
 ---
 ## Présentation
 

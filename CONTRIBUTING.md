@@ -32,6 +32,7 @@ Merci ! Socrate vit de ses contributeurs et contributrices. Voici les règles du
 | `tags` | non | minuscules et tirets : `matrilineaire`, `nomade`… |
 | `peuples_voisins` | non | slugs d'autres fiches |
 | `objets` | non | `{nom, nom_local?, description, source?}` ; `source` renvoie à une source de la fiche (« Auteur année ») ; `image?` : `{fichier, alt, legende?, auteur?, licence, licence_url?, source}`, fichier dans `public/images/objets/`, **licence libre obligatoire** (domaine public, CC0, CC BY, CC BY-SA) |
+| `photos` | non | liste d'images `{fichier, alt, legende?, auteur?, licence, licence_url?, source}`, fichiers dans `public/images/photos/`, mêmes règles de licence ; pas de restes humains, pas de photos dégradantes |
 | `sources` | oui (≥ 1) | `{auteur, titre, annee, editeur?, url?, isbn?, doi?, note?}` |
 | `derniere_revision` | oui | `AAAA-MM-JJ` |
 | `a_verifier` | non | `true` affiche un bandeau « À VÉRIFIER » |

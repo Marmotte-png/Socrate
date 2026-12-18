@@ -48,6 +48,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/hopi1249"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "hopi-jeune-fille.jpg"
+    alt: "Jeune fille hopi debout devant un mur de pierre"
+    legende: "Jeune fille hopi, photographie ancienne"
+    auteur: "Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/2089103"
 ---
 ## Présentation
 

@@ -39,6 +39,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/yaku1245"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "sakha-carte-bering.jpg"
+    alt: "Dessin d’un Iakoute en manteau, tiré d’une carte ancienne"
+    legende: "Iakoute, détail d’une carte de l’expédition de Béring"
+    auteur: "Etnografiska museet (Stockholm)"
+    licence: "CC0"
+    licence_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+    source: "https://collections.smvk.se/carlotta-em/web/object/3264630"
 ---
 ## Présentation
 

@@ -61,6 +61,14 @@ sources:
     url: "https://glottolog.org/resource/languoid/id/nuer1246"
 derniere_revision: 2026-12-17
 a_verifier: true
+photos:
+  - fichier: "nuer-hommes-lances.jpg"
+    alt: "Trois hommes nuer accroupis dans l’herbe, lances à la main"
+    legende: "Trois hommes nuer avec leurs lances, vers 1901"
+    auteur: "Náprstek Museum (Prague)"
+    licence: "CC BY 4.0"
+    licence_url: "https://creativecommons.org/licenses/by/4.0/"
+    source: "https://www.esbirky.cz/detail/276766"
 ---
 
 ## Présentation
